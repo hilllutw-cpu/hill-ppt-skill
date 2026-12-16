@@ -2,6 +2,20 @@
 
 適用：Muse 主帳 / Claude / AGY (Antigravity) / Copilot 等 AI 平台。
 
+## 風格示意
+
+| 麥肯錫 | 復古扁平插畫 |
+|---|---|
+| ![麥肯錫](assets/mckinsey.jpg) | ![復古扁平](assets/retro-flat.jpg) |
+
+| 手繪技術解釋 | 手繪白板 |
+|---|---|
+| ![手繪技術](assets/handdrawn-tech.jpg) | ![白板](assets/whiteboard.jpg) |
+
+| 科學答辯（草案） | 教學課件（草案） |
+|---|---|
+| ![科學答辯](assets/scientific-defense.jpg) | ![教學課件](assets/teaching.jpg) |
+
 ## 包內容
 - custom-skills/presentation_delivery_gate：五關把關流程（11步/G1-G7）
 - custom-skills/dynamic-html-ppt：動態 HTML 範本

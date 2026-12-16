@@ -4,8 +4,8 @@
 來源註記：/tmp 原 brief 已不存在，搜尋 repo 僅確認風格存在（12 風格之一）；本草案依教學課件通用語彙＋原始方式生圖樣張拆解，brief 細節待原檔核對。
 
 ## 樣張
-- 封面：~/workspace/handdrawn-html/teaching/cover.png（文字全對）
-- 教學頁：~/workspace/handdrawn-html/teaching/lesson.png（文字全對、空框無預勾）
+- 封面：（本機路徑略））
+- 教學頁：（本機路徑略））
 
 ## 四層拆解
 1. 色票字體：白/淺藍底、深藍標題、藍綠橙三色編號圓；圓潤粗黑大字、字級大、行距寬，投影可讀性優先。

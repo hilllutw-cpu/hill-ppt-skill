@@ -1,8 +1,8 @@
 # 安裝與導入（四平台）
 
 ## Muse（主帳/副帳）
-1. 下載 repo，`skills/hill-presentation/` 放到 `~/workspace/custom-skills/`
-2. 預設文件與菜單放 `~/workspace/your_files/`
+1. 下載 repo，`skills/hill-presentation/` 放到 備援菜單檔
+2. 預設文件與菜單放 備援菜單檔
 3. README 核心規則貼入 MEMORY.md / SOUL.md
 4. 字型 zip 解壓安裝（清松手寫體1、貓啃什錦黑）
 

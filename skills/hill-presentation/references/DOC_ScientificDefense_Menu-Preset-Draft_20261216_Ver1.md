@@ -2,7 +2,7 @@
 
 狀態：草案，未入菜單，未送專家檢驗。自評 8.3/10。
 來源：codex-ppt-skill scientific defense（原始 brief 本機已佚失，依網路搜尋要點＋原始方式樣張拆解；brief 要點：academic journal aesthetic、structured sections、chart/equation friendly、research/thesis defense）。
-樣張：SoundWire 主題 2 頁原始方式整頁生圖，`~/workspace/handdrawn-html/sci-defense/sample-cover.png`、`sample-evidence.png`，文字逐字核對全對、無編造數字。
+樣張：SoundWire 主題 2 頁原始方式整頁生圖，備援菜單檔、`sample-evidence.png`，文字逐字核對全對、無編造數字。
 
 ## 一、四層拆解
 
@@ -38,6 +38,6 @@
 - 決策清單每項含驗證對象＋門檻值
 
 ## 四、定位判斷
-- 適用：技術研究、規格答辯、證據型報告——與 Hill 工作高度相關，是五風格外最值得入清冊的一套
+- 適用：技術研究、規格答辯、證據型報告——與 使用者 工作高度相關，是五風格外最值得入清冊的一套
 - 與麥肯錫分工：麥肯錫管主張/決策，科學答辯管研究問題/方法/證據鏈；可同套混搭（封面麥肯錫、證據頁答辯）
 - 入菜單條件：原生 PPT 一頁驗證＋三專家檢驗（對策標準）

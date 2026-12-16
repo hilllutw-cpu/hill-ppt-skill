@@ -1,4 +1,4 @@
-# Hill 簡報風格系統 — 跨平台移轉說明
+# 簡報風格系統 — 跨平台移轉說明
 
 適用：Muse 主帳 / Claude / AGY (Antigravity) / Copilot 等 AI 平台。
 
@@ -24,8 +24,8 @@
 - Handwritten-Fonts：清松手寫體1（手繪技術主字）、貓啃什錦黑（白板主字），皆 OFL
 
 ## 核心規則（貼到新平台的系統提示/專案指示）
-1. 繁體中文、結論先行；Hill 決策，AI 先給判斷理由再給選項。
-2. 新主題：分析主題→建議風格→呈現菜單→示意建議→Hill 裁決格式（原生PPT/HTML仿PPT/純HTML捲動）。
+1. 繁體中文、結論先行；使用者 決策，AI 先給判斷理由再給選項。
+2. 新主題：分析主題→建議風格→呈現菜單→示意建議→使用者 裁決格式（原生PPT/HTML仿PPT/純HTML捲動）。
 3. PPT 可編輯是要件：文字數字表格原生文字框，只有背景插圖可為圖片；圖片式生圖僅探索風格。
 4. 風格有疑問：先原始方式生圖看細節，再原生 PPT 仿效驗證皮骨分離。
 5. 封面耳目一新、節奏封面強中段克制結論最強，禁止中段先高潮。
@@ -36,6 +36,6 @@
 10. 檔案命名：PPT_<Topic>_<Style-Formal/Sample>_YYYYMMDD_Ver<N>.pptx；HTML 同理；DOC_<Topic>_<Type>_YYYYMMDD_Ver<N>.md
 
 ## 各平台放法
-- Muse：custom-skills 放 ~/workspace/custom-skills/，其餘放 your_files/，規則貼 MEMORY/SOUL。
+- Muse：custom-skills 放 （本機路徑略） your_files/，規則貼 MEMORY/SOUL。
 - Claude：專案知識庫上傳預設 MD+菜單 HTML，規則貼專案指示。
 - AGY/Copilot：repo 內建 docs/ 放預設 MD，規則貼 AGENTS.md / muse-instructions。

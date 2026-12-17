@@ -1,0 +1,23 @@
+id: e-green
+name: E綠
+source: house
+palette:
+  bg: "#F7FAF3"
+  deep: "#184038"
+  lime: "#93C260"
+  main: "#557138"
+  muted: "#465E58"
+  line: "#CBE3BC"
+typography:
+  title: sans-bold-judgment-sentence
+  body: sans
+structure:
+  stage: "1920x1080"
+  layout: title-top-left-chip-top-right-card-grid-action-bar
+animation:
+  entry: rise-fade
+  ambient: subtle
+elements: [chip, tint-card, square-marker, source-note, page-number]
+fit: [technical, decision, evidence]
+sacrifice: wow-factor
+topic_binding: none # 主題元素另拆組合，不寫死

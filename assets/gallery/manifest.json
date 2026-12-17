@@ -1,0 +1,244 @@
+{
+  "menu_version": "Ver31",
+  "note": "Own samples only. Original reference images are NOT copied; see source links in README.md.",
+  "own_sample_count": 30,
+  "styles": [
+    {
+      "style": "E綠",
+      "images": [
+        {
+          "file": "E綠-1-dd797bdc7e.webp",
+          "alt": "E綠 RPMC 封面",
+          "bytes": 65538
+        },
+        {
+          "file": "E綠-2-ba3414e09b.webp",
+          "alt": "E綠 RPMC 核心",
+          "bytes": 59756
+        },
+        {
+          "file": "E綠-3-a2959386e2.webp",
+          "alt": "E綠 RPMC 收束",
+          "bytes": 51762
+        }
+      ]
+    },
+    {
+      "style": "E+",
+      "images": [
+        {
+          "file": "E+-1-dcba260ee8.webp",
+          "alt": "E+ Thunderbolt 5 封面",
+          "bytes": 38134
+        },
+        {
+          "file": "E+-3-fcf2b0ae8d.webp",
+          "alt": "E+ Thunderbolt 5 核心",
+          "bytes": 48490
+        },
+        {
+          "file": "E+-4-3c1dcfe983.webp",
+          "alt": "E+ Thunderbolt 5 收束",
+          "bytes": 41156
+        }
+      ]
+    },
+    {
+      "style": "01 瑞士版",
+      "images": [
+        {
+          "file": "01-1-cd899fbb85.webp",
+          "alt": "01 瑞士版 Thunderbolt 5 封面：頻寬翻倍、紅色滿版欄",
+          "bytes": 52358
+        },
+        {
+          "file": "01-3-ce0c91e99a.webp",
+          "alt": "01 瑞士版 Thunderbolt 5 核心：四個數字定邊界",
+          "bytes": 66308
+        },
+        {
+          "file": "01-4-d4c519f532.webp",
+          "alt": "01 瑞士版 Thunderbolt 5 收束：四條件缺一不可",
+          "bytes": 73104
+        }
+      ]
+    },
+    {
+      "style": "13 電影版",
+      "images": [
+        {
+          "file": "13-1-70ba225c8c.webp",
+          "alt": "封面",
+          "bytes": 38070
+        },
+        {
+          "file": "13-3-0604397154.webp",
+          "alt": "核心",
+          "bytes": 50792
+        },
+        {
+          "file": "13-4-384cd765ec.webp",
+          "alt": "收束",
+          "bytes": 47586
+        }
+      ]
+    },
+    {
+      "style": "31 手繪技術",
+      "images": [
+        {
+          "file": "31-1-16550e01cd.webp",
+          "alt": "封面",
+          "bytes": 47864
+        },
+        {
+          "file": "31-2-3261ce1b7b.webp",
+          "alt": "核心",
+          "bytes": 86480
+        },
+        {
+          "file": "31-3-5fe7cf28f4.webp",
+          "alt": "收束",
+          "bytes": 91224
+        }
+      ]
+    },
+    {
+      "style": "32 手繪白板",
+      "images": [
+        {
+          "file": "32-1-fa69182526.webp",
+          "alt": "封面",
+          "bytes": 127700
+        },
+        {
+          "file": "32-2-1d418c1c52.webp",
+          "alt": "核心",
+          "bytes": 85420
+        },
+        {
+          "file": "32-3-e96dc47f8f.webp",
+          "alt": "收束",
+          "bytes": 58720
+        }
+      ]
+    },
+    {
+      "style": "33 復古扁平",
+      "images": [
+        {
+          "file": "33-1-d6ece145b2.webp",
+          "alt": "封面",
+          "bytes": 96032
+        },
+        {
+          "file": "33-3-84bf387854.webp",
+          "alt": "核心",
+          "bytes": 93548
+        },
+        {
+          "file": "33-4-2ffe6fa267.webp",
+          "alt": "收束",
+          "bytes": 72746
+        }
+      ]
+    },
+    {
+      "style": "34 麥肯錫",
+      "images": [
+        {
+          "file": "34-1-71b2c3804a.webp",
+          "alt": "封面",
+          "bytes": 78078
+        },
+        {
+          "file": "34-3-b5e87ef87e.webp",
+          "alt": "核心",
+          "bytes": 28148
+        },
+        {
+          "file": "34-4-7683ddcfd7.webp",
+          "alt": "收束",
+          "bytes": 108512
+        }
+      ]
+    },
+    {
+      "style": "35 科學答辯",
+      "images": [
+        {
+          "file": "35-1-b3a5dad424.webp",
+          "alt": "封面",
+          "bytes": 71226
+        },
+        {
+          "file": "35-3-a5253892f4.webp",
+          "alt": "核心",
+          "bytes": 51064
+        },
+        {
+          "file": "35-4-47463db517.webp",
+          "alt": "收束",
+          "bytes": 79520
+        }
+      ]
+    },
+    {
+      "style": "36 教學課件",
+      "images": [
+        {
+          "file": "36-1-8fc4b1c7ce.webp",
+          "alt": "封面",
+          "bytes": 82512
+        },
+        {
+          "file": "36-3-ea2be39395.webp",
+          "alt": "核心",
+          "bytes": 91206
+        },
+        {
+          "file": "36-4-f068d2844a.webp",
+          "alt": "收束",
+          "bytes": 74206
+        }
+      ]
+    }
+  ],
+  "original_reference_not_copied": [
+    "E+",
+    "01 瑞士版",
+    "13 電影版",
+    "03 暗夜極光",
+    "05 黑金奢華",
+    "07 諮詢戰略",
+    "08 新中式",
+    "16 空間介面",
+    "20 地球儀敘事",
+    "21 學術答辯",
+    "22 便當格",
+    "23 黑板課堂",
+    "26 報紙頭版",
+    "28 政企彙報",
+    "29 地鐵線路"
+  ],
+  "own_samples_missing": [
+    "03 暗夜極光",
+    "05 黑金奢華",
+    "07 諮詢戰略",
+    "08 新中式",
+    "16 空間介面",
+    "20 地球儀敘事",
+    "21 學術答辯",
+    "22 便當格",
+    "23 黑板課堂",
+    "26 報紙頭版",
+    "28 政企彙報",
+    "29 地鐵線路"
+  ],
+  "sources": {
+    "lanshu_templates": "https://github.com/cclank/lanshu-html-ppt-templates",
+    "lanshu_demo": "https://ppt.lanshuagent.com/",
+    "codex_ppt": "https://github.com/ningzimu/codex-ppt-skill",
+    "codex_ppt_review": "https://huangchiyu.com/ChiYu-Blog/posts/codex-ppt-skill-review/"
+  }
+}

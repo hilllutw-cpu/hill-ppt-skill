@@ -139,6 +139,6 @@ flowchart TD
 
 ## 風格 YAML 引用
 
-- 每種風格以獨立 YAML 定義風格語言（色票、字體、結構、動畫、元素、適用、犧牲），不寫死主題內容；主題元素另行拆解後與風格 YAML 組合。
-- E 綠：`references/styles/style-e-green.yaml`（id: e-green）。
+- 每種風格以獨立深度 YAML 定義風格語言（身份三特徵、版式、色票對比、字級、組件、動畫、禁用、檢核），不寫死主題內容；主題元素另行拆解後與風格 YAML 組合。
+- E 綠：`references/styles/style-e-green.yaml`（id: e-green, version 3 深度版，後續風格照此欄位建）。
 - 選風格後先讀對應 YAML，再做主題拆解與樣張；新增風格時新增一份 YAML 並在此登記。

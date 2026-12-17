@@ -1,52 +1,108 @@
+# E綠 深度風格定義 v3 — 生成時依此執行，主題不寫死
+# 用法: 先拆主題(主角/場景/道具/情緒/主張/證據)，再套本檔語言；主題元素不得寫入本檔
 id: e-green
 name: E綠
-version: 2
-source: house
-palette:
-  bg: "#F7FAF3"
-  deep: "#184038"
-  lime: "#93C260"
-  main: "#557138"
-  muted: "#465E58"
-  line: "#CBE3BC"
-  chip_bg: "#EAF5DF"
-typography:
-  title: sans-bold-judgment-sentence
-  body: sans
-  scale:
-    cover: 72
-    title: 44
-    subtitle: 24
-    body: 20
-    note: 14
-spacing:
-  margin: 64
-  card_gap: 24
-  section_gap: 32
-radius: 22
-semantic:
-  conclusion: {fg: "#184038", bg: "#DFF0D2", border: "#12332C"}
-  key: {fg: "#557138", bg: "#EAF5DF", border: "#3E5E22"}
-  risk: {fg: "#9C4030", bg: "#F7E3DE", border: "#7E3225"}
-  tip: {fg: "#B45309", bg: "#FEFCE8", border: "#78350F"}
-  neutral: {fg: "#546A78", bg: "#E6EDF1", border: "#364B58"}
-structure:
-  stage: "1920x1080"
-  layout: title-top-left-chip-top-right-card-grid-action-bar
-cover:
-  layout: left-title-right-visual-kpi-cards
-closing:
-  layout: claim-plus-action-bar
-chart:
-  rules: [true-proportion, labeled-units, separate-axes, no-fake-bars]
-responsive:
-  breakpoints: [1366, 820, 768, 390]
-  mobile: single-column-scroll
-animation:
-  entry: rise-fade
-  ambient: subtle
-elements: [chip, tint-card, square-marker, source-note, page-number]
-forbidden: [gradient-text, fake-chart, burned-in-text-background]
-fit: [technical, decision, evidence]
+version: 3
+source: house-style
+positioning: "穩紮穩打基準版：簡約、清楚、有一點個性；證據與判定優先，驚豔靠主張與節奏不靠裝飾"
+fit: [technical-spec, product-analysis, decision, evidence-report]
 sacrifice: wow-factor
+formats: [html-ppt-imitating, dynamic-html, native-pptx]
+
+identity:  # 三特徵，缺一即不是E綠
+  - "深綠滿版呼吸頁與淺底證據頁交替：封面/章節/結尾深綠#184038，證據頁淺底#F7FAF3，萊姆#93C260只點關鍵數字與標記"
+  - "判斷句標題左上＋主題chip右上＋底部全寬行動條：每頁標題是一句可被挑戰的結論，不是名詞短語"
+  - "三角色字體＋語意雙重編碼：襯線只給主張、黑體給資訊、等寬給標籤數字；語意色必配文字標籤與邊框"
+
+palette:
+  tokens:
+    bg:        {hex: "#F7FAF3", role: 證據頁底}
+    deep:      {hex: "#184038", role: 滿版頁底與主標題, contrast_on_bg: 10.89}
+    lime:      {hex: "#93C260", role: 關鍵數字/標記點綴, contrast_on_deep: 5.54, note: 淺底上不作小字}
+    main:      {hex: "#557138", role: 次標題/連結/重點字, contrast_on_bg: 5.24}
+    muted:     {hex: "#465E58", role: 輔助字, contrast_on_bg: 6.64}
+    aux:       {hex: "#3F6212", role: 輔助強調字, contrast_on_bg: 6.71}
+    line:      {hex: "#CBE3BC", role: 分隔線/卡框, note: 不作文字}
+    chip_bg:   {hex: "#EAF5DF", role: chip底}
+    on_deep:   {hex: "#F7FAF3", role: 深底文字, contrast_on_deep: 10.89}
+  ratio: {bg: 70, deep: 20, lime: 5, semantic: 5}
+  semantic:  # 必雙重編碼: 色+文字標籤+邊框
+    conclusion: {fg: "#184038", bg: "#DFF0D2", border: "#12332C", contrast: 9.58}
+    key:        {fg: "#557138", bg: "#EAF5DF", border: "#3E5E22"}
+    risk:       {fg: "#9C4030", bg: "#F7E3DE", border: "#7E3225", contrast: 5.33}
+    tip:        {fg: "#B45309", bg: "#FEFCE8", border: "#78350F", contrast: 4.86}
+    neutral:    {fg: "#546A78", bg: "#E6EDF1", border: "#364B58", contrast: 4.78}
+  tint_cards: ["#EFF6FF", "#F2F8EE", "#FEFCE8"]
+
+typography:
+  roles:
+    display_serif: {family: "Playfair Display, Noto Serif TC", use: 封面與呼吸頁主張句only}
+    info_sans:     {family: "Noto Sans TC", use: 標題/內文/表格}
+    mono_label:    {family: "JetBrains Mono", use: 英文小標/chip/數字標籤}
+  scale_px_1920: {cover_claim: 72, page_title: 44, subtitle: 24, body: 20, table: 18, note_source: 14, kicker: 15}
+  weight: {title: 700, body: 400, emphasis: 700}
+  letter_spacing: {title: "-0.02em", kicker_upper: "0.12em", body: "0"}
+  line_height: {title: 1.15, body: 1.6}
+  rules: [數字放大成視覺錨點, 一頁至多一個巨型數字, 標題判斷句不超過兩行]
+
+layout:
+  stage: {w: 1920, h: 1080, mode: scale-to-fit-letterbox, one_page_at_a_time: true}
+  margin_px: 64
+  grid: {columns: 12, card_gap_px: 24, section_gap_px: 32}
+  radius_px: 22
+  page_anatomy: [kicker左上, 判斷句標題左上, 副標, chip右上, 證據區卡片格, 底部全寬行動條, 來源左下, 頁碼右下]
+  page_roles: [cover, chapter, claim, evidence, matrix, price, decision, risk, closing]
+  rhythm: "滿版深綠(封面/呼吸/結尾)與淺底證據頁交替；高潮不集中前四頁；呼吸頁不放行動條，行動條只在決策頁全寬"
+  cover: {layout: 左主張右視覺, kpi_cards: 3, visual: 主題拆解產出的主角/場景插圖或向量, note: 插圖無字並標示意}
+  closing: {layout: 深綠滿版, content: 主張重述加大數字加行動}
+
+components:
+  chip: {bg: chip_bg, fg: main, radius: pill, content: 主題或章節}
+  tint_card: {bg: tint_cards, radius: 22, shadow: soft, marker: 小方塊標記}
+  action_bar: {width: full, bg: deep, fg: on_deep, content: 本頁判定或下一步一句}
+  source_note: {position: 左下, size: 14, content: 來源與證據等級}
+  icon: {style: "Lucide 24x24 stroke1.8 round", rule: 同概念同icon, per_page_max: 6}
+  table: {header_bg: deep, header_fg: on_deep, zebra: tint, numeric_align: right}
+  chart:
+    rules: [真比例, 單位標示, 不同單位分軸, 未知值不用長度面積編碼, 定性用●◐○矩陣不用假長條]
+  badge_number: {rule: 字級約直徑一半, 粗體, 水平垂直置中, 文字框與圓同尺寸同心}
+
+animation:
+  transition: {duration_s: 0.6, easing: "cubic-bezier(.4,0,.2,1)"}
+  entry: rise-fade
+  data: [數字跳動, 條形真比例展開, 逐列reveal]
+  ambient: subtle-only
+  rules: [動畫貼主題元素, 不遮字, 自動播放可暫停, 尊重prefers-reduced-motion, 靜態感不合格]
+
+responsive:
+  breakpoints_px: [1366, 820, 768, 390]
+  mobile: 單欄捲動fallback, 表格改標籤堆疊列
+  check_sizes: ["1920x1080", "1366x768", "820", "768", "390"]
+
+pptx:
+  editable: 標題內文表格皆可編輯文字框, 只有無字底圖插圖可為圖片
+  font_embed: 禁程式嵌入, 註明所需與替代字型, 跨平台附PDF
+
+forbidden:
+  - 漸層文字與彩虹漸層底
+  - 假圖表/假比例/未知值量化編碼
+  - 燒入文字的底圖與整頁截圖冒充原生
+  - 均勻卡片格加單一字體的平淡版式
+  - 幾何形狀隨便兜的示意圖與大片空白
+  - 萊姆色作淺底小字
+  - 主題專屬元素寫死進風格定義
+
+checklist:  # 交付前逐項
+  - 身份三特徵逐頁可見
+  - 每頁標題為判斷句
+  - 色票僅用tokens與semantic, 對比≥4.5
+  - 字級階梯與三角色字體正確
+  - 語意色雙重編碼
+  - 圖表真比例單位分軸
+  - 來源左下頁碼右下齊全
+  - 動畫實跑不遮字可暫停
+  - 五尺寸截圖檢查
+  - PPTX可編輯抽查底圖無字
+  - 自評≥8且三問題已修才送檢
+
 topic_binding: none

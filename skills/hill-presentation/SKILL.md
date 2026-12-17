@@ -143,4 +143,5 @@ flowchart TD
 - E 綠：`references/styles/style-e-green.yaml`（id: e-green, version 4，含 visual_assets/html_implementation/menu_expand）。
 - 選風格後先讀對應 YAML，再做主題拆解與樣張；新增風格時新增一份 YAML 並在此登記。
 - 07 諮詢戰略：`references/styles/style-07-consulting.yaml`（id: 07-consulting, version 1）。
-- 菜單展開區由 YAML 欄位生成，不另寫文案；目前菜單 Ver27（E綠＋07 展開區讀 YAML），取代 Ver26。
+- 22 便當格：`references/styles/style-22-bento.yaml`（id: 22-bento, version 1）。
+- 菜單展開區由 YAML 欄位生成，不另寫文案；目前菜單 Ver28（E綠＋07＋22 展開區讀 YAML），取代 Ver27。

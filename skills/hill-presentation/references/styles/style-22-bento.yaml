@@ -1,0 +1,68 @@
+# 22 便當格 深度風格定義 v1 — 主題不寫死，平台無關
+# 來源: 上傳22-bento.html實讀量測; 原圖 lanshu https://ppt.lanshuagent.com/ 內部對照學皮不複製
+id: 22-bento
+name: 22 便當格
+version: 1
+status: trial-uninspected
+source: lanshu-22-bento
+positioning: "一頁多格總覽：大格主張、小格證據，掃一眼懂全貌，適合產品總覽與年度回顧"
+fit: [product-overview, annual-review, feature-showcase, dashboard-summary]
+sacrifice: deep-evidence-density
+formats: [html-ppt-imitating, dynamic-html, native-pptx]
+density: medium
+identity:
+  - "便當格：大小不一圓角32px卡片拼滿版面，格大小即重要性"
+  - "淺灰底#F5F5F7白卡，藍#1463FF到紫#8A62FF漸層只給主格"
+  - "每格一個訊息：大數字/圖表/引言分格，不擠同一格"
+palette:
+  tokens:
+    bg: {hex: "#F5F5F7", role: 底}
+    card: {hex: "#FFFFFF", role: 卡}
+    ink: {hex: "#1D1D1F", role: 主字, contrast_on_white: 16.8}
+    ink2: {hex: "#6E6E73", role: 次字, contrast_on_white: 5.0}
+    ink3: {hex: "#86868B", role: 輔助, note: 不作小字}
+    blue: {hex: "#1463FF", role: 主強調}
+    violet: {hex: "#8A62FF", role: 漸層尾}
+    dark: {hex: "#141416", role: 深格}
+    line: {hex: "#E6E6EB", role: 線}
+  ratio: {light: 70, white_card: 20, gradient_dark: 10}
+  semantic:
+    positive: {fg: "#18794E", label: 正向}
+    warning: {fg: "#B5470F", label: 注意}
+typography:
+  roles: {sans: "Inter, Noto Sans TC, PingFang TC, Microsoft JhengHei"}
+  scale_px_1920: {cover: 72, title: 44, kpi: 64, body: 20, note: 14}
+  weight: {title: 700, body: 400}
+layout:
+  stage: {w: 1920, h: 1080, mode: scale-to-fit-letterbox}
+  radius_px: 32
+  card_gap_px: 20
+  card_padding_px: "40px 44px"
+  page_roles: [cover-bento, kpi-bento, voice-bento, feature-bento, closing]
+  rhythm: "主格漸層/深格與白格交錯，每頁一主格"
+components:
+  bento_card: {radius: 32, shadow: soft, rule: 一格一訊息}
+  kpi_cell: {number: large, label: ink2}
+  chart_cell: {rules: [真比例, 單位來源]}
+  quote_cell: {avatar: 色底字, rule: 真引言標來源}
+visual_assets:
+  icon: {style: "Lucide 24x24 stroke1.8", per_cell_max: 1}
+  logo: {rule: 封面小尺寸, 無授權改字標}
+  vector_illustration: {style: "格內向量示意/環圖/折線", rules: [標示意, 非等比明標]}
+  imagery: {format: {menu_and_web: webp, pptx: png}}
+html_implementation:
+  tokens_to_css_vars: "palette映射:root"
+  animation: {entry: "pop/up stagger --d", data: "grow-x/draw真比例", rules: [不遮字, 可暫停, reduced-motion全關]}
+  pptx_degrade: "格子改可編輯形狀+文字框，動畫編號分步"
+menu_expand:
+  one_liner: positioning
+  identity_three: identity
+  tags: {tone: 淺灰藍紫, font: 無襯線, layout: 便當格, density: density, animation: 格子彈入}
+  palette_strip: palette.tokens
+  fit_and_sacrifice: [fit, sacrifice]
+animation: {entry: pop-stagger, ambient: ping-dot-only}
+responsive: {breakpoints_px: [1366, 820, 768, 390], mobile: 格子單欄堆疊主格先}
+pptx: {editable: 文字可編輯, only_background_image: true}
+forbidden: [格子等大變卡片牆, 一格多訊息, 假比例, 漸層濫用每格, 燒字底圖]
+checklist: [身份三特徵, 主格唯一, 對比≥4.5, 真比例, 五尺寸截圖, 自評≥8]
+topic_binding: none

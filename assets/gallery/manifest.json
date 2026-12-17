@@ -1,7 +1,7 @@
 {
-  "menu_version": "Ver31",
+  "menu_version": "Ver32",
   "note": "Own samples only. Original reference images are NOT copied; see source links in README.md.",
-  "own_sample_count": 30,
+  "own_sample_count": 66,
   "styles": [
     {
       "style": "E綠",
@@ -202,6 +202,246 @@
           "bytes": 74206
         }
       ]
+    },
+    {
+      "style": "03 暗夜極光",
+      "images": [
+        {
+          "file": "03-aurora-1-233897e3a.webp",
+          "alt": "03 暗夜極光 Grok Bot 封面",
+          "bytes": 11646
+        },
+        {
+          "file": "03-aurora-2-aacd6b2bd.webp",
+          "alt": "03 暗夜極光 Grok Bot 核心",
+          "bytes": 18254
+        },
+        {
+          "file": "03-aurora-3-254a01c34.webp",
+          "alt": "03 暗夜極光 Grok Bot 收束",
+          "bytes": 14200
+        }
+      ]
+    },
+    {
+      "style": "05 黑金奢華",
+      "images": [
+        {
+          "file": "05-luxury-1-27d2d5a06.webp",
+          "alt": "05 黑金奢華 旗艦發表 封面",
+          "bytes": 30594
+        },
+        {
+          "file": "05-luxury-2-0f9b56446.webp",
+          "alt": "05 黑金奢華 旗艦發表 核心",
+          "bytes": 33240
+        },
+        {
+          "file": "05-luxury-3-d7d4fc441.webp",
+          "alt": "05 黑金奢華 旗艦發表 收束",
+          "bytes": 29346
+        }
+      ]
+    },
+    {
+      "style": "07 諮詢戰略",
+      "images": [
+        {
+          "file": "07-consulting-1-9223cab6a.webp",
+          "alt": "07 諮詢戰略 策略報告 封面",
+          "bytes": 11456
+        },
+        {
+          "file": "07-consulting-2-a5ab61f59.webp",
+          "alt": "07 諮詢戰略 策略報告 核心",
+          "bytes": 16878
+        },
+        {
+          "file": "07-consulting-3-eecd30178.webp",
+          "alt": "07 諮詢戰略 策略報告 收束",
+          "bytes": 12070
+        }
+      ]
+    },
+    {
+      "style": "08 新中式",
+      "images": [
+        {
+          "file": "08-oriental-1-73948b3b6.webp",
+          "alt": "08 新中式 露營需知 封面",
+          "bytes": 12868
+        },
+        {
+          "file": "08-oriental-2-af3012e55.webp",
+          "alt": "08 新中式 露營需知 核心",
+          "bytes": 14542
+        },
+        {
+          "file": "08-oriental-3-6f81ae63d.webp",
+          "alt": "08 新中式 露營需知 收束",
+          "bytes": 13406
+        }
+      ]
+    },
+    {
+      "style": "16 空間介面",
+      "images": [
+        {
+          "file": "16-spatial-1-4c59c4975.webp",
+          "alt": "16 空間介面 Windows 掌機 封面",
+          "bytes": 14488
+        },
+        {
+          "file": "16-spatial-2-a99e6ab17.webp",
+          "alt": "16 空間介面 Windows 掌機 核心",
+          "bytes": 18700
+        },
+        {
+          "file": "16-spatial-3-dacc2d804.webp",
+          "alt": "16 空間介面 Windows 掌機 收束",
+          "bytes": 14902
+        }
+      ]
+    },
+    {
+      "style": "20 地球儀敘事",
+      "images": [
+        {
+          "file": "20-globe-1-ca74f7a4b.webp",
+          "alt": "20 地球儀敘事 市場布局 封面",
+          "bytes": 21646
+        },
+        {
+          "file": "20-globe-2-42d9f68ce.webp",
+          "alt": "20 地球儀敘事 市場布局 核心",
+          "bytes": 22528
+        },
+        {
+          "file": "20-globe-3-10abc39ac.webp",
+          "alt": "20 地球儀敘事 市場布局 收束",
+          "bytes": 21940
+        }
+      ]
+    },
+    {
+      "style": "21 學術答辯",
+      "images": [
+        {
+          "file": "21-academic-1-c5a0deb23.webp",
+          "alt": "21 學術答辯 研究答辯 封面",
+          "bytes": 12328
+        },
+        {
+          "file": "21-academic-2-5c8b8dec2.webp",
+          "alt": "21 學術答辯 研究答辯 核心",
+          "bytes": 14996
+        },
+        {
+          "file": "21-academic-3-e8a08885e.webp",
+          "alt": "21 學術答辯 研究答辯 收束",
+          "bytes": 10302
+        }
+      ]
+    },
+    {
+      "style": "22 便當格",
+      "images": [
+        {
+          "file": "22-bento-1-03fec8d21.webp",
+          "alt": "22 便當格 Thunderbolt 5 封面",
+          "bytes": 10484
+        },
+        {
+          "file": "22-bento-2-a89681a1d.webp",
+          "alt": "22 便當格 Thunderbolt 5 核心",
+          "bytes": 18602
+        },
+        {
+          "file": "22-bento-3-c65bff8f3.webp",
+          "alt": "22 便當格 Thunderbolt 5 收束",
+          "bytes": 11178
+        }
+      ]
+    },
+    {
+      "style": "23 黑板課堂",
+      "images": [
+        {
+          "file": "23-chalkboard-1-0bde3fd88.webp",
+          "alt": "23 黑板課堂 SoundWire 教學 封面",
+          "bytes": 12618
+        },
+        {
+          "file": "23-chalkboard-2-23237bcb1.webp",
+          "alt": "23 黑板課堂 SoundWire 教學 核心",
+          "bytes": 11728
+        },
+        {
+          "file": "23-chalkboard-3-d97230d7b.webp",
+          "alt": "23 黑板課堂 SoundWire 教學 收束",
+          "bytes": 11192
+        }
+      ]
+    },
+    {
+      "style": "26 報紙頭版",
+      "images": [
+        {
+          "file": "26-newspaper-1-9e80c9a93.webp",
+          "alt": "26 報紙頭版 新聞版式 封面",
+          "bytes": 11646
+        },
+        {
+          "file": "26-newspaper-2-23470343e.webp",
+          "alt": "26 報紙頭版 新聞版式 核心",
+          "bytes": 13630
+        },
+        {
+          "file": "26-newspaper-3-d2959b763.webp",
+          "alt": "26 報紙頭版 新聞版式 收束",
+          "bytes": 11176
+        }
+      ]
+    },
+    {
+      "style": "28 政企彙報",
+      "images": [
+        {
+          "file": "28-official-1-16e08721e.webp",
+          "alt": "28 政企彙報 政企彙報 封面",
+          "bytes": 13644
+        },
+        {
+          "file": "28-official-2-0c98cce8a.webp",
+          "alt": "28 政企彙報 政企彙報 核心",
+          "bytes": 15780
+        },
+        {
+          "file": "28-official-3-fed3eb7c6.webp",
+          "alt": "28 政企彙報 政企彙報 收束",
+          "bytes": 10362
+        }
+      ]
+    },
+    {
+      "style": "29 地鐵線路",
+      "images": [
+        {
+          "file": "29-metro-1-81ab1d0b3.webp",
+          "alt": "29 地鐵線路 SCL SOP 封面",
+          "bytes": 16628
+        },
+        {
+          "file": "29-metro-2-60d20572c.webp",
+          "alt": "29 地鐵線路 SCL SOP 核心",
+          "bytes": 18626
+        },
+        {
+          "file": "29-metro-3-56af48d73.webp",
+          "alt": "29 地鐵線路 SCL SOP 收束",
+          "bytes": 17638
+        }
+      ]
     }
   ],
   "original_reference_not_copied": [
@@ -221,20 +461,7 @@
     "28 政企彙報",
     "29 地鐵線路"
   ],
-  "own_samples_missing": [
-    "03 暗夜極光",
-    "05 黑金奢華",
-    "07 諮詢戰略",
-    "08 新中式",
-    "16 空間介面",
-    "20 地球儀敘事",
-    "21 學術答辯",
-    "22 便當格",
-    "23 黑板課堂",
-    "26 報紙頭版",
-    "28 政企彙報",
-    "29 地鐵線路"
-  ],
+  "own_samples_missing": [],
   "sources": {
     "lanshu_templates": "https://github.com/cclank/lanshu-html-ppt-templates",
     "lanshu_demo": "https://ppt.lanshuagent.com/",

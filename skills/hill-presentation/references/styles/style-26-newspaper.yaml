@@ -1,0 +1,156 @@
+# 26 報紙頭版 深度風格定義 v1 — 生成時依此執行，主題不寫死，平台無關
+# 來源: 上傳 26-newspaper.html 實讀量測 (1,857,123 bytes, 11 slide: cv/nw/dt/pf/fe/tk/op/ph/adv/ex/bk, SVG19, canvas0, table1, img1; keyframes ink/press/wipe/grow-x/grow-y/draw/rise/drop/left/right/fade/zoom/blur/lift共17; 半調網點dot/bar pattern變數, 報頭耳欄+日期行+導讀索引, 內文字級實測13-24px大標以--nfs自適應; 斷點僅900px+print+reduced-motion)
+# 原圖出處: lanshu https://ppt.lanshuagent.com/ 與 https://github.com/cclank/lanshu-html-ppt-templates (assets/thumbs/26-newspaper.jpg)，僅內部對照，學皮不複製交付
+# 用法: 先拆主題(頭條是什麼/誰在何時何地做了什麼/證據與數字/讀者要帶走什麼)，再套本檔語言；主題元素不得寫入本檔
+id: 26-newspaper
+name: 26 報紙頭版
+version: 1
+status: trial-uninspected
+source: lanshu-26-newspaper
+positioning: "用報紙的編輯權威組織資訊：頭版定調、導讀索引、多欄新聞與套紅強調，每條消息有出處，讀者掃標題就知輕重緩急"
+fit: [annual-report, news-briefing, milestone-review, industry-digest, editorial-story]
+sacrifice: immersive-wow-and-spatial-demo
+formats: [html-ppt-imitating, dynamic-html, native-pptx]
+density: high
+
+identity:  # 三特徵，缺一即不是26
+  - "報頭＋多欄＋索引導讀：封面是完整頭版（報頭/耳欄/日期行/頭條/版畫/導讀索引），內頁有版眉版號，多欄欄線分隔，索引可跳版"
+  - "墨朱雙色套印：米紙#EEE5D0＋墨#1B1915＋套紅#C0262D，紅只給頭條關鍵字/版號/重點數字，綠#2C6646僅行情正向等語意點綴"
+  - "新聞體證據紀律：每條消息標日期地點出處，數字逐條可核，圖說署名，遠讀看頭條近讀看欄文層級分明"
+
+palette:
+  tokens:
+    paper:  {hex: "#EEE5D0", role: 米紙底}
+    paper2: {hex: "#E4D8BD", role: 次底/廣告欄/表頭, note: 不作小字底須驗對比}
+    ink:    {hex: "#1B1915", role: 報頭/頭條/主字, contrast_on_bg: 14.0, contrast_on_white: 17.55}
+    ink2:   {hex: "#36322A", role: 欄文內文, contrast_on_bg: 10.18, contrast_on_white: 12.75}
+    mute:   {hex: "#655D4E", role: 圖說/日期行/註腳, contrast_on_bg: 5.19, contrast_on_white: 6.5}
+    red:    {hex: "#C0262D", role: 套紅強調/版號/關鍵數字, contrast_on_bg: 4.71, contrast_on_white: 5.9, note: 剛過4.5，只作粗體或大字不作細小字}
+    red_deep: {hex: "#8E1C21", role: 套紅深階/小字強調替代, contrast_on_bg: 7.17, contrast_on_white: 8.98}
+    green:  {hex: "#2C6646", role: 正向語意/行情漲, contrast_on_bg: 5.41, contrast_on_white: 6.78}
+    white:  {hex: "#FFFFFF", role: 反白字底參照, contrast_on_deep: 17.55}
+  ratio: {paper: 74, ink: 18, red: 6, green_semantic: 2}
+  semantic:  # 雙重編碼: 色+標籤+符號
+    headline_key: {fg: "#C0262D", label: 頭條關鍵, note: 紅字加粗加大，不只靠色}
+    positive: {fg: "#2C6646", label: 上漲/達成, note: 綠加▲或加號與數字}
+    negative: {fg: "#C0262D", label: 下跌/未達, note: 紅加▼或負號，與頭條紅靠標籤區分}
+    source: {fg: "#655D4E", label: 來源, note: 逐條標示不集中藏頁尾}
+
+typography:
+  roles:
+    serif_headline: {family: "Noto Serif TC, Songti TC, STSong, serif", use: 報頭/頭條/欄目標題, note: 原模板SC交付換TC}
+    serif_body: {family: "Noto Serif TC, Songti TC, serif", use: 欄文/導語}
+    info_sans: {family: "Noto Sans TC, PingFang TC, Microsoft JhengHei", use: 日期行/索引/表格/圖說}
+    latin_display: {family: "Old Standard TT, Noto Serif TC, serif", use: 英文副題/期號數字, note: 黑體哥德字只作報頭裝飾不承載資訊}
+  scale_px_1920: {masthead: 120, cover_headline: 84, page_headline: 52, column_title: 30, lead: 24, body: 20, index: 19, caption: 16, dateline: 15, kicker: 15}
+  scale_note: 原模板大標以--nfs自適應無固定px，上列為1920舞台我方正規化規格非量測值，內文13-24px為實測
+  weight: {title: 900, body: 400, emphasis: 700}
+  line_height: {title: 1.2, body: 1.65, caption: 1.5}
+  rules: [頭條是完整判斷句非口號, 欄文首句給日期地點出處, 數字帶單位與比較基準, 遠讀層級頭條大於版眉大於欄題大於欄文]
+
+layout:
+  stage: {w: 1920, h: 1080, mode: scale-to-fit-letterbox, one_page_at_a_time: true}
+  margin_px: 64
+  grid: {columns: 12, card_gap_px: 28, radius_px: 0, note: 欄線與粗細雙線分隔，圓角0是報紙識別}
+  page_anatomy: [版眉報名版號日期, 版別標籤, 頭條或欄題, 多欄欄文與欄線, 圖版加圖說署名, 來源註腳, 頁碼版號]
+  page_roles: [cover-frontpage, news-briefs, data-page, profile, feature-deep, market-ticker, opinion-letters, photo-essay, classified-ads, extra-announcement, back-colophon]
+  rhythm: "頭版定調→要聞多欄掃讀→數據版圖表→人物與深度慢讀→行情/opinion換節奏→號外高潮→報尾收束；紅色密度隨重要性升降不平均撒"
+  cover: {layout: 報頭置中耳欄左右日期行橫貫頭條下版畫右欄導語加導讀索引, content: 刊名佔位不寫死加期號日期加頭條, visual: 墨朱雙色版畫或半調圖}
+  closing: {layout: 報尾版, content: 編輯部啟事加下期預告加致謝加版權欄, note: 不新增頭條級資訊}
+
+components:
+  masthead: {rule: 報頭大字加英文副名加耳欄兩側小資訊，日期行含日期期號出版者, test: 遮內容只看報頭知刊物身分與期別}
+  index_guide: {rule: 導讀列版號加版別加一句標題，可點跳版，版號與實際頁一致, max_items: 6}
+  dateline: {rule: 每條消息首標日期地點，轉述標來源機構或受訪者, forbidden: 無出處的本報訊式斷言}
+  multi_column: {rule: 欄寬一致欄線細線，跨欄標題壓欄，欄文不溢出不孤行, columns: 2-4}
+  red_overprint: {rule: 紅只標頭條關鍵詞/版號/一頁一個重點數字，面積不超過版面6%}
+  figure_plate: {rule: 版畫或照片加圖說加作者署名，半調網點處理統一墨朱雙色, caption: 一句事實加來源}
+  ticker_table: {header_bg: ink, header_fg: paper, rule: 行情數字等寬對齊，漲跌色加符號雙編碼，註明資料時間與來源}
+  classified_box: {rule: 分類廣告式小格只放次要資訊或彩蛋，不放關鍵結論}
+  source_note: {position: 每條消息末或圖說, size: 15, color: mute, content: 來源加日期加證據等級}
+  chart:
+    rules: [真比例, 軸標單位與範圍, 數據版圖表墨色為主紅標重點, 未知值不用長度面積編碼, 示意圖明標非實測]
+  badge_number: {rule: 版號圓或方章字級約直徑一半, 粗體, 雙軸置中, 文字框與形同尺寸同心}
+
+visual_assets:
+  icon:
+    style: "線刻式 24x24 stroke2，墨色為主紅點綴，仿木刻小圖"
+    rule: 同概念同icon全份一致
+    per_page_max: 5
+    placement: [耳欄, 版別標籤, 索引列首, 天氣或行情小欄]
+    forbidden: [彩色扁平icon, emoji, icon代替出處標示]
+  logo:
+    rule: "報頭即字標，出版者logo只在報尾小尺寸，無授權不仿製刊物商標"
+    size_px_1920: {cover_max_h: 64, page_corner_max_h: 28}
+    clear_space: logo高度一半
+  vector_illustration:
+    style: "墨朱雙色版畫：粗線條加半調網點加留白，紅作太陽/重點面"
+    uses: [頭版版畫, 深度版插圖, 人物版剪影, 號外主圖]
+    rules: [標示意或版畫署名, 不冒充新聞照片, 主題拆解產出不慣性複用]
+  imagery:
+    photo: 新聞照標攝影者與日期地點, 渲染圖不得稱實拍
+    halftone: 照片可半調網點化統一版面，處理後仍標原來源
+    ai_image: 標AI示意, 無字底圖, 文字另以文字框疊加
+    format: {menu_and_web: webp, pptx: png或svg轉png, note: webp體積小約25-35%但舊軟體相容差}
+
+html_implementation:
+  tokens_to_css_vars: "palette.tokens一對一映射:root變數，正文CSS不寫死hex；半調網點以SVG pattern變數共用"
+  stage: "1920x1080 scale-to-fit置中letterbox墨色，鍵盤/點擊翻頁，全螢幕；手機直式多欄改單欄捲動，導讀索引置頂作導覽"
+  animation:
+    entry_system: "原模板keyframes: ink/press/wipe/grow-x/grow-y/draw/rise/drop/left/right/fade/zoom/blur/lift，簽名為報頭ink浮現、頭條press壓印、欄線grow-x、版畫wipe"
+    rules: [揭示順序等於閱讀順序, 圖表終值等於真值, 不遮字, 可暫停, prefers-reduced-motion全關且內容全可見, 靜態感不合格]
+  interaction: [導讀索引跳版, 欄文hover標出處, 行情表hover顯示資料時間]
+  accessibility: [focus-visible 2px red外框offset3px, 圖版role=img加aria-label含圖說, 表格用真table加scope]
+  pptx_degrade: "壓印動畫降級為編號分步揭示，資訊不丟；文字表格索引原生可編輯，只有無字版畫底圖可為圖片；矩陣預設群組文字框格，原生表格須先在接收者預覽驗證可見"
+
+menu_expand:
+  one_liner: positioning
+  identity_three: identity
+  tags: {tone: 米紙墨朱套印, font: 襯線頭條加無襯線資訊, layout: 報頭多欄加導讀索引, density: density, animation: 壓印與欄線生長}
+  palette_strip: palette.tokens
+  fit_and_sacrifice: [fit, sacrifice]
+  components_preview: [masthead, index_guide, multi_column, red_overprint, figure_plate]
+  visual_assets_summary: visual_assets
+  forbidden_summary: forbidden
+  checklist_summary: checklist
+  source_credit: source
+
+animation:
+  transition: {duration_s: 0.7, easing: "cubic-bezier(.4,0,.2,1)"}
+  entry: press-ink
+  data: [條形grow-y真比例, 曲線draw, 行情數字逐列reveal]
+  ambient: none
+  rules: [貼閱讀順序, 不遮字, 可暫停, 尊重reduced-motion]
+
+responsive:
+  breakpoints_px: [1366, 820, 768, 390]
+  mobile: 報頭縮小, 多欄改單欄, 導讀索引置頂導覽, 表格可橫捲但關鍵列固定, 頭條遠讀層級保留
+  note: 原模板僅900px斷點與print/reduced-motion，五尺寸為我方補強未截圖驗證
+
+pptx:
+  editable: 報頭頭條欄文索引表格圖說全可編輯
+  only_background_image: true
+  font_fallback: 中文Microsoft JhengHei或Noto Sans TC，襯線頭條缺字時降級粗黑並揭露
+  matrix_rule: 群組化可編輯文字框格加誠實降級宣稱，原生表格先驗接收者預覽
+
+forbidden:
+  - 無日期地點出處的新聞式斷言
+  - 紅色平均撒滿版面失去套紅重點
+  - 圓角卡片格冒充報紙多欄
+  - 版畫或AI圖冒充新聞照片
+  - 索引版號與實際頁不一致
+  - red細小字或mute壓paper2小字未驗對比
+  - 燒字底圖冒充可編輯
+  - 頭條口號化無事實判斷
+
+checklist:
+  - 身份三特徵齊全
+  - 頭版報頭耳欄日期行導讀齊
+  - 每條消息日期地點來源逐條
+  - 索引跳版與版號一致
+  - 對比小字≥4.5
+  - 真比例與圖說署名
+  - 五尺寸截圖與動畫實跑含手機多欄導覽
+  - 自評≥8且三問題已修
+
+topic_binding: none

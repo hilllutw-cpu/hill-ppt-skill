@@ -1,0 +1,155 @@
+# 16 空間介面 深度風格定義 v1 — 生成時依此執行，主題不寫死，平台無關
+# 來源: 上傳 16-spatial.html 實讀量測 (1,086,596 bytes, 11 scene, canvas1, SVG10, table0, img1; keyframes bob/fly/pulse/spin; backdrop-filter13處, perspective+translate3d/rotateX/rotateY, 元素以 --x/--y/--z/--rx/--ry/--w/--h 定位, win玻璃面板18+spec浮卡9+pill膠囊4+anchor/stem錨點各3; 字級實測13-92px另有190/210/520px裝飾大字; 斷點僅900px+print+reduced-motion)
+# 原圖出處: lanshu https://ppt.lanshuagent.com/ 與 https://github.com/cclank/lanshu-html-ppt-templates (assets/thumbs/16-spatial.jpg)，僅內部對照，學皮不複製交付
+# 用法: 先拆主題(中央主體是誰/圍繞它的能力與證據/使用者站在哪個視角)，再套本檔語言；主題元素不得寫入本檔
+id: 16-spatial
+name: 16 空間介面
+version: 1
+status: trial-uninspected
+source: lanshu-16-spatial
+positioning: "把內容放進一個可環繞的空間場景：中央主體不動，能力、規格與證據以軌道環和浮動面板圍繞它，觀眾像站在產品/系統面前看它運作"
+fit: [product-launch, spatial-computing, hardware-showcase, system-overview, immersive-demo]
+sacrifice: dense-evidence-and-print-readability
+formats: [dynamic-html, html-ppt-imitating, native-pptx]
+density: low
+
+identity:  # 三特徵，缺一即不是16
+  - "中央主體＋軌道環＋浮動膠囊：主體居中佔畫面主視覺，能力/規格以膠囊與浮卡沿環或錨點線圍繞指向主體，是scene場景不是卡片格"
+  - "景深三層：前景浮動面板（玻璃、微旋轉、投影）／中景主體／背景透視格地板＋光暈色斑，靠尺寸、模糊、透明度與z序分層，不靠邊框分區"
+  - "暖灰空間＋虹彩光暈＋玻璃面板：底#F6F2ED至#DDD5CB徑向漸層，peach/lav/sky/mint/sun五色只作光暈與環，文字永遠落在高不透明玻璃或實底上"
+
+palette:
+  tokens:
+    bg:     {hex: "#F6F2ED", role: 空間底亮端}
+    bg_mid: {hex: "#ECE6DF", role: 空間底中段}
+    bg_deep: {hex: "#DDD5CB", role: 空間底暗端/地板遠端, note: 不作文字底}
+    glass:  {hex: "#FFFFFF", role: 玻璃面板高光端, note: 實際以rgba白0.7-0.92疊底，正文須驗合成後對比}
+    ink:    {hex: "#1D1C1A", role: 主字/主體深色, contrast_on_bg: 15.28, contrast_on_white: 17.03}
+    ink2:   {hex: "#5E5953", role: 內文/次標, contrast_on_bg: 6.22, contrast_on_white: 6.93}
+    mute:   {hex: "#968F87", role: 輔助標籤, contrast_on_bg: 2.87, contrast_on_white: 3.19, note: 對比不足4.5，禁小字，只作大字裝飾或改ink2}
+    acc:    {hex: "#7867E0", role: 互動強調/選中/進度, contrast_on_bg: 3.91, contrast_on_white: 4.36, note: 不足4.5，禁小字正文，只作大字/圖形/膠囊底配白字須另驗}
+    peach:  {hex: "#F3B396", role: 光暈環色1, contrast_on_deep: 9.49, note: 淺底禁作文字}
+    lav:    {hex: "#BCB1F3", role: 光暈環色2, contrast_on_deep: 8.69, note: 淺底禁作文字}
+    sky:    {hex: "#9CCDEB", role: 光暈環色3, contrast_on_deep: 10.01, note: 淺底禁作文字}
+    mint:   {hex: "#A6DCC6", role: 光暈環色4, contrast_on_deep: 11.09, note: 淺底禁作文字}
+    sun:    {hex: "#F6D69A", role: 光暈環色5, contrast_on_deep: 12.17, note: 淺底禁作文字}
+  ratio: {warm_space_glass: 68, subject_deep: 17, iris_glow: 10, acc: 5}
+  semantic:  # 雙重編碼: 色+標籤+位置/圖形
+    capability: {fg: "#7867E0", label: 能力膠囊, note: 色加膠囊形加錨點線指向主體部位}
+    verdict_good: {fg: "#5E5953", label: 判定, note: 判定用文字標籤不只靠色，規格浮卡必附一句判定}
+    caution: {fg: "#1D1C1A", label: 限制/注意, note: 深色實底膠囊加白字加標籤，與能力膠囊以形狀和位置區分}
+
+typography:
+  roles:
+    display_sans: {family: "Plus Jakarta Sans, Noto Sans TC, PingFang TC, Microsoft JhengHei", use: 封面大字/主張/數字, note: 原模板SC交付換TC}
+    info_sans: {family: "Noto Sans TC, PingFang TC, Microsoft JhengHei", use: 面板內文/膠囊/標籤}
+    numeric: {family: "Plus Jakarta Sans, Noto Sans TC", use: 規格數字, rule: tabular-nums等寬數字}
+  scale_px_1920: {cover: 92, scene_title: 58, subtitle: 26, panel_title: 24, body: 19, capsule: 17, spec_number: 40, caption: 15, kicker: 15}
+  weight: {title: 700, body: 400, emphasis: 700}
+  line_height: {title: 1.15, body: 1.55, capsule: 1.3}
+  rules: [一場景一句主張, 膠囊文字不超過8字, 規格數字必帶單位與判定, 裝飾大字不承載資訊且不遮主體]
+
+layout:
+  stage: {w: 1920, h: 1080, mode: scale-to-fit-letterbox, one_page_at_a_time: true}
+  margin_px: 72
+  grid: {columns: 12, card_gap_px: 24, radius_px: 24, note: grid只作安全邊界，元素以場景座標與景深定位不排卡片格}
+  page_anatomy: [背景透視格與光暈, 中央主體, 軌道環或錨點線, 浮動膠囊與玻璃面板, 一句主張, 頁碼與場景名]
+  page_roles: [cover, vision, capability-scene, memory-anchor, interaction, spec-orbit, endurance, ecosystem-orbit, trust-privacy, decision-price, closing-overview]
+  rhythm: "封面主體全貌→逐場景拉近主體局部或換視角→規格環繞→生態環繞→結尾拉遠俯瞰全環；每場景只換一個視角或一組能力，不換版式語言"
+  cover: {layout: 主體居中大尺寸加虹彩環加標題上下, content: 名稱加一句主張加場景提示, visual: 主體向量或真實圖置中，膠囊只放3個以內關鍵詞}
+  closing: {layout: 拉遠俯瞰全環加一句收束, content: 主張回扣加下一步行動, note: 不新增資訊}
+
+components:
+  hero_subject: {rule: 每場景主體可辨識且佔畫面寬35-60%，局部特寫須保留全貌小圖或錨點回指, test: 遮住文字仍知在看什麼}
+  orbit_ring: {rule: 環只承載與主體有空間或功能關係的元素，環上元素等距或按重要性分角, forbidden: 環當裝飾圓圈與內容無關}
+  floating_capsule: {rule: 膠囊等於一個能力或狀態，含icon加短詞，錨點線連到主體對應部位, max_per_scene: 6}
+  glass_panel: {bg: "rgba白0.78-0.92加backdrop blur", border: "1px rgba(70,58,46,.12)", radius_px: 24, rule: 面板微旋轉不超過3度且文字不透視變形到難讀，正文對比以合成底實算，ink/ink2在最暗底合成仍須≥4.5否則提高不透明度}
+  perspective_floor: {rule: 地板格向遠端收斂加主體投影，格線低對比不搶字, test: 拿掉地板場景仍成立，地板是景深不是資訊}
+  spec_float_card: {rule: 每卡數字加單位加判定句加比較基準，判定回答所以呢, forbidden: 只有數字牆無判定無基準}
+  anchor_stem: {rule: 錨點落在主體真實部位，線短而直，標籤不壓主體關鍵面}
+  depth_layers: {foreground: 浮動面板與膠囊, midground: 主體, background: 透視格光暈色斑, rule: 三層至少兩層可辨，內頁退化成平面玻璃卡即不合格}
+  chart:
+    rules: [真比例, 環形圖只用於真實占比且標百分比, 進度環終值等於真值, 未知值不用長度面積編碼, 規格比較給基準線]
+  badge_number: {rule: 字級約直徑一半, 粗體, 雙軸置中, 文字框與圓同尺寸同心}
+
+visual_assets:
+  icon:
+    style: "Lucide式 24x24 stroke1.8 round caps，單色 ink 或 acc，置於膠囊左側"
+    rule: 同概念同icon全份一致
+    per_page_max: 6
+    placement: [能力膠囊, 錨點標籤, 面板列首]
+    forbidden: [彩色emoji式icon, icon代替判定文字, 一頁混兩種icon風格]
+  logo:
+    rule: "品牌logo只在封面與結尾，無授權改文字字標不仿製"
+    size_px_1920: {cover_max_h: 48, page_corner_max_h: 24}
+    clear_space: logo高度一半
+  vector_illustration:
+    style: "主體向量插圖：漸層面加虹彩描邊加柔投影，能力部位可高亮；場景元素細線加玻璃面"
+    uses: [中央主體, 局部特寫, 生態環繞元素, 互動手勢示意]
+    rules: [標示意, 比例非實測明標, 主題拆解產出不慣性複用, 不用幾何形狀隨便兜主體]
+  imagery:
+    photo: 主體真實照優先並標來源, 渲染圖不得稱實機照
+    ai_image: 標AI示意, 無字底圖, 文字另以文字框疊加, 主體外觀不得誤導規格
+    format: {menu_and_web: webp, pptx: png或svg轉png, note: webp體積小約25-35%但舊軟體相容差}
+
+html_implementation:
+  tokens_to_css_vars: "palette.tokens一對一映射:root變數，正文CSS不寫死hex；場景座標用--x/--y/--z/--rx/--ry變數"
+  stage: "1920x1080 scale-to-fit置中letterbox暖灰，鍵盤/點擊翻頁，全螢幕；手機直式改單欄捲動，主體置頂膠囊改清單"
+  animation:
+    entry_system: "原模板keyframes: bob/fly/pulse/spin，簽名為主體微浮動、膠囊沿環緩漂、光暈緩轉；場景切換以視角推移或拉遠為主"
+    rules: [漂浮幅度小不暈, 不遮字, 可暫停, prefers-reduced-motion全關且內容全可見, 靜態感不合格但動畫不搶主張]
+  interaction: [膠囊hover或點選高亮主體對應部位, 規格卡點開判定依據, 場景導航點跳頁]
+  accessibility: [focus-visible 2px acc外框offset3px, 主體圖role=img加aria-label含主張, 膠囊用button語意]
+  pptx_degrade: "景深以尺寸/透明度/投影靜態呈現，漂浮降級為編號分步揭示；文字膠囊標籤原生可編輯，只有無字底圖主體插圖可為圖片；矩陣預設群組文字框格，原生表格須先在接收者預覽驗證可見"
+
+menu_expand:
+  one_liner: positioning
+  identity_three: identity
+  tags: {tone: 暖灰虹彩玻璃, font: 幾何無襯線大字, layout: 中央主體加軌道環場景, density: density, animation: 微浮動與視角推移}
+  palette_strip: palette.tokens
+  fit_and_sacrifice: [fit, sacrifice]
+  components_preview: [hero_subject, orbit_ring, floating_capsule, glass_panel, spec_float_card]
+  visual_assets_summary: visual_assets
+  forbidden_summary: forbidden
+  checklist_summary: checklist
+  source_credit: source
+
+animation:
+  transition: {duration_s: 0.8, easing: "cubic-bezier(.4,0,.2,1)"}
+  entry: fly-in-to-orbit
+  data: [進度環draw真值, 規格數字count-up終值等於真值, 膠囊逐一落位]
+  ambient: [主體bob微浮, 光暈spin緩轉, 膠囊pulse僅選中時]
+  rules: [貼場景邏輯, 不遮字, 可暫停, 尊重reduced-motion]
+
+responsive:
+  breakpoints_px: [1366, 820, 768, 390]
+  mobile: 主體縮至頂部, 膠囊改直向清單, 玻璃面板單欄, 透視格弱化
+  note: 原模板僅900px斷點與print/reduced-motion，五尺寸為我方補強未截圖驗證
+
+pptx:
+  editable: 標題內文膠囊規格判定全可編輯
+  only_background_image: true
+  font_fallback: 中文Microsoft JhengHei或Noto Sans TC，英文數字缺Plus Jakarta Sans時降級同級無襯線並揭露
+  matrix_rule: 群組化可編輯文字框格加誠實降級宣稱，原生表格先驗接收者預覽
+
+forbidden:
+  - 內頁退化成平面玻璃卡片格無主體無環無景深
+  - 規格浮卡只有數字無判定無基準
+  - mute/acc/五色光暈色作小字正文
+  - 文字直接壓光暈或透視格上無實底
+  - 環與錨點裝飾化與主體部位無關
+  - 渲染或AI圖冒充實機照
+  - 燒字底圖冒充可編輯
+  - 漂浮動畫遮字或造成閱讀暈眩
+
+checklist:
+  - 身份三特徵齊全
+  - 每場景主體可辨且景深三層至少兩層
+  - 膠囊錨點連到真實部位
+  - 規格卡有判定與基準
+  - 玻璃合成底對比小字≥4.5
+  - 真比例與示意標示
+  - 五尺寸截圖與動畫實跑
+  - 自評≥8且三問題已修
+
+topic_binding: none

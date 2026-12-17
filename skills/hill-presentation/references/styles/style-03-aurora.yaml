@@ -1,0 +1,302 @@
+# 03 暗夜極光 深度風格定義 v1 — 生成時依此執行，主題不寫死，平台無關
+# 來源: 上傳 03-aurora.html 實讀量測 (1,551,056 bytes, 12 slide, SVG24, canvas1, table0, img1, --bg#05060A/--v#7C5CFF/--c#22D3EE/--p#F472B6，僅三強調色有hex其餘漸層透明)
+# 原圖出處: lanshu https://ppt.lanshuagent.com/ 與 https://github.com/cclank/lanshu-html-ppt-templates (assets/thumbs/03-aurora.jpg)，僅內部對照，學皮不複製交付
+# 用法: 先拆主題(系統/能力/證據/節奏)，再套本檔語言；主題元素不得寫入本檔
+id: 03-aurora
+name: 03 暗夜極光
+version: 1
+status: trial-uninspected
+source: lanshu-03-aurora
+positioning: 暗夜中的光帶系統：極光漸層與玻璃卡承載科技感，證據在光中浮現而非堆疊
+fit:
+- ai-product
+- tech-launch
+- platform
+- data-platform
+- keynote
+sacrifice: print-projection-safety
+formats:
+- dynamic-html
+- html-ppt-imitating
+- native-pptx
+density: medium
+identity:
+- 近黑底#05060A＋極光三色光帶（紫#7C5CFF/青#22D3EE/粉#F472B6漸層透明流動）：光是背景系統不是裝飾貼紙
+- 玻璃卡（backdrop blur＋細亮邊）浮於光帶之上，卡內文字對比以最亮光帶處驗算
+- 發光數據錨點：關鍵數字以青色光暈放大，圖表線條帶glow但數值真比例可讀
+palette:
+  tokens:
+    bg:
+      hex: '#05060A'
+      role: 近黑底（原--bg）
+    letterbox:
+      hex: '#020306'
+      role: letterbox（原--letterbox）
+    fg:
+      hex: '#EDEEF5'
+      role: 主字
+      contrast_on_bg: 17.5
+    violet:
+      hex: '#7C5CFF'
+      role: 極光紫/主序列
+      contrast_on_bg: 4.66
+      note: 小字勉強達標，優先大字圖形
+    cyan:
+      hex: '#22D3EE'
+      role: 極光青/關鍵數據
+      contrast_on_bg: 11.21
+    pink:
+      hex: '#F472B6'
+      role: 極光粉/輔助序列
+      contrast_on_bg: 7.65
+    violet_light:
+      hex: '#9A8BFF'
+      role: 淺紫文字版
+      contrast_on_bg: 7.24
+    glass:
+      hex: '#14161F'
+      role: 玻璃卡實色fallback（我方補）
+      note: 漸層透明無hex，列印/PPTX用此實色
+  ratio:
+    bg: 70
+    aurora_gradient: 15
+    glass_card: 10
+    glow_data: 5
+  semantic:
+    key:
+      fg: '#22D3EE'
+      label: 關鍵
+    main_series:
+      fg: '#9A8BFF'
+      label: 主序列
+    aux_series:
+      fg: '#F472B6'
+      label: 輔助序列
+    risk:
+      fg: '#F472B6'
+      label: 風險
+      note: 與輔助同色靠標籤區分
+typography:
+  roles:
+    display:
+      family: Space Grotesk, Noto Sans TC, PingFang TC
+      use: 封面/主張/大數字
+    info_sans:
+      family: Inter, Noto Sans TC, PingFang TC, Microsoft JhengHei
+      use: 內文/表格，原模板SC交付換TC
+    mono_label:
+      family: JetBrains Mono, ui-monospace
+      use: 標籤/數據/編號
+  scale_px_1920:
+    cover: 72
+    page_title: 48
+    subtitle: 24
+    body: 20
+    table: 18
+    caption: 16
+    note_source: 14
+    kicker: 14
+  weight:
+    title: 700
+    body: 400
+    emphasis: 700
+  line_height:
+    title: 1.15
+    body: 1.6
+    caption: 1.5
+  rules:
+  - 發光只給關鍵數字不給內文
+  - 玻璃卡內小字以最亮背景驗對比
+  - 漸層文字只給封面主張
+layout:
+  stage:
+    w: 1920
+    h: 1080
+    mode: scale-to-fit-letterbox
+    one_page_at_a_time: true
+  margin_px: 72
+  grid:
+    columns: 12
+    card_gap_px: 24
+    radius_px: 20
+  page_anatomy:
+  - kicker左上
+  - 主張標題
+  - 玻璃卡證據區
+  - 極光光帶背景層
+  - 來源左下
+  - 頁碼右下
+  page_roles:
+  - cover
+  - agenda
+  - statement
+  - capabilities
+  - workbench
+  - architecture
+  - impact-data
+  - proof
+  - pricing
+  - roadmap
+  - close
+  rhythm: 光帶強弱隨頁面情緒：封面/高潮光最盛，證據頁光退為背景；不連續三頁同強度
+  cover:
+    layout: 置中主張加極光光帶加玻璃KPI卡
+    content: 主張加副標
+    visual: 光帶與主題向量融合
+  closing:
+    layout: 光帶收束加主張
+    content: 主張重述加行動
+components:
+  glass_card:
+    rule: backdrop blur加1px亮邊加實色fallback，卡內對比以最亮光帶驗算≥4.5
+    test: 關閉blur與漸層後仍可讀
+  glow_number:
+    rule: 一頁一發光關鍵數字加單位基準
+    test: 去glow後數字仍清楚
+  source_note:
+    position: 左下
+    size: 14
+    content: 來源與證據等級
+  table:
+    header_bg: glass
+    header_fg: cyan
+    zebra: none-靠細線
+    numeric_align: right
+  chart:
+    rules:
+    - 真比例
+    - 軸標單位與範圍
+    - 未知值不用長度面積編碼
+    - 定性用●◐○矩陣不用假長條
+    - 示意圖明標非實測
+    - 序列紫青粉固定對應，標籤文字fg
+    - glow不改變長度比例
+  badge_number:
+    rule: 字級約直徑一半，粗體，雙軸置中，文字框與圓同尺寸同心
+visual_assets:
+  icon:
+    style: Lucide式 24x24 stroke1.8 round，單色cyan或fg
+    rule: 同概念同icon全份一致
+    per_page_max: 6
+    placement:
+    - 能力卡列首
+    - 架構節點
+    forbidden:
+    - icon代替數據標籤
+    - 裝飾性無意義icon
+    - 一頁混兩種icon風格
+    - 彩色emoji式icon
+  logo:
+    rule: 只在封面與結尾小尺寸，無授權改文字字標不仿製
+    size_px_1920:
+      cover_max_h: 56
+      page_corner_max_h: 28
+    clear_space: logo高度一半
+  vector_illustration:
+    style: 光帶向量加細線架構：漸層路徑blur，節點玻璃質感
+    uses:
+    - 封面光帶
+    - 架構圖
+    - 工作台示意
+    rules:
+    - 標示意
+    - 非等比明標
+    - 節點有標籤
+    - 主題拆解產出不慣性複用
+    - 不用幾何形狀隨便兜
+    - 無字底圖文字另疊
+  imagery:
+    photo: 原則不用照片；產品截圖置玻璃框內標來源，渲染圖不得稱實機照
+    ai_image: 標AI示意，無字底圖，文字另以文字框疊加，渲染圖不得稱實機照
+    format:
+      menu_and_web: webp
+      pptx: png或svg轉png
+      note: webp體積小約25-35%但舊軟體相容差，交付前驗接收者預覽
+html_implementation:
+  tokens_to_css_vars: palette.tokens一對一映射:root變數，正文CSS不寫死hex
+  stage: 1920x1080 scale-to-fit置中letterbox，鍵盤/點擊翻頁，全螢幕；手機直式單欄捲動fallback
+  animation:
+    entry_system: '原模板keyframes: drift/flow/pulse/spin/sweep/blink/floor/enter/rise/drop/left/right/fade/zoom/blur/wipe系/draw/grow-x/grow-y，--a控制；簽名為光帶drift/flow與數據grow'
+    rules:
+    - 揭示順序等於論證順序
+    - 圖表終值等於真值
+    - 不遮字
+    - 可暫停
+    - prefers-reduced-motion全關且內容全可見
+    - 靜態感不合格
+  interaction:
+  - 卡片hover微光
+  - 圖表hover顯示數值單位
+  accessibility:
+  - focus-visible 2px cyan外框offset3px
+  - 圖表role=img加aria-label含結論
+  - 表格用真table加scope
+  - reduced-motion停光帶流動
+  pptx_degrade: 動畫降級為編號分步揭示，資訊不丟；文字表格標籤原生可編輯，只有無字底圖插圖可為圖片；矩陣預設群組文字框格，原生表格須先在接收者預覽驗證可見；玻璃卡降實色#14161F，漸層底圖無字
+menu_expand:
+  one_liner: positioning
+  identity_three: identity
+  tags:
+    tone: 近黑極光紫青粉玻璃
+    font: Space Grotesk主張加Inter資訊
+    layout: 玻璃卡浮於光帶
+    density: density
+    animation: 光帶流動加數據grow
+  palette_strip: palette.tokens
+  fit_and_sacrifice:
+  - fit
+  - sacrifice
+  components_preview:
+  - glass_card
+  - glow_number
+  - table
+  - chart
+  visual_assets_summary: visual_assets
+  forbidden_summary: forbidden
+  checklist_summary: checklist
+  source_credit: source
+animation:
+  transition:
+    duration_s: 0.8
+    easing: cubic-bezier(.4,0,.2,1)
+  entry: enter-rise
+  data:
+  - 條形grow真比例
+  - 光帶flow
+  - 數字計數至真值
+  ambient: aurora-drift
+  rules:
+  - 貼論證順序
+  - 不遮字
+  - 可暫停
+  - 尊重reduced-motion
+responsive:
+  breakpoints_px:
+  - 1366
+  - 820
+  - 768
+  - 390
+  mobile: 玻璃卡單欄，光帶降強度保對比，表格橫捲關鍵列固定
+  note: 原模板僅900px斷點與print/reduced-motion，五尺寸為我方補強未截圖驗證
+pptx:
+  editable: 標題內文圖說表格文字全可編輯
+  only_background_image: true
+  font_fallback: 中文Microsoft JhengHei或Noto Sans TC，Space Grotesk缺字降級Arial並揭露
+  matrix_rule: 群組化可編輯文字框格加誠實降級宣稱，原生表格先驗接收者預覽
+forbidden:
+- 玻璃卡小字對比未驗最亮光帶
+- 漸層透明當唯一底色無實色fallback
+- 列印投影未警告暗底風險
+- 發光內文與彩虹漸層字濫用
+- 假比例發光圖表
+- 燒字底圖冒充可編輯
+checklist:
+- 身份三特徵齊全
+- 玻璃卡最亮處對比≥4.5
+- 實色fallback可讀
+- 圖表真比例序列固定
+- 列印投影風險已揭露
+- 五尺寸截圖與動畫實跑
+- 自評≥8且三問題已修
+print_projection_risk: 暗底加漸層透明在列印與低亮投影易糊成黑塊；交付須附淺底列印版或明標僅螢幕簡報，玻璃卡與光帶在PPTX降實色
+topic_binding: none

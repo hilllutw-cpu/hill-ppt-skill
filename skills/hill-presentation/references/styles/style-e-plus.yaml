@@ -1,0 +1,337 @@
+# E+ 進階北歐 深度風格定義 v1 — 生成時依此執行，主題不寫死，平台無關
+# 來源: 我方家風格定義，非模板量測；骨架沿用E綠(style-e-green.yaml v3)，皮以09北歐自然為基準，色票以菜單卡面為準
+# 色票差異註記: 卡面米白#F7F3EA/鼠尾草#A8BFA5/深苔#3E5641/陶土#C08552/霧藍#8FA8B8；摘要另記鼠尾草#8FA998/原木#B08968，並列保留、以卡面為準
+# 原圖出處: lanshu https://ppt.lanshuagent.com/ 與 https://github.com/cclank/lanshu-html-ppt-templates (09-organic僅內部對照)，學皮不複製交付
+# 用法: 先拆主題(主角/場景/道具/情緒/主張/證據)，再套本檔語言；主題元素不得寫入本檔
+id: e-plus
+name: E+ 進階北歐
+version: 1
+status: trial-uninspected
+source: house-style-e-plus-nordic-skin-e-bone
+positioning: 北歐皮、E骨：自然材質感與呼吸留白包裹證據判定，溫暖可信但不犧牲決策清晰度
+fit:
+- technical-spec
+- product-analysis
+- decision
+- evidence-report
+- brand-story
+sacrifice: wow-factor
+formats:
+- html-ppt-imitating
+- dynamic-html
+- native-pptx
+density: medium
+identity:
+- 深苔#3E5641滿版呼吸頁與米白#F7F3EA證據頁交替，鼠尾草/陶土/霧藍只作材質色塊與標記不作小字
+- 判斷句標題左上＋主題chip右上＋底部全寬行動條（E骨）：標題是可被挑戰的結論，不是名詞短語
+- 三角色字體＋語意雙重編碼：襯線只給主張、黑體給資訊、等寬給標籤數字；語意色必配文字標籤與邊框
+palette:
+  tokens:
+    bg:
+      hex: '#F7F3EA'
+      role: 米白證據頁底
+    deep:
+      hex: '#3E5641'
+      role: 深苔滿版頁底與主標題
+      contrast_on_bg: 7.26
+    sage:
+      hex: '#A8BFA5'
+      role: 鼠尾草材質色塊/填充
+      contrast_on_bg: 1.78
+      contrast_on_deep: 4.08
+      note: 不作小字，深底僅大字或圖形
+    sage_alt:
+      hex: '#8FA998'
+      role: 摘要記錄之鼠尾草（差異保留）
+      contrast_on_bg: 2.29
+      note: 以卡面sage為準，不作文字
+    clay:
+      hex: '#C08552'
+      role: 陶土點綴/關鍵標記圖形
+      contrast_on_bg: 2.82
+      note: 不作小字，文字改deep
+    wood_alt:
+      hex: '#B08968'
+      role: 摘要記錄之原木（差異保留）
+      contrast_on_bg: 2.86
+      note: 不作文字
+    mist:
+      hex: '#8FA8B8'
+      role: 霧藍輔助色塊/次序列圖形
+      contrast_on_bg: 2.24
+      note: 不作小字
+    on_deep:
+      hex: '#F7F3EA'
+      role: 深底文字
+      contrast_on_deep: 7.26
+    body:
+      hex: '#3E5641'
+      role: 內文（同deep）
+      contrast_on_bg: 7.26
+    line:
+      hex: '#D8CFBB'
+      role: 分隔線/卡框（我方補）
+      note: 不作文字
+  ratio:
+    bg: 68
+    deep: 20
+    sage_mist: 7
+    clay: 2
+    semantic: 3
+  semantic:
+    conclusion:
+      fg: '#3E5641'
+      bg: '#E4EBDD'
+      label: 結論
+    key:
+      fg: '#3E5641'
+      label: 關鍵
+      note: 陶土圖形標記加文字，不靠色單獨編碼
+    risk:
+      fg: '#9C4030'
+      bg: '#F7E3DE'
+      label: 風險
+    neutral:
+      fg: '#546A78'
+      bg: '#E6EDF1'
+      label: 中性
+typography:
+  roles:
+    display_serif:
+      family: Playfair Display, Noto Serif TC, Songti TC, serif
+      use: 封面與呼吸頁主張句only
+    info_sans:
+      family: Noto Sans TC, PingFang TC, Microsoft JhengHei
+      use: 標題/內文/表格
+    mono_label:
+      family: JetBrains Mono, ui-monospace
+      use: 英文小標/chip/數字標籤
+  scale_px_1920:
+    cover_claim: 72
+    page_title: 44
+    subtitle: 24
+    body: 20
+    table: 18
+    note_source: 14
+    kicker: 15
+  weight:
+    title: 700
+    body: 400
+    emphasis: 700
+  line_height:
+    title: 1.15
+    body: 1.6
+    caption: 1.5
+  rules:
+  - 數字放大成視覺錨點
+  - 一頁至多一個巨型數字
+  - 標題判斷句不超過兩行
+  - 襯線不進表格內文
+layout:
+  stage:
+    w: 1920
+    h: 1080
+    mode: scale-to-fit-letterbox
+    one_page_at_a_time: true
+  margin_px: 64
+  grid:
+    columns: 12
+    card_gap_px: 24
+    section_gap_px: 32
+    radius_px: 22
+  page_anatomy:
+  - kicker左上
+  - 判斷句標題左上
+  - 副標
+  - chip右上
+  - 證據區卡片格
+  - 底部全寬行動條
+  - 來源左下
+  - 頁碼右下
+  page_roles:
+  - cover
+  - chapter
+  - claim
+  - evidence
+  - matrix
+  - price
+  - decision
+  - risk
+  - closing
+  rhythm: 滿版深苔（封面/呼吸/結尾）與米白證據頁交替；高潮不集中前四頁；呼吸頁不放行動條；頁數由內容生成不限10頁
+  cover:
+    layout: 左主張右視覺
+    kpi_cards: 3
+    visual: 主題拆解產出的主角/場景插圖或向量，材質感無字並標示意
+  closing:
+    layout: 深苔滿版
+    content: 主張重述加大數字加行動
+components:
+  chip:
+    bg: '#E4EBDD'
+    fg: '#3E5641'
+    radius: pill
+    content: 主題或章節
+  tint_card:
+    bg:
+    - '#EFF3E8'
+    - '#F3EDE0'
+    - '#E8EEF2'
+    radius: 22
+    shadow: soft
+    marker: 小方塊標記
+  action_bar:
+    width: full
+    bg: deep
+    fg: on_deep
+    content: 本頁判定或下一步一句
+  source_note:
+    position: 左下
+    size: 14
+    content: 來源與證據等級
+  table:
+    header_bg: deep
+    header_fg: on_deep
+    zebra: tint
+    numeric_align: right
+  chart:
+    rules:
+    - 真比例
+    - 軸標單位與範圍
+    - 未知值不用長度面積編碼
+    - 定性用●◐○矩陣不用假長條
+    - 示意圖明標非實測
+    - 序列色sage/mist只作填充，標籤文字用deep
+  badge_number:
+    rule: 字級約直徑一半，粗體，雙軸置中，文字框與圓同尺寸同心
+visual_assets:
+  icon:
+    style: Lucide式 24x24 stroke1.8 round caps，單色deep
+    rule: 同概念同icon全份一致
+    per_page_max: 6
+    placement:
+    - chip旁
+    - 卡片列首
+    - 行動條
+    forbidden:
+    - icon代替數據標籤
+    - 裝飾性無意義icon
+    - 一頁混兩種icon風格
+    - 彩色emoji式icon
+  logo:
+    rule: 只在封面與結尾小尺寸，無授權改文字字標不仿製
+    size_px_1920:
+      cover_max_h: 56
+      page_corner_max_h: 28
+    clear_space: logo高度一半
+  vector_illustration:
+    style: 細線向量加材質色塊：sage/mist/clay平塗，deep線1.5-2px
+    uses:
+    - 封面主角
+    - 場景示意
+    - 流程節點
+    rules:
+    - 標示意
+    - 非等比明標
+    - 節點有標籤
+    - 主題拆解產出不慣性複用
+    - 不用幾何形狀隨便兜
+    - 無字底圖文字另疊
+  imagery:
+    photo: 僅真實場景照並標來源，自然光優先，渲染圖不得稱實機照
+    ai_image: 標AI示意，無字底圖，文字另以文字框疊加，渲染圖不得稱實機照
+    format:
+      menu_and_web: webp
+      pptx: png或svg轉png
+      note: webp體積小約25-35%但舊軟體相容差，交付前驗接收者預覽
+html_implementation:
+  tokens_to_css_vars: palette.tokens一對一映射:root變數，正文CSS不寫死hex
+  stage: 1920x1080 scale-to-fit置中letterbox，鍵盤/點擊翻頁，全螢幕；手機直式單欄捲動fallback
+  animation:
+    entry_system: 沿用E綠rise-fade與數字跳動、條形grow真比例、逐列reveal；材質色塊緩入不搶證據
+    rules:
+    - 揭示順序等於論證順序
+    - 圖表終值等於真值
+    - 不遮字
+    - 可暫停
+    - prefers-reduced-motion全關且內容全可見
+    - 靜態感不合格
+  interaction:
+  - chip跳章節
+  - 圖表hover顯示數值與單位
+  accessibility:
+  - focus-visible 2px deep外框offset3px
+  - 圖表role=img加aria-label含結論
+  - 表格用真table加scope
+  pptx_degrade: 動畫降級為編號分步揭示，資訊不丟；文字表格標籤原生可編輯，只有無字底圖插圖可為圖片；矩陣預設群組文字框格，原生表格須先在接收者預覽驗證可見
+menu_expand:
+  one_liner: positioning
+  identity_three: identity
+  tags:
+    tone: 米白深苔鼠尾草陶土
+    font: 襯線主張加黑體資訊加等寬標籤
+    layout: 判斷句加chip加行動條
+    density: density
+    animation: rise-fade加數字跳動
+  palette_strip: palette.tokens
+  fit_and_sacrifice:
+  - fit
+  - sacrifice
+  components_preview:
+  - chip
+  - tint_card
+  - action_bar
+  - table
+  - chart
+  visual_assets_summary: visual_assets
+  forbidden_summary: forbidden
+  checklist_summary: checklist
+  source_credit: source
+animation:
+  transition:
+    duration_s: 0.6
+    easing: cubic-bezier(.4,0,.2,1)
+  entry: rise-fade
+  data:
+  - 數字跳動
+  - 條形真比例展開
+  - 逐列reveal
+  ambient: subtle-only
+  rules:
+  - 貼論證順序
+  - 不遮字
+  - 可暫停
+  - 尊重reduced-motion
+responsive:
+  breakpoints_px:
+  - 1366
+  - 820
+  - 768
+  - 390
+  mobile: 單欄捲動fallback，表格改標籤堆疊列
+  note: 家風格定義未截圖驗證，五尺寸首次實用時驗
+pptx:
+  editable: 標題內文圖說表格文字全可編輯
+  only_background_image: true
+  font_fallback: 中文Microsoft JhengHei或Noto Sans TC，襯線標題缺字時降級粗黑並揭露
+  matrix_rule: 群組化可編輯文字框格加誠實降級宣稱，原生表格先驗接收者預覽
+forbidden:
+- sage/clay/mist作米白底小字
+- 漸層文字與彩虹漸層底
+- 假圖表/假比例/未知值量化編碼
+- 燒入文字的底圖與整頁截圖冒充原生
+- 均勻卡片格加單一字體的平淡版式
+- 幾何形狀隨便兜的示意圖與大片空白
+- 把E+宣稱為模板量測結果
+- 主題專屬元素寫死進風格定義
+checklist:
+- 身份三特徵逐頁可見
+- 每頁標題為判斷句
+- 色票僅用tokens與semantic，對比小字≥4.5
+- 三角色字體正確
+- 語意色雙重編碼
+- 圖表真比例單位分軸
+- 來源左下頁碼右下齊全
+- 五尺寸截圖與動畫實跑
+- 自評≥8且三問題已修
+topic_binding: none

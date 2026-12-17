@@ -1,0 +1,305 @@
+# 01 瑞士國際主義 深度風格定義 v1 — 生成時依此執行，主題不寫死，平台無關
+# 來源: 上傳 01-swiss.html 實讀量測 (1,062,753 bytes, 10 slide: cover/agenda/statement/retro/principles/arch/tokens/impact/roadmap/close, SVG1, canvas0, table0, img1)
+# 原圖出處: lanshu https://ppt.lanshuagent.com/ 與 https://github.com/cclank/lanshu-html-ppt-templates (assets/thumbs/01-swiss.jpg)，僅內部對照，學皮不複製交付
+# 用法: 先拆主題(系統/規則/證據/取捨)，再套本檔語言；主題元素不得寫入本檔
+id: 01-swiss
+name: 01 瑞士國際主義
+version: 1
+status: trial-uninspected
+source: lanshu-01-swiss
+positioning: 網格即論證：秩序、比例與留白本身就是說服力，紅色塊是結構不是裝飾
+fit:
+- design-system
+- brand-guideline
+- technical-spec
+- data-report
+- architecture
+sacrifice: emotional-warmth
+formats:
+- native-pptx
+- html-ppt-imitating
+- dynamic-html
+density: medium
+identity:
+- 嚴格網格與左對齊：所有元素吸附欄線，標題/數字/色塊共享同一欄寬，破格必有理由
+- 紙白#F2F1EC＋墨#111110＋瑞士紅#E3221B大色塊（原作紅約30%色塊面積，非細線點綴）：紅承擔章節/主張/關鍵數據的結構重量
+- 無襯線單一字體家族靠字級字重拉階層，圖表真比例且數字本身是版面主角
+palette:
+  tokens:
+    bg:
+      hex: '#F2F1EC'
+      role: 紙白底（原--paper）
+    ink:
+      hex: '#111110'
+      role: 墨/主字/letterbox
+      contrast_on_bg: 16.71
+    red:
+      hex: '#E3221B'
+      role: 瑞士紅大色塊/主張
+      contrast_on_bg: 4.12
+      note: 紙白底小字不足4.5，大字或色塊白字用
+    on_red:
+      hex: '#FFFFFF'
+      role: 紅色塊上文字
+      contrast_on_bg: 4.66
+      note: 對比指白字對紅底4.66
+    body:
+      hex: '#3D3D3A'
+      role: 內文
+      contrast_on_bg: 9.64
+    mute:
+      hex: '#5E5D58'
+      role: 輔助字（我方加深，原#85847E僅3.32）
+      contrast_on_bg: 5.83
+    mute_orig:
+      hex: '#85847E'
+      role: 原--mute
+      contrast_on_bg: 3.32
+      note: 不作小字
+    rule:
+      hex: '#C8C7C0'
+      role: 分隔線
+      note: 不作文字
+  ratio:
+    bg: 58
+    ink: 10
+    red_block: 30
+    semantic: 2
+  semantic:
+    key:
+      fg: '#E3221B'
+      label: 關鍵
+      note: 紅色塊加文字標籤雙重編碼
+    baseline:
+      fg: '#5E5D58'
+      label: 對照/基準
+    risk:
+      fg: '#E3221B'
+      label: 風險
+      note: 與關鍵同色靠標籤區分
+typography:
+  roles:
+    sans:
+      family: Inter Tight, Noto Sans TC, PingFang TC, Microsoft JhengHei
+      use: 全部文字，原模板SC交付換TC
+    mono_label:
+      family: JetBrains Mono, ui-monospace
+      use: 編號/標籤/數據註記（我方補）
+  scale_px_1920:
+    cover: 120
+    page_title: 56
+    subtitle: 26
+    body: 20
+    table: 18
+    caption: 16
+    note_source: 14
+    kicker: 15
+    giant_number: 236
+  weight:
+    title: 700
+    body: 400
+    emphasis: 700
+  line_height:
+    title: 1.05
+    body: 1.55
+    caption: 1.5
+  rules:
+  - 左對齊不置中（封面主張除外須全份一致）
+  - 字級階梯拉開不靠顏色分階
+  - 數字用tabular-nums
+  - 全大寫kicker字距0.12em
+layout:
+  stage:
+    w: 1920
+    h: 1080
+    mode: scale-to-fit-letterbox
+    one_page_at_a_time: true
+  margin_px: 72
+  grid:
+    columns: 12
+    card_gap_px: 24
+    radius_px: 0
+  page_anatomy:
+  - 編號與kicker左上
+  - 判斷句標題左上
+  - 網格證據區
+  - 紅色塊或紅欄
+  - 來源左下
+  - 頁碼右下
+  page_roles:
+  - cover
+  - agenda
+  - statement
+  - retro-evidence
+  - principles
+  - architecture
+  - tokens-spec
+  - impact-data
+  - roadmap
+  - close
+  rhythm: 紙白網格頁為主，紅色塊頁/紅欄頁作節奏重音；statement頁一句主張加巨型數字；不連續兩頁無紅色結構
+  cover:
+    layout: 左大標題右紅色塊或紅底白字
+    content: 題目加編號加日期佔位不寫死
+    visual: 網格線與色塊構圖，不用照片撐場
+  closing:
+    layout: 紙白或紅底
+    content: 主張重述加下一步
+components:
+  red_block:
+    rule: 紅面積約三成色塊，承載章節/主張/關鍵數字，禁退化成細線或小圓點
+    test: 遮住文字仍看得出紅是結構
+  grid_rule:
+    rule: 元素吸附欄線，間距為8px倍數
+    test: 任一元素左緣可對回欄線
+  giant_number:
+    rule: 一頁一巨型數字加單位加對照基準
+    test: 數字與圖表長度真比例一致
+  source_note:
+    position: 左下
+    size: 14
+    color: mute
+    content: 來源與證據等級
+  table:
+    header_bg: ink
+    header_fg: bg
+    zebra: none-靠rule線
+    numeric_align: right
+  chart:
+    rules:
+    - 真比例
+    - 軸標單位與範圍
+    - 未知值不用長度面積編碼
+    - 定性用●◐○矩陣不用假長條
+    - 示意圖明標非實測
+    - 紅只標主序列，對照用ink/mute
+    - 軸線rule色不搶數據
+  badge_number:
+    rule: 字級約直徑一半，粗體，雙軸置中，文字框與圓同尺寸同心
+visual_assets:
+  icon:
+    style: Lucide式 24x24 stroke2 square caps，單色ink或紅色塊內白
+    rule: 同概念同icon全份一致
+    per_page_max: 6
+    placement:
+    - 原則列首
+    - 架構節點
+    forbidden:
+    - icon代替數據標籤
+    - 裝飾性無意義icon
+    - 一頁混兩種icon風格
+    - 彩色emoji式icon
+  logo:
+    rule: 只在封面與結尾小尺寸，無授權改文字字標不仿製
+    size_px_1920:
+      cover_max_h: 56
+      page_corner_max_h: 28
+    clear_space: logo高度一半
+  vector_illustration:
+    style: 幾何向量：欄線/色塊/真比例條形，零圓角零陰影
+    uses:
+    - 架構圖
+    - 令牌示意
+    - 流程
+    rules:
+    - 標示意
+    - 非等比明標
+    - 節點有標籤
+    - 主題拆解產出不慣性複用
+    - 不用幾何形狀隨便兜
+    - 無字底圖文字另疊
+  imagery:
+    photo: 原則不用照片；真實產品照須裁進網格欄寬並標來源，渲染圖不得稱實機照
+    ai_image: 標AI示意，無字底圖，文字另以文字框疊加，渲染圖不得稱實機照
+    format:
+      menu_and_web: webp
+      pptx: png或svg轉png
+      note: webp體積小約25-35%但舊軟體相容差，交付前驗接收者預覽
+html_implementation:
+  tokens_to_css_vars: palette.tokens一對一映射:root變數，正文CSS不寫死hex
+  stage: 1920x1080 scale-to-fit置中letterbox，鍵盤/點擊翻頁，全螢幕；手機直式單欄捲動fallback
+  animation:
+    entry_system: '原模板keyframes: wipe/wipe-rev/wipe-up/wipe-down/rise/drop/left/right/fade/zoom/blur/draw/grow-x/grow-y，--a/--ad/--d控制；簽名為wipe-rev揭示與grow真比例'
+    rules:
+    - 揭示順序等於論證順序
+    - 圖表終值等於真值
+    - 不遮字
+    - 可暫停
+    - prefers-reduced-motion全關且內容全可見
+    - 靜態感不合格
+  interaction:
+  - 目錄跳頁
+  - 圖表hover顯示數值與單位
+  accessibility:
+  - focus-visible 2px red外框offset3px
+  - 圖表role=img加aria-label含結論
+  - 表格用真table加scope
+  pptx_degrade: 動畫降級為編號分步揭示，資訊不丟；文字表格標籤原生可編輯，只有無字底圖插圖可為圖片；矩陣預設群組文字框格，原生表格須先在接收者預覽驗證可見
+menu_expand:
+  one_liner: positioning
+  identity_three: identity
+  tags:
+    tone: 紙白墨瑞士紅大色塊
+    font: 無襯線單家族字級階層
+    layout: 嚴格網格左對齊
+    density: density
+    animation: wipe揭示加grow真比例
+  palette_strip: palette.tokens
+  fit_and_sacrifice:
+  - fit
+  - sacrifice
+  components_preview:
+  - red_block
+  - grid_rule
+  - giant_number
+  - table
+  - chart
+  visual_assets_summary: visual_assets
+  forbidden_summary: forbidden
+  checklist_summary: checklist
+  source_credit: source
+animation:
+  transition:
+    duration_s: 0.7
+    easing: cubic-bezier(.4,0,.2,1)
+  entry: wipe-rev
+  data:
+  - 條形grow-x真比例
+  - 數字計數至真值
+  - 色塊wipe揭示
+  ambient: none
+  rules:
+  - 貼論證順序
+  - 不遮字
+  - 可暫停
+  - 尊重reduced-motion
+responsive:
+  breakpoints_px:
+  - 1366
+  - 820
+  - 768
+  - 390
+  mobile: 網格收單欄，紅色塊改全寬橫條，巨型數字縮放不溢出
+  note: 原模板僅900px斷點與print/reduced-motion，五尺寸為我方補強未截圖驗證
+pptx:
+  editable: 標題內文圖說表格文字全可編輯
+  only_background_image: true
+  font_fallback: 中文Microsoft JhengHei或Noto Sans TC，英文Inter Tight缺字降級Arial並揭露
+  matrix_rule: 群組化可編輯文字框格加誠實降級宣稱，原生表格先驗接收者預覽
+forbidden:
+- 紅退化成細線/小點裝飾
+- 置中排版與圓角卡片格
+- 假比例圖表
+- mute_orig小字
+- 陰影與漸層
+- 無網格依據的隨意留白
+- 燒字底圖冒充可編輯
+checklist:
+- 身份三特徵齊全
+- 紅色塊面積達結構級
+- 元素吸附欄線
+- 圖表真比例單位齊
+- 對比小字≥4.5
+- 五尺寸截圖與動畫實跑
+- 自評≥8且三問題已修
+topic_binding: none

@@ -1,0 +1,328 @@
+# 08 新中式 深度風格定義 v1 — 生成時依此執行，主題不寫死，平台無關
+# 來源: 上傳 08-oriental.html 實讀量測 (2,546,205 bytes, 12 slide: cover/preface/why/painting/juan/seg/color/route/digital/edu-shop/plan-time/close, SVG27, canvas0, table0, img1)
+# 原圖出處: lanshu https://ppt.lanshuagent.com/ 與 https://github.com/cclank/lanshu-html-ppt-templates (assets/thumbs/08-oriental.jpg)，僅內部對照，學皮不複製交付
+# 用法: 先拆主題(源流/意象/證據/當代轉譯)，再套本檔語言；主題元素不得寫入本檔
+id: 08-oriental
+name: 08 新中式
+version: 1
+status: trial-uninspected
+source: lanshu-08-oriental
+positioning: 以卷為序的東方敘事：宣紙、石青與印章朱紅讓內容如展卷，留白是呼吸不是空缺
+fit:
+- culture
+- heritage
+- brand-story
+- exhibition
+- education
+- premium-product
+sacrifice: data-density
+formats:
+- html-ppt-imitating
+- dynamic-html
+- native-pptx
+density: low
+identity:
+- 宣紙底#F1EADB＋墨#1E1E1C＋石青#1F5E6E山水層次：青綠山水向量與紙紋是場景系統
+- 印章朱紅#B8342A點睛：一頁至多一至兩處印章/朱紅標記，落在主張或落款處，不作大面積底色
+- 卷軸式閱讀節奏與襯線書法字：章節如卷段推進，留白必有意象或呼吸功能，內容不堆滿
+palette:
+  tokens:
+    bg:
+      hex: '#F1EADB'
+      role: 宣紙底（原--paper）
+    paper2:
+      hex: '#E7DCC5'
+      role: 次底（原--paper2）
+      note: 不作文字底小字需另驗
+    silk:
+      hex: '#D3C19C'
+      role: 絹色填充（原--silk）
+      contrast_on_bg: 1.48
+      note: 不作文字
+    qing:
+      hex: '#1F5E6E'
+      role: 石青/主標題序列
+      contrast_on_bg: 6.08
+    lv:
+      hex: '#4F8C78'
+      role: 石綠/輔助圖形
+      contrast_on_bg: 3.27
+      note: 不作小字
+    zhe:
+      hex: '#9A5B3A'
+      role: 赭石/輔助
+      contrast_on_bg: 4.46
+      note: 小字不足4.5，大字或圖形用
+    zhu:
+      hex: '#B8342A'
+      role: 朱紅印章點睛
+      contrast_on_bg: 4.92
+    on_zhu:
+      hex: '#F1EADB'
+      role: 印章內白字
+      contrast_on_bg: 4.92
+      note: 對比指宣紙色字對朱紅底
+    jin:
+      hex: '#B8935A'
+      role: 金箔點綴圖形
+      contrast_on_bg: 2.38
+      note: 不作文字
+    mo:
+      hex: '#1E1E1C'
+      role: 墨/主字
+      contrast_on_bg: 13.94
+    body:
+      hex: '#433D35'
+      role: 內文
+      contrast_on_bg: 8.96
+    mute:
+      hex: '#6B6152'
+      role: 輔助字（我方加深，原#7C7262僅3.95）
+      contrast_on_bg: 5.07
+  ratio:
+    bg: 70
+    qing_lv_mountain: 18
+    mo_text: 7
+    zhu_seal: 2
+    jin_zhe: 3
+  semantic:
+    key:
+      fg: '#B8342A'
+      label: 關鍵/落款
+      note: 印章形加文字雙重編碼
+    main:
+      fg: '#1F5E6E'
+      label: 主序列
+    aux:
+      fg: '#433D35'
+      label: 輔助
+      note: lv/zhe只作圖形不作小字標籤
+typography:
+  roles:
+    serif:
+      family: Noto Serif TC, Source Han Serif TC, Songti TC, serif
+      use: 標題/內文主張，原模板SC交付換TC
+    brush:
+      family: Ma Shan Zheng, Noto Serif TC, KaiTi, serif
+      use: 封面題字/章節字only，不進內文
+    en_serif:
+      family: Cormorant Garamond, Noto Serif TC, serif
+      use: 英文小標/數字點綴
+  scale_px_1920:
+    cover: 110
+    page_title: 48
+    subtitle: 26
+    body: 21
+    table: 19
+    caption: 16
+    note_source: 14
+    kicker: 15
+  weight:
+    title: 700
+    body: 400
+    emphasis: 700
+  line_height:
+    title: 1.3
+    body: 1.75
+    caption: 1.6
+  rules:
+  - 直式題字只給封面章節
+  - 內文行高寬鬆如展卷
+  - 英文小標字距拉開
+layout:
+  stage:
+    w: 1920
+    h: 1080
+    mode: scale-to-fit-letterbox
+    one_page_at_a_time: true
+  margin_px: 88
+  grid:
+    columns: 12
+    card_gap_px: 28
+    radius_px: 4
+  page_anatomy:
+  - 章節卷段標記
+  - 襯線標題
+  - 意象/證據區
+  - 印章落款
+  - 來源左下
+  - 頁碼右下
+  page_roles:
+  - cover
+  - preface
+  - why-now
+  - origin
+  - scroll-order
+  - segments
+  - color-craft
+  - route
+  - digital-translation
+  - application
+  - plan-time
+  - close
+  rhythm: 展卷推進：全景意象頁與細讀證據頁交替，留白頁必有意象錨點；朱紅出現節奏如落款不連續濫用
+  cover:
+    layout: 宣紙底山水意象加直式或橫式題字加印章
+    content: 題目加副標
+    visual: 主題山水/器物向量無字
+  closing:
+    layout: 宣紙留白加主張加印章落款
+    content: 主張重述加邀請/下一步
+components:
+  seal:
+    rule: 朱紅印章一頁至多1-2處，內文白字，落在主張/落款
+    test: 拿掉印章頁面失去落款感但資訊完整
+  scroll_nav:
+    rule: 卷段導航標示目前段落
+    test: 任一頁知在卷中何處
+  whitespace:
+    rule: 留白必有意象/呼吸/對比功能並能說明
+    test: 空白區可指認功能，非內容不足
+  source_note:
+    position: 左下
+    size: 14
+    content: 來源與證據等級
+  table:
+    header_bg: qing
+    header_fg: bg
+    zebra: paper2
+    numeric_align: right
+  chart:
+    rules:
+    - 真比例
+    - 軸標單位與範圍
+    - 未知值不用長度面積編碼
+    - 定性用●◐○矩陣不用假長條
+    - 示意圖明標非實測
+    - 序列石青為主，朱紅只標關鍵，lv/zhe圖形填充
+  badge_number:
+    rule: 字級約直徑一半，粗體，雙軸置中，文字框與圓同尺寸同心
+visual_assets:
+  icon:
+    style: 原則少用icon；必要時細線單色qing，形制近印章/器物紋樣
+    rule: 同概念同icon全份一致
+    per_page_max: 6
+    placement:
+    - 卷段導航
+    - 路線節點
+    forbidden:
+    - icon代替數據標籤
+    - 裝飾性無意義icon
+    - 一頁混兩種icon風格
+    - 彩色emoji式icon
+  logo:
+    rule: 只在封面與結尾小尺寸，無授權改文字字標不仿製
+    size_px_1920:
+      cover_max_h: 56
+      page_corner_max_h: 28
+    clear_space: logo高度一半
+  vector_illustration:
+    style: 青綠山水向量：層巒SVG路徑加霧帶加皴紋，原模板SVG27為成本警示
+    uses:
+    - 封面山水
+    - 卷段意象
+    - 路線圖
+    - 器物示意
+    rules:
+    - 標示意
+    - 非等比明標
+    - 節點有標籤
+    - 主題拆解產出不慣性複用
+    - 不用幾何形狀隨便兜
+    - 無字底圖文字另疊
+  imagery:
+    photo: 真實文物/場景照標來源，AI意象圖標AI示意無字，渲染圖不得稱實機照；插圖成本高須先估頁數與複用
+    ai_image: 標AI示意，無字底圖，文字另以文字框疊加，渲染圖不得稱實機照
+    format:
+      menu_and_web: webp
+      pptx: png或svg轉png
+      note: webp體積小約25-35%但舊軟體相容差，交付前驗接收者預覽
+html_implementation:
+  tokens_to_css_vars: palette.tokens一對一映射:root變數，正文CSS不寫死hex
+  stage: 1920x1080 scale-to-fit置中letterbox，鍵盤/點擊翻頁，全螢幕；手機直式單欄捲動fallback
+  animation:
+    entry_system: '原模板keyframes: ink/inkwash/mtn/drift/draw/rise/drop/left/right/fade/zoom/blur/wipe系/grow-x/grow-y，--a控制；簽名為inkwash墨韻與mtn山巒揭示、draw卷線'
+    rules:
+    - 揭示順序等於論證順序
+    - 圖表終值等於真值
+    - 不遮字
+    - 可暫停
+    - prefers-reduced-motion全關且內容全可見
+    - 靜態感不合格
+  interaction:
+  - 卷段導航跳頁
+  - 意象hover顯示註解來源
+  accessibility:
+  - focus-visible 2px zhu外框offset3px
+  - 意象role=img加aria-label含主張
+  - 表格用真table加scope
+  pptx_degrade: 動畫降級為編號分步揭示，資訊不丟；文字表格標籤原生可編輯，只有無字底圖插圖可為圖片；矩陣預設群組文字框格，原生表格須先在接收者預覽驗證可見；山水意象為無字底圖，題字印章文字全文字框
+menu_expand:
+  one_liner: positioning
+  identity_three: identity
+  tags:
+    tone: 宣紙石青朱紅印章
+    font: 襯線加書法題字
+    layout: 展卷留白印章落款
+    density: density
+    animation: 墨韻山巒揭示
+  palette_strip: palette.tokens
+  fit_and_sacrifice:
+  - fit
+  - sacrifice
+  components_preview:
+  - seal
+  - scroll_nav
+  - whitespace
+  - table
+  - chart
+  visual_assets_summary: visual_assets
+  forbidden_summary: forbidden
+  checklist_summary: checklist
+  source_credit: source
+animation:
+  transition:
+    duration_s: 1.0
+    easing: cubic-bezier(.4,0,.2,1)
+  entry: inkwash-rise
+  data:
+  - 山巒mtn揭示
+  - 卷線draw
+  - 印章落款fade
+  ambient: mist-drift-subtle
+  rules:
+  - 貼論證順序
+  - 不遮字
+  - 可暫停
+  - 尊重reduced-motion
+responsive:
+  breakpoints_px:
+  - 1366
+  - 820
+  - 768
+  - 390
+  mobile: 意象縮為頁首橫幅，題字改橫式，留白收斂但保留呼吸，表格橫捲
+  note: 原模板僅900px斷點與print/reduced-motion，五尺寸為我方補強未截圖驗證
+pptx:
+  editable: 標題內文圖說表格文字全可編輯
+  only_background_image: true
+  font_fallback: 中文Microsoft JhengHei或Noto Sans TC，書法字缺字降級襯線並揭露，不程式嵌入字型
+  matrix_rule: 群組化可編輯文字框格加誠實降級宣稱，原生表格先驗接收者預覽
+forbidden:
+- 朱紅大面積底色或濫用印章
+- 留白無內容無意象
+- lv/zhe/jin小字
+- 書法字進內文表格
+- 廉價仿古紋樣貼紙
+- 燒字意象圖冒充可編輯
+- 假比例圖表
+checklist:
+- 身份三特徵齊全
+- 印章點睛不濫用
+- 留白有功能
+- 對比小字≥4.5
+- 插圖成本與複用已估
+- 五尺寸截圖與動畫實跑
+- 自評≥8且三問題已修
+illustration_cost: 原模板2.5MB/SVG27顯示山水向量成本最高；新題先定意象頁數、複用母題與降級方案（單色線稿），避免每頁新繪
+topic_binding: none

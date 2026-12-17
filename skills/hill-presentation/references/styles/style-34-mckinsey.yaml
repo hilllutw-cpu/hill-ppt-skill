@@ -1,0 +1,145 @@
+# 34 麥肯錫 深度風格定義 v1 — 生成時依此執行，主題不寫死，平台無關
+# 誠實邊界: 原圖待補，依我方卡面/樣本定義，未宣稱仿效原作完成；補原圖後須重驗。codex-ppt 官方 preview 未取得核准來源，無上傳模板可量測，色票為我方樣本近似值
+# 來源: 菜單 Ver30 卡面定義＋既有實作紀錄；對照來源 codex-ppt https://github.com/ningzimu/codex-ppt-skill 僅內部對照，學皮不複製交付；不冒充麥肯錫官方出品
+# 交付改寫: codex-ppt 本身為整頁圖片式 PPT（文字不可編輯）；我方交付改原生可編輯，圖片式僅探索
+# 分工: 34更克制軸線留白、管理層決策；07主張句證據圖表策略敘事，不混用
+# 用法: 先拆主題(決策問題/結論/證據軸/選項取捨)，再套本檔語言；主題元素不得寫入本檔
+id: 34-mckinsey
+name: 34 麥肯錫
+version: 1
+status: trial-uninspected
+source: "codex-ppt-34-card-definition-original-pending"
+positioning: "管理層決策的克制軸線語言：結論式標題先行、軸線圖表矩陣承證據、大量留白讓判斷不被裝飾干擾"
+fit: [executive-decision, strategy-review, market-analysis, operating-review, board-report]
+sacrifice: emotional-wow
+formats: [native-pptx, html-ppt-imitating, dynamic-html]
+density: medium-high
+
+identity:  # 三特徵，缺一即不是34
+  - "結論式標題：每頁標題是完整判斷句含方向與量級，只讀標題序列即懂全篇結論"
+  - "白#FFFFFF＋深藍#0A1F44＋亮藍#2251FF單強調＋弱化灰#7A8699：藍只標結論數據，灰退後，紅#C0392B只標風險"
+  - "軸線圖表矩陣：圖表有軸線單位基準線，矩陣有判準軸，留白與對齊本身是紀律"
+
+palette:
+  tokens:
+    white: {hex: "#FFFFFF", role: 白底}
+    navy: {hex: "#0A1F44", role: 深藍主標題/主序列, contrast_on_white: 16.25}
+    blue: {hex: "#2251FF", role: 亮藍結論數據/強調, contrast_on_white: 5.69}
+    gray: {hex: "#7A8699", role: 弱化灰輔助序列/註腳, contrast_on_white: 3.69, note: "小字不足4.5，只作圖形/大字/軸標加粗，註腳小字改深灰須另驗"}
+    red: {hex: "#C0392B", role: 警示紅風險/缺口, contrast_on_white: 5.44}
+  ratio: {white: 78, navy_blue: 14, gray: 6, red: 2}
+  semantic:
+    conclusion_data: {fg: "#2251FF", label: 結論數據}
+    baseline: {fg: "#7A8699", label: 基準/對照, note: 圖形用文字加標籤}
+    risk_gap: {fg: "#C0392B", label: "風險/缺口(配▲符號)"}
+
+typography:
+  roles:
+    info_sans: {family: "Helvetica Neue, Noto Sans TC, PingFang TC, Microsoft JhengHei", use: 全篇標題內文圖表}
+    number: {family: "Helvetica Neue, Noto Sans TC, sans-serif", use: 數字等寬對齊}
+  scale_px_1920: {cover: 58, page_title: 40, subtitle: 24, body: 20, table: 18, caption: 15, note_source: 14, kicker: 14}
+  weight: {title: 700, body: 400, emphasis: 700}
+  line_height: {title: 1.22, body: 1.55, caption: 1.5}
+  rules: [標題判斷句不寫主題詞, 每頁一結論, 數字附單位期間口徑, 腳註標來源與定義]
+
+layout:
+  stage: {w: 1920, h: 1080, mode: scale-to-fit-letterbox, one_page_at_a_time: true}
+  margin_px: 88
+  grid: {columns: 12, card_gap_px: 28, radius_px: 2}
+  page_anatomy: [kicker或章節左上, 結論式標題, 軸線圖表/矩陣證據區, 洞察條或So-what, 來源腳註左下, 頁碼右下]
+  page_roles: [cover, executive-summary, situation, complication, analysis-axis, option-matrix, recommendation, roadmap, appendix]
+  rhythm: "白底克制連續推進，深藍只給封面/章節/建議頁；每章末頁回指決策問題"
+  cover: {layout: 白底或深藍左結論右細線圖形, content: 題目加場合日期佔位不寫死, visual: 抽象軸線向量標示意}
+  closing: {layout: 白底簡潔, content: 建議加下一步加待決事項, note: 不誇大效益}
+
+components:
+  conclusion_title: {rule: 判斷句含對象方向量級, test: 只讀標題序列懂結論}
+  axis_chart: {rule: 軸線單位基準線齊，結論序列亮藍其餘灰, test: 遮標題仍可讀趨勢}
+  matrix: {rule: 雙軸判準寫明，四象限標籤與行動意涵, test: 每格有下一步}
+  so_what_bar: {rule: 證據下方一句So-what連回決策, test: 無So-what不上頁}
+  waterfall_bridge: {rule: 起訖值與增減橋接真比例標籤齊, test: 加總可驗}
+  chart: {rules: [真比例, 軸不截斷誤導須明標, 單位期間口徑齊, 未知值不用長度編碼, 示意明標]}
+  badge_number: {rule: 字級約直徑一半, 粗體, 雙軸置中, 文字框與圓同尺寸同心}
+  source_note: {position: 左下腳註, size: 14, color: navy, content: 來源加口徑加日期, note: 灰小字對比不足改深色}
+
+visual_assets:
+  icon:
+    style: "極簡線條icon 24x24 stroke1.6，深藍單色，少用"
+    rule: 同概念同icon全份一致
+    per_page_max: 4
+    placement: [章節標記, 矩陣軸端, 路徑圖節點]
+    forbidden: [彩色icon, 裝飾插圖搶結論]
+  logo:
+    rule: "單位logo只封面/結尾小尺寸，不仿製顧問公司標誌，無授權改文字字標"
+    size_px_1920: {cover_max_h: 48, page_corner_max_h: 24}
+    clear_space: logo高度一半
+  vector_illustration:
+    style: "細線軸線向量：2x2矩陣/瀑布/路徑圖，深藍線亮藍強調灰輔助"
+    uses: [封面軸線, 矩陣, 路徑圖]
+    rules: [標示意, 軸標籤齊, 主題拆解產出不慣性複用]
+  imagery:
+    photo: 原則不用裝飾照，必要時標來源
+    ai_image: 標AI示意，無字底圖，文字另疊加
+    format: {menu_and_web: webp, pptx: png或svg轉png, note: webp體積小約25-35%但舊軟體相容差}
+
+html_implementation:
+  tokens_to_css_vars: "palette.tokens一對一映射:root變數，正文CSS不寫死hex"
+  stage: "1920x1080 scale-to-fit置中letterbox，鍵盤/點擊翻頁；手機直式單欄捲動fallback"
+  animation:
+    entry_system: "克制揭示：標題先入，圖表軸線後數據grow/draw真比例，So-what最後"
+    rules: [順序等於論證順序, 終值真值, 不遮字, 可暫停, reduced-motion全關且內容全可見, 靜態感不合格但不花俏]
+  interaction: [圖表hover數值口徑, 矩陣格hover行動, 腳註可展開]
+  accessibility: [focus-visible 2px blue外框offset3px, 圖表role=img加aria-label含結論, 表格真table加scope]
+  pptx_degrade: "動畫降級為編號分步揭示；標題圖表標籤原生可編輯，只有無字底圖可為圖片；矩陣預設群組文字框格，原生表格先驗接收者預覽"
+
+menu_expand:
+  one_liner: positioning
+  identity_three: identity
+  tags: {tone: 白深藍亮藍克制, font: 無襯線結論標題, layout: 軸線圖表矩陣留白, density: density, animation: 克制數據揭示}
+  palette_strip: palette.tokens
+  fit_and_sacrifice: [fit, sacrifice]
+  components_preview: [conclusion_title, axis_chart, matrix, so_what_bar, waterfall_bridge]
+  visual_assets_summary: visual_assets
+  forbidden_summary: forbidden
+  checklist_summary: checklist
+  source_credit: source
+
+animation:
+  transition: {duration_s: 0.6, easing: "cubic-bezier(.4,0,.2,1)"}
+  entry: fade-rise
+  data: [條形grow-x真比例, 曲線draw, 矩陣逐格reveal]
+  ambient: none
+  rules: [克制, 不遮字, 可暫停, 尊重reduced-motion]
+
+responsive:
+  breakpoints_px: [1366, 820, 768, 390]
+  mobile: 圖表單欄，矩陣改列表，腳註緊跟
+  note: 五尺寸為我方補強未截圖驗證
+
+pptx:
+  editable: 標題內文圖表標籤腳註全可編輯
+  only_background_image: true
+  font_fallback: 中文Microsoft JhengHei或Noto Sans TC
+  matrix_rule: 群組化可編輯文字框格加誠實降級宣稱，原生表格先驗接收者預覽
+  codex_ppt_note: 原作整頁圖片式不可編輯，我方改原生可編輯，圖片式僅探索
+
+forbidden:
+  - 整頁圖片燒字冒充可編輯
+  - 主題詞標題無結論
+  - 截軸誤導或無口徑數字
+  - 灰色小字腳註
+  - 紅色濫用或裝飾搶結論
+  - 冒充顧問公司官方出品
+  - 宣稱已仿效原作完成（原圖待補）
+
+checklist:
+  - 身份三特徵齊全
+  - 標題序列即結論摘要
+  - 軸線單位口徑來源齊
+  - 對比小字≥4.5（灰不作小字）
+  - 真比例與基準線
+  - 五尺寸截圖與動畫實跑
+  - 自評≥8且三問題已修
+  - 原圖補齊後重驗
+
+topic_binding: none

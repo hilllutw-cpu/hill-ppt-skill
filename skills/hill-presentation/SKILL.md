@@ -149,4 +149,18 @@ flowchart TD
 - 05 黑金奢華：`references/styles/style-05-luxury.yaml`（id: 05-luxury, version 1；原 13 黑金樣本歸 05 待依判準重驗，13 須寬銀幕場景敘事）。
 - 23 黑板課堂：`references/styles/style-23-chalkboard.yaml`（id: 23-chalkboard, version 1）。
 - 20 地球儀敘事：`references/styles/style-20-globe.yaml`（id: 20-globe, version 1）。
-- 菜單展開區由 YAML 欄位生成，不另寫文案；目前菜單 Ver30（E綠＋07＋22＋21＋28＋05＋23＋20 共 8 卡展開區讀 YAML），取代 Ver29。
+- E+（北歐皮E骨，家風格）：`references/styles/style-e-plus.yaml`（id: e-plus, version 1）。
+- 01 瑞士版：`references/styles/style-01-swiss.yaml`（id: 01-swiss, version 1）。
+- 13 電影版（寬銀幕場景敘事，金色不得主強調）：`references/styles/style-13-cinematic.yaml`（id: 13-cinematic, version 1）。
+- 03 暗夜極光：`references/styles/style-03-aurora.yaml`（id: 03-aurora, version 1）。
+- 08 新中式：`references/styles/style-08-oriental.yaml`（id: 08-oriental, version 1）。
+- 16 空間介面：`references/styles/style-16-spatial.yaml`（id: 16-spatial, version 1）。
+- 26 報紙頭版：`references/styles/style-26-newspaper.yaml`（id: 26-newspaper, version 1）。
+- 29 地鐵線路：`references/styles/style-29-metro.yaml`（id: 29-metro, version 1）。
+- 31 手繪技術（原圖待補）：`references/styles/style-31-handdrawn-tech.yaml`（id: 31-handdrawn-tech, version 1）。
+- 32 手繪白板（原圖待補）：`references/styles/style-32-whiteboard.yaml`（id: 32-whiteboard, version 1）。
+- 33 復古扁平（原圖待補）：`references/styles/style-33-retro-flat.yaml`（id: 33-retro-flat, version 1）。
+- 34 麥肯錫（原圖待補）：`references/styles/style-34-mckinsey.yaml`（id: 34-mckinsey, version 1）。
+- 35 科學答辯（原圖待補）：`references/styles/style-35-scientific-defense.yaml`（id: 35-scientific-defense, version 1）。
+- 36 教學課件（原圖待補）：`references/styles/style-36-teaching.yaml`（id: 36-teaching, version 1）。
+- 菜單展開區由 YAML 欄位生成，不另寫文案；目前菜單 Ver31（22 卡展開區全數讀 YAML），取代 Ver30。31–36 原圖待補，YAML 依我方卡面定義，補原圖後重驗。

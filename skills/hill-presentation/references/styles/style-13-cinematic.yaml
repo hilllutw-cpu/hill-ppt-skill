@@ -1,0 +1,286 @@
+# 13 電影敘事 深度風格定義 v1 — 生成時依此執行，主題不寫死，平台無關
+# 來源: 上傳 13-cinematic.html 實讀量測 (1,414,545 bytes, 12 shot, SVG3, canvas1, table0, img1, --lb:138px黑邊, --fg#F1F4F6, --warm#FFD9A0)
+# 原圖出處: lanshu https://ppt.lanshuagent.com/ 與 https://github.com/cclank/lanshu-html-ppt-templates (assets/thumbs/13-cinematic.jpg)，僅內部對照，學皮不複製交付
+# 用法: 先拆主題(主角/場景/衝突/轉折/結局主張)，再套本檔語言；主題元素不得寫入本檔
+id: 13-cinematic
+name: 13 電影敘事
+version: 1
+status: trial-uninspected
+source: lanshu-13-cinematic
+positioning: 用鏡頭說主張：寬銀幕黑邊、全幅場景與字幕式主張讓觀眾先入戲，再接受證據
+fit:
+- brand-film
+- product-launch
+- story-report
+- vision
+- keynote-opening
+sacrifice: data-density
+formats:
+- dynamic-html
+- html-ppt-imitating
+- native-pptx
+density: low
+identity:
+- 寬銀幕黑邊（原--lb:138px上下黑邊）＋全幅場景：畫面是鏡頭不是卡片牆，文字活在場景裡
+- 字幕式主張：每鏡一句短主張置於畫面下三分之一，如字幕般可默念，證據以場景道具/標註呈現不堆表格
+- 鏡頭語言節奏：全景—特寫—轉折—收束的shot序列，暖光#FFD9A0只作場景光源不作品牌強調色
+palette:
+  tokens:
+    bg:
+      hex: '#000000'
+      role: 黑邊/letterbox底
+    deep:
+      hex: '#0F1821'
+      role: 場景深底（原模板場景色）
+    fg:
+      hex: '#F1F4F6'
+      role: 字幕主張/主字
+      contrast_on_bg: 19.01
+      contrast_on_deep: 16.21
+    warm:
+      hex: '#FFD9A0'
+      role: 場景暖光/光源
+      contrast_on_bg: 15.68
+      note: 只作光源與場景高光，禁作主強調/按鈕/標籤色
+    dim:
+      hex: '#B9C0C7'
+      role: 次要字幕（我方由rgba .55換實色）
+      contrast_on_bg: 11.43
+      note: 我方實色換算後實算
+  ratio:
+    scene: 78
+    black_bar: 15
+    fg_text: 5
+    warm_light: 2
+  semantic:
+    claim:
+      fg: '#F1F4F6'
+      label: 主張字幕
+    evidence:
+      fg: '#F1F4F6'
+      label: 證據標註
+      note: 靠位置與標籤區分不靠金色
+typography:
+  roles:
+    serif_claim:
+      family: Noto Serif TC, Songti TC, serif
+      use: 片名/章節/主張字幕，原模板SC交付換TC
+    info_sans:
+      family: Inter, Noto Sans TC, PingFang TC
+      use: 標註/數據/片尾字幕
+    mono_label:
+      family: IBM Plex Mono, ui-monospace
+      use: 場記/時間碼式標籤
+  scale_px_1920:
+    cover: 96
+    page_title: 54
+    subtitle_claim: 34
+    body: 20
+    caption: 16
+    note_source: 14
+    kicker: 14
+  weight:
+    title: 700
+    body: 400
+    emphasis: 700
+  line_height:
+    title: 1.2
+    body: 1.6
+    caption: 1.5
+  rules:
+  - 一鏡一句主張不超過兩行
+  - 字幕不遮場景主角
+  - 數據以標註出現必帶單位與來源
+layout:
+  stage:
+    w: 1920
+    h: 1080
+    mode: scale-to-fit-letterbox
+    one_page_at_a_time: true
+  margin_px: 96
+  grid:
+    columns: 12
+    card_gap_px: 24
+    radius_px: 0
+    letterbox_bar_px: 138
+  page_anatomy:
+  - 上下黑邊
+  - 全幅場景
+  - 字幕主張下三分之一
+  - 場景標註
+  - 來源小字黑邊內
+  - 鏡號右下
+  page_roles:
+  - opening-title
+  - establishing
+  - inciting
+  - journey-evidence
+  - closeup-detail
+  - turning-point
+  - climax-claim
+  - resolution
+  - credits-closing
+  rhythm: 全景建立—特寫證據—轉折—高潮主張—收束；黑邊恆定，場景色溫隨敘事推進；數據頁仍是鏡頭不是報表
+  cover:
+    layout: 全幅場景加片名置中或下三分之一
+    content: 片名加副標加出品佔位不寫死
+    visual: 主題場景全幅圖無字，文字另疊
+  closing:
+    layout: 場景淡出加主張重述
+    content: 結局主張加下一步加片尾式來源
+components:
+  letterbox:
+    rule: 上下黑邊138px（1920寬基準）恆定，內容不侵入黑邊除來源與鏡號
+    test: 任一鏡截圖可見寬銀幕比例
+  subtitle_claim:
+    rule: 一句主張下三分之一，襯線，行寬不超過畫面60%
+    test: 只讀字幕序列能複述故事與主張
+  scene_annotation:
+    rule: 數據標註錨定場景道具，細線引出，帶單位來源
+    test: 標註離開場景即失去意義者合格
+  source_note:
+    position: 黑邊內左下
+    size: 14
+    content: 來源與證據等級
+  chart:
+    rules:
+    - 真比例
+    - 軸標單位與範圍
+    - 未知值不用長度面積編碼
+    - 定性用●◐○矩陣不用假長條
+    - 示意圖明標非實測
+    - 圖表降為場景內標註或特寫鏡頭，不作報表牆
+  badge_number:
+    rule: 字級約直徑一半，粗體，雙軸置中，文字框與圓同尺寸同心
+visual_assets:
+  icon:
+    style: 原則不用icon；必要時Lucide式細線單色fg小尺寸
+    rule: 同概念同icon全份一致
+    per_page_max: 6
+    placement:
+    - 場景標註旁
+    forbidden:
+    - icon代替數據標籤
+    - 裝飾性無意義icon
+    - 一頁混兩種icon風格
+    - 彩色emoji式icon
+  logo:
+    rule: 只在封面與結尾小尺寸，無授權改文字字標不仿製
+    size_px_1920:
+      cover_max_h: 56
+      page_corner_max_h: 28
+    clear_space: logo高度一半
+  vector_illustration:
+    style: 場景向量：全幅構圖、景深層次、光源方向一致
+    uses:
+    - 全幅場景
+    - 特寫道具
+    - 轉場遮罩
+    rules:
+    - 標示意
+    - 非等比明標
+    - 節點有標籤
+    - 主題拆解產出不慣性複用
+    - 不用幾何形狀隨便兜
+    - 無字底圖文字另疊
+  imagery:
+    photo: 場景照/AI場景圖為主，標來源或AI示意，渲染圖不得稱實機照；人物產品不得變形
+    ai_image: 標AI示意，無字底圖，文字另以文字框疊加，渲染圖不得稱實機照
+    format:
+      menu_and_web: webp
+      pptx: png或svg轉png
+      note: webp體積小約25-35%但舊軟體相容差，交付前驗接收者預覽
+html_implementation:
+  tokens_to_css_vars: palette.tokens一對一映射:root變數，正文CSS不寫死hex
+  stage: 1920x1080 scale-to-fit置中letterbox，鍵盤/點擊翻頁，全螢幕；手機直式單欄捲動fallback
+  animation:
+    entry_system: '原模板keyframes: blurin/track/focus/rack/kb(ken-burns)/breath/walk/roll/draw/wipe/rise/fade/out，--a/--ad/--d控制；簽名為ken-burns緩推與字幕track字距展開'
+    rules:
+    - 揭示順序等於論證順序
+    - 圖表終值等於真值
+    - 不遮字
+    - 可暫停
+    - prefers-reduced-motion全關且內容全可見
+    - 靜態感不合格
+  interaction:
+  - 鏡頭目錄跳轉
+  - 標註hover顯示數據來源
+  accessibility:
+  - focus-visible 2px fg外框offset3px
+  - 場景圖role=img加aria-label含主張
+  - 字幕文字可選取非燒入圖片
+  pptx_degrade: 動畫降級為編號分步揭示，資訊不丟；文字表格標籤原生可編輯，只有無字底圖插圖可為圖片；矩陣預設群組文字框格，原生表格須先在接收者預覽驗證可見；場景圖為無字底圖，字幕標註全文字框
+menu_expand:
+  one_liner: positioning
+  identity_three: identity
+  tags:
+    tone: 黑邊全幅場景暖光
+    font: 襯線字幕加無襯線標註
+    layout: 寬銀幕鏡頭下三分之一字幕
+    density: density
+    animation: ken-burns緩推加字幕展開
+  palette_strip: palette.tokens
+  fit_and_sacrifice:
+  - fit
+  - sacrifice
+  components_preview:
+  - letterbox
+  - subtitle_claim
+  - scene_annotation
+  - chart
+  visual_assets_summary: visual_assets
+  forbidden_summary: forbidden
+  checklist_summary: checklist
+  source_credit: source
+animation:
+  transition:
+    duration_s: 1.2
+    easing: cubic-bezier(.4,0,.2,1)
+  entry: blurin-track
+  data:
+  - ken-burns緩推
+  - 字幕字距展開
+  - 標註draw引線
+  ambient: breath-subtle
+  rules:
+  - 貼論證順序
+  - 不遮字
+  - 可暫停
+  - 尊重reduced-motion
+responsive:
+  breakpoints_px:
+  - 1366
+  - 820
+  - 768
+  - 390
+  mobile: 黑邊比例保留，字幕放大，場景裁切保主角，標註改字幕下列表
+  note: 原模板僅900px斷點與print/reduced-motion，五尺寸為我方補強未截圖驗證
+pptx:
+  editable: 標題內文圖說表格文字全可編輯
+  only_background_image: true
+  font_fallback: 中文Microsoft JhengHei或Noto Sans TC，襯線字幕缺字降級粗黑並揭露
+  matrix_rule: 群組化可編輯文字框格加誠實降級宣稱，原生表格先驗接收者預覽
+forbidden:
+- 金色作主強調/標籤/按鈕（黑金屬05）
+- 拿掉黑邊變普通深色簡報
+- 卡片牆與報表牆
+- 字幕超過兩行或遮主角
+- 燒字場景圖冒充可編輯
+- 假比例數據標註
+checklist:
+- 身份三特徵齊全
+- 黑邊恆定全幅場景
+- 字幕序列可複述主張
+- 暖光非主強調
+- 對比小字≥4.5
+- 五尺寸截圖與動畫實跑
+- 自評≥8且三問題已修
+boundary_vs_05:
+  rule: 13是鏡頭敘事（黑邊+全幅場景+字幕主張），05是奢華材質（黑金+金屬質感+儀式感排版）；暖光#FFD9A0是場景光源不是金色品牌色
+  blind_test: 遮住標題盲測只能答高級黑底即不合格，必須能答出電影鏡頭/字幕/黑邊
+  fail_signals:
+  - 金色標籤按鈕
+  - 無黑邊
+  - 卡片格排版
+  - 產品居中打光如廣告圖
+topic_binding: none

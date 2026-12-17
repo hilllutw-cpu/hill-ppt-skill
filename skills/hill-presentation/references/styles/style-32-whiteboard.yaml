@@ -1,0 +1,145 @@
+# 32 手繪白板 深度風格定義 v1 — 生成時依此執行，主題不寫死，平台無關
+# 誠實邊界: 原圖待補，依我方卡面/樣本定義，未宣稱仿效原作完成；補原圖後須重驗。codex-ppt 官方 preview 未取得核准來源，無上傳模板可量測，色票為我方樣本近似值
+# 來源: 菜單 Ver30 卡面定義＋既有實作紀錄；對照來源 codex-ppt https://github.com/ningzimu/codex-ppt-skill 僅內部對照，學皮不複製交付
+# 交付改寫: codex-ppt 本身為整頁圖片式 PPT（文字不可編輯）；我方交付改原生可編輯，圖片式僅探索
+# 分工: 白板=未定案推演/共創討論；23黑板=課堂講授/既定知識傳授，不混用
+# 用法: 先拆主題(待決問題/選項/假設/推演路徑)，再套本檔語言；主題元素不得寫入本檔
+id: 32-whiteboard
+name: 32 手繪白板
+version: 1
+status: trial-uninspected
+source: "codex-ppt-32-card-definition-original-pending"
+positioning: "會議室白板上的未定案推演：框線箭頭便利貼把想法攤開、逐筆書寫讓討論跟得上，結論未定就明標未定"
+fit: [brainstorm, workshop, option-exploration, architecture-discussion, retrospective]
+sacrifice: polished-finality
+formats: [native-pptx, html-ppt-imitating, dynamic-html]
+density: medium
+
+identity:  # 三特徵，缺一即不是32
+  - "白板#FFFFFF＋格線灰#E5E7EB淡格底：像可擦寫的推演面，留白是思考空間不是空缺"
+  - "黑筆#222222主述＋藍筆#2563EB結構/選項＋紅筆#DC2626疑問/風險：三筆分工雙重編碼配標籤符號"
+  - "框線箭頭便利貼推演：想法先成便利貼再連線歸類，逐筆書寫動畫呈現討論生成過程"
+
+palette:
+  tokens:
+    board: {hex: "#FFFFFF", role: 白板底}
+    ink: {hex: "#222222", role: 黑筆主字/框線, contrast_on_white: 15.91}
+    blue: {hex: "#2563EB", role: 藍筆結構/選項, contrast_on_white: 5.17}
+    red: {hex: "#DC2626", role: 紅筆疑問/風險, contrast_on_white: 4.83}
+    grid: {hex: "#E5E7EB", role: 格線/分隔, note: 不作文字，墨字疊其上對比12.85}
+    sticky: {hex: "#FFF7CC", role: "便利貼底(我方補，待原圖重驗)", note: 墨字疊加須驗對比}
+  ratio: {board: 76, ink_blue: 16, red: 4, sticky_grid: 4}
+  semantic:
+    structure: {fg: "#2563EB", label: 結構/選項}
+    question_risk: {fg: "#DC2626", label: "疑問/風險(配?符號)"}
+    undecided: {fg: "#DC2626", label: 未定案, note: 與風險同色靠標籤區分}
+
+typography:
+  roles:
+    marker_title: {family: "LXGW WenKai TC, Noto Sans TC, Microsoft JhengHei", use: 白板標題/框內短句, note: 手寫感缺字降級粗黑揭露}
+    info_sans: {family: "Noto Sans TC, PingFang TC, Microsoft JhengHei", use: 說明/數據/圖說}
+  scale_px_1920: {cover: 66, page_title: 46, subtitle: 26, body: 21, sticky: 20, caption: 16, note_source: 15}
+  weight: {title: 700, body: 400, emphasis: 700}
+  line_height: {title: 1.25, body: 1.6, caption: 1.5}
+  rules: [便利貼一句一想法, 未定案明標不假裝結論, 數據回黑體, 疑問句用紅筆加問號]
+
+layout:
+  stage: {w: 1920, h: 1080, mode: scale-to-fit-letterbox, one_page_at_a_time: true}
+  margin_px: 80
+  grid: {columns: 12, card_gap_px: 24, radius_px: 8, board_grid_px: 48}
+  page_anatomy: [白板標題左上, 推演區框線便利貼, 箭頭連線, 紅筆疑問區, 下一步/待決條, 頁碼右下]
+  page_roles: [cover, question, sticky-diverge, cluster, option-compare, tradeoff, decision-pending, next-steps]
+  rhythm: "發散頁便利貼多而鬆，收斂頁框線歸類變緊，待決頁紅筆最強；不把未定寫成已定"
+  cover: {layout: 白板格線左題目右推演草圖, content: 議題加場合佔位不寫死, visual: 框線箭頭示意標示意}
+  closing: {layout: 白板簡潔, content: 已共識加未定案加負責人下一步佔位, note: 未定不明標即不合格}
+
+components:
+  sticky_note: {rule: 一貼一想法，微旋轉≤1.5度，陰影輕，字不歪斜到難讀, test: 拿掉顏色仍可歸類}
+  board_box: {rule: 黑或藍手繪感框線，標題在框緣, test: 框內外關係一眼清}
+  arrow_link: {rule: 手繪箭頭標關係詞(因果/依賴/衝突), test: 無標籤箭頭不出現}
+  red_question: {rule: 紅筆問號加短句，置於相關選項旁, test: 每頁疑問有歸屬}
+  cluster_label: {rule: 藍筆歸類標籤加底線, test: 分類原則寫明}
+  chart: {rules: [真比例, 軸標單位, 白板感只在框線不在數據, 示意明標]}
+  badge_number: {rule: 字級約直徑一半, 粗體, 雙軸置中, 文字框與圓同尺寸同心}
+  source_note: {position: 左下, size: 15, color: ink, content: 來源或討論紀錄出處}
+
+visual_assets:
+  icon:
+    style: "白板筆線條icon 24x24 stroke2 round caps，黑/藍單色"
+    rule: 同概念同icon全份一致
+    per_page_max: 6
+    placement: [便利貼角, 框標題旁, 下一步列首]
+    forbidden: [彩色emoji代替icon, 裝飾無意義icon]
+  logo:
+    rule: "單位logo只封面/結尾小尺寸，無授權改文字字標不仿製"
+    size_px_1920: {cover_max_h: 52, page_corner_max_h: 26}
+    clear_space: logo高度一半
+  vector_illustration:
+    style: "白板筆向量：框線箭頭便利貼，線寬2-3px，三筆分色"
+    uses: [推演圖, 選項地圖, 流程草案]
+    rules: [標示意/草案, 節點有標籤, 主題拆解產出不慣性複用]
+  imagery:
+    photo: 僅真實白板/現場照標來源
+    ai_image: 標AI示意，無字底圖，文字另疊加
+    format: {menu_and_web: webp, pptx: png或svg轉png, note: webp體積小約25-35%但舊軟體相容差}
+
+html_implementation:
+  tokens_to_css_vars: "palette.tokens一對一映射:root變數，正文CSS不寫死hex"
+  stage: "1920x1080 scale-to-fit置中letterbox，鍵盤/點擊翻頁；手機直式單欄捲動fallback"
+  animation:
+    entry_system: "逐筆書寫：標題/框線/箭頭stroke描出，便利貼逐張貼上微彈，紅筆疑問最後出現"
+    rules: [順序等於討論生成順序, 不遮字, 可暫停, reduced-motion全關且內容全可見, 靜態感不合格]
+  interaction: [便利貼點擊展開說明, 推演分步推進, 待決項勾選示意]
+  accessibility: [focus-visible 2px blue外框offset3px, 圖表role=img加aria-label, 表格真table加scope]
+  pptx_degrade: "書寫降級為編號分步揭示；文字便利貼原生可編輯，只有無字白板底可為圖片；矩陣預設群組文字框格，原生表格先驗接收者預覽"
+
+menu_expand:
+  one_liner: positioning
+  identity_three: identity
+  tags: {tone: 白板三筆格線, font: 白板筆標題加黑體說明, layout: 框線箭頭便利貼, density: density, animation: 逐筆書寫}
+  palette_strip: palette.tokens
+  fit_and_sacrifice: [fit, sacrifice]
+  components_preview: [sticky_note, board_box, arrow_link, red_question, cluster_label]
+  visual_assets_summary: visual_assets
+  forbidden_summary: forbidden
+  checklist_summary: checklist
+  source_credit: source
+
+animation:
+  transition: {duration_s: 0.6, easing: "cubic-bezier(.4,0,.2,1)"}
+  entry: write-draw
+  data: [框線描出, 便利貼逐張, 箭頭draw, 紅筆疑問揭示]
+  ambient: none
+  rules: [貼討論順序, 不遮字, 可暫停, 尊重reduced-motion]
+
+responsive:
+  breakpoints_px: [1366, 820, 768, 390]
+  mobile: 便利貼單欄堆疊，箭頭改編號連接，格線淡化
+  note: 五尺寸為我方補強未截圖驗證
+
+pptx:
+  editable: 標題便利貼框內字標籤全可編輯
+  only_background_image: true
+  font_fallback: 手寫字缺字降級Microsoft JhengHei粗體並揭露
+  matrix_rule: 群組化可編輯文字框格加誠實降級宣稱，原生表格先驗接收者預覽
+  codex_ppt_note: 原作整頁圖片式不可編輯，我方改原生可編輯，圖片式僅探索
+
+forbidden:
+  - 整頁圖片燒字冒充可編輯
+  - 未定案寫成已決策
+  - 與23黑板混用（課堂講授不用白板推演語彙）
+  - 無標籤箭頭與無歸屬疑問
+  - 便利貼塞長段文字
+  - 宣稱已仿效原作完成（原圖待補）
+
+checklist:
+  - 身份三特徵齊全
+  - 已共識/未定案分明
+  - 箭頭有關係詞
+  - 對比小字≥4.5
+  - 真比例與草案標示
+  - 五尺寸截圖與書寫動畫實跑
+  - 自評≥8且三問題已修
+  - 原圖補齊後重驗
+
+topic_binding: none

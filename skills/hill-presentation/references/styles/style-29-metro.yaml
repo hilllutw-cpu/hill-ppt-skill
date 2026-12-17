@@ -1,0 +1,162 @@
+# 29 地鐵線路 深度風格定義 v1 — 生成時依此執行，主題不寫死，平台無關
+# 來源: 上傳 29-metro.html 實讀量測 (677,933 bytes, 11 slide: cover/net/l1/l2/l3/xfer/tt/flow/work/far/end, SVG14, canvas0, table0, img1; keyframes draw/drive/ping/pop/grow-x/grow-y/rise/drop/left/right/fade/zoom/blur/wipe共16; 線色變數--l1至--l7+--warn, 封面五線徽章+下一站, 線網總圖+圖例+您在這裡, 逐線頁本站/下一站/終點站卡, 換乘關鍵路徑, 時刻表, 客流, 施工公告; 字級實測13-66px另有140/156px裝飾; 斷點僅900px+print+reduced-motion)
+# 原圖出處: lanshu https://ppt.lanshuagent.com/ 與 https://github.com/cclank/lanshu-html-ppt-templates (assets/thumbs/29-metro.jpg)，僅內部對照，學皮不複製交付
+# 用法: 先拆主題(有幾條線/每線站序與時間/換乘依賴/終點與施工風險)，再套本檔語言；主題元素不得寫入本檔
+id: 29-metro
+name: 29 地鐵線路
+version: 1
+status: trial-uninspected
+source: lanshu-29-metro
+positioning: "用線網邏輯講路線圖：先看總圖知全局，逐線看站序進度，換乘講協同依賴，時刻表定節奏，讀者永遠知道自己在哪一站"
+fit: [product-roadmap, multi-track-plan, migration-plan, program-timeline, dependency-map]
+sacrifice: single-topic-depth-and-editorial-nuance
+formats: [dynamic-html, html-ppt-imitating, native-pptx]
+density: medium
+
+identity:  # 三特徵，缺一即不是29
+  - "線網總圖先行→逐線→換乘→時刻表：順序即論證，先全局後局部，換乘站等於協同依賴，時刻表等於交付節奏，不可打亂"
+  - "路線邏輯等於內容邏輯：線等於工作流，站等於里程碑，站序等於時間序，施工區間等於風險，終點站等於目標，隱喻全程一致不跳戲"
+  - "線色雙重編碼：每線固定色加線號徽章加線名標籤，站名即判斷句或里程碑名加日期，顏色永遠不是唯一識別"
+
+palette:
+  tokens:
+    paper:  {hex: "#F5F5F1", role: 站台底}
+    card:   {hex: "#FFFFFF", role: 卡/站牌底}
+    soft:   {hex: "#EBEBE5", role: 次底/已通車區, note: 不作小字底須驗對比}
+    ink:    {hex: "#16181D", role: 主字/站圈描邊, contrast_on_bg: 16.25, contrast_on_white: 17.76}
+    ink2:   {hex: "#454A54", role: 內文, contrast_on_bg: 8.14, contrast_on_white: 8.9}
+    mute:   {hex: "#7A7F89", role: 輔助標籤, contrast_on_bg: 3.68, contrast_on_white: 4.02, note: 對比不足4.5，禁小字，改ink2}
+    hair:   {hex: "#DCDDD7", role: 分隔線, note: 不作文字}
+    rail:   {hex: "#BCBEB8", role: 已通車線/灰站, note: 不作文字}
+    l1:     {hex: "#E63B2E", role: 1號線, contrast_on_bg: 3.82, contrast_on_white: 4.18, note: 禁小字，線名文字改ink或深階}
+    l1_deep: {hex: "#B4261B", role: 1號線文字深階, contrast_on_bg: 5.94, contrast_on_white: 6.49}
+    l2:     {hex: "#2255D4", role: 2號線, contrast_on_bg: 5.79, contrast_on_white: 6.33}
+    l3:     {hex: "#0E9C5B", role: 3號線, contrast_on_bg: 3.24, contrast_on_white: 3.54, note: 禁小字}
+    l4:     {hex: "#E59600", role: 4號線, contrast_on_bg: 2.21, contrast_on_white: 2.42, note: 禁文字，只作線與徽章底配ink字須驗}
+    l5:     {hex: "#8B45C8", role: 5號線, contrast_on_bg: 5.08, contrast_on_white: 5.55}
+    l6:     {hex: "#E0559A", role: 規劃線6, contrast_on_bg: 3.24, contrast_on_white: 3.54, note: 虛線加規劃標籤，禁小字}
+    l7:     {hex: "#A86B32", role: 規劃線7, contrast_on_bg: 3.99, contrast_on_white: 4.36, note: 禁小字}
+    warn:   {hex: "#F3C300", role: 施工警示底, note: 只作斜紋底配ink字，禁作文字色}
+    warn_ink: {hex: "#7A5A00", role: 施工文字, contrast_on_bg: 5.84, contrast_on_white: 6.38}
+  ratio: {paper_card: 70, ink: 12, line_colors: 14, warn_semantic: 4}
+  semantic:  # 雙重編碼: 色+線號+線名/站名標籤
+    line_identity: {fg: "#16181D", label: 線號加線名, note: 每線色必伴徽章數字與線名，色盲可辨}
+    interchange: {fg: "#16181D", label: 換乘站, note: 大站圈加雙線徽章加協同說明}
+    construction: {fg: "#7A5A00", label: 施工區間, note: 黃黑斜紋加施工標籤加風險與預案}
+    planned: {fg: "#454A54", label: 規劃中, note: 虛線加規劃標籤，不只靠淡色}
+    done: {fg: "#454A54", label: 已通車, note: 灰站加已通車標籤加日期}
+
+typography:
+  roles:
+    display_sans: {family: "Manrope, Noto Sans TC, PingFang TC, Microsoft JhengHei", use: 封面/線名/站名/數字, note: 原模板SC交付換TC}
+    info_sans: {family: "Noto Sans TC, PingFang TC, Microsoft JhengHei", use: 內文/圖例/時刻表}
+    latin_label: {family: "Manrope, Noto Sans TC", use: 英文副標/NEXT STOP等站牌字, rule: 全大寫加字距}
+  scale_px_1920: {cover: 96, page_title: 50, line_title: 44, station_name: 28, body: 19, timetable: 18, legend: 17, caption: 15, kicker: 15}
+  weight: {title: 800, body: 400, emphasis: 700}
+  line_height: {title: 1.2, body: 1.55, timetable: 1.4}
+  rules: [站名是里程碑判斷句非抽象名詞, 每站標日期或季度, 線名全份一致不改名, 英文站牌字只作輔助不承載唯一資訊]
+
+layout:
+  stage: {w: 1920, h: 1080, mode: scale-to-fit-letterbox, one_page_at_a_time: true}
+  margin_px: 72
+  grid: {columns: 12, card_gap_px: 24, radius_px: 16, note: 線路圖以45度折線與站距為骨，卡片只承載站點詳情}
+  page_anatomy: [頂欄刊名與頁碼, 線徽章加頁標題加英文副標, 線路圖或站序主區, 本站下一站終點卡, 圖例或關鍵路徑條]
+  page_roles: [cover-terminus, network-map, line-detail, interchange, timetable, ridership-metrics, construction-risk, future-planning, closing-arrival]
+  rhythm: "封面終點與下一站→線網總圖全局→逐線一線一頁（線多時逐線不合併）→換乘協同→時刻表節奏→客流成效→施工風險→遠期規劃→到站收束"
+  cover: {layout: 線徽章列加標題加年份軸加迷你線網加下一站牌加資訊卡, content: 路線名佔位不寫死加期間加線數站數, visual: 迷你線網全圖預覽}
+  closing: {layout: 到站牌加一句願景, content: 終點回扣加感謝乘坐式收束加下一步, note: 不新增站點}
+
+components:
+  network_map: {rule: 全線全站同圖，45度折線，站距表意不表真比例須註明，圖例齊全，您在這裡標現在位置, test: 任一站可指出屬哪線前後站與換乘}
+  line_badge: {rule: 圓徽章線色底加線號數字，旁必有線名文字，徽章字級約直徑一半雙軸置中, badge_text: "l2/l5白字(6.33/5.55)，l3/l4/l6用ink字(5.01/7.35/5.02)，l1/l7白字4.18/4.36僅限大號粗體徽章數字並加線名標籤"}
+  station: {rule: 站圈白底墨描邊，換乘站大圈，站名加日期加一句判斷，進度站加百分比與依據}
+  line_detail: {rule: 一線一頁，本站/下一站/終點站三卡加線路概況，站序圖與卡片站名一致}
+  interchange_card: {rule: 寫清上游先到什麼下游才能開什麼，延誤傳導量化到季度，關鍵路徑條標全鏈}
+  timetable: {rule: 列等於時間欄等於線，格內站名，首末班與間隔摘要，日期可核不寫模糊近期}
+  construction_notice: {rule: 黃黑斜紋加區間加影響加預案加負責方，無預案不上公告}
+  legend: {rule: 線/站/換乘/規劃/已通車符號全列，符號與圖上完全一致}
+  chart:
+    rules: [真比例, 客流圖軸標單位範圍, 線色用於對應線數據且加標籤, 未知值不用長度面積編碼, 示意站距明標非比例]
+  badge_number: {rule: 字級約直徑一半, 粗體, 雙軸置中, 文字框與圓同尺寸同心}
+
+visual_assets:
+  icon:
+    style: "站牌式線 icon 24x24 stroke2 round caps，墨色，置於圓形sign牌內"
+    rule: 同概念同icon全份一致
+    per_page_max: 5
+    placement: [頁標題sign牌, 圖例, 施工公告, 時刻表摘要]
+    forbidden: [彩色emoji式icon, icon代替線名標籤, 一頁混兩種icon風格]
+  logo:
+    rule: "營運者logo只在封面與到站頁小尺寸，無授權改文字字標不仿製地鐵商標"
+    size_px_1920: {cover_max_h: 48, page_corner_max_h: 24}
+    clear_space: logo高度一半
+  vector_illustration:
+    style: "線網向量圖：等寬線條加45度折角加站圈，線寬8-10px，規劃虛線，已通車灰"
+    uses: [封面迷你線網, 總圖, 逐線站序, 換乘示意]
+    rules: [站名標籤不重疊, 線色加徽章加線名三重識別, 主題拆解產出不慣性複用, 不用幾何形狀隨便兜線網]
+  imagery:
+    photo: 原則不用照片，必要時站點實景標來源, 渲染圖不得稱實拍
+    ai_image: 標AI示意, 無字底圖, 文字另以文字框疊加
+    format: {menu_and_web: webp, pptx: png或svg轉png, note: webp體積小約25-35%但舊軟體相容差}
+
+html_implementation:
+  tokens_to_css_vars: "palette.tokens一對一映射:root變數含--l1至--l7，正文CSS不寫死hex"
+  stage: "1920x1080 scale-to-fit置中letterbox淺灰，鍵盤/點擊翻頁，全螢幕；手機直式線網可橫捲或改逐線清單，站名不縮到不可讀"
+  animation:
+    entry_system: "原模板keyframes: draw/drive/ping/pop/grow-x/grow-y/rise/drop/left/right/fade/zoom/blur/wipe，簽名為線路draw延伸、列車drive沿線、本站ping、站點pop落位"
+    rules: [線延伸方向等於時間方向, 圖表終值等於真值, 不遮站名, 可暫停, prefers-reduced-motion全關且內容全可見, 靜態感不合格]
+  interaction: [點站顯示詳情卡, 點線徽章跳逐線頁, 換乘站hover顯示依賴鏈]
+  accessibility: [focus-visible 2px l1_deep外框offset3px, 線網圖role=img加aria-label含線站摘要, 時刻表用真table加scope]
+  pptx_degrade: "draw/drive降級為編號分步揭示，資訊不丟；站名線名時刻表原生可編輯，線網以原生形狀線條重繪優先，只有無字底圖可為圖片；矩陣預設群組文字框格，原生表格須先在接收者預覽驗證可見"
+
+menu_expand:
+  one_liner: positioning
+  identity_three: identity
+  tags: {tone: 站台白加多線色, font: 幾何無襯線站牌字, layout: 線網總圖加逐線站序, density: density, animation: 線路延伸與列車行駛}
+  palette_strip: palette.tokens
+  fit_and_sacrifice: [fit, sacrifice]
+  components_preview: [network_map, line_badge, station, interchange_card, timetable]
+  visual_assets_summary: visual_assets
+  forbidden_summary: forbidden
+  checklist_summary: checklist
+  source_credit: source
+
+animation:
+  transition: {duration_s: 0.7, easing: "cubic-bezier(.4,0,.2,1)"}
+  entry: draw-and-pop
+  data: [客流條形grow-y真比例, 進度條grow-x真值, 時刻表逐列reveal]
+  ambient: [本站ping呼吸, 列車drive僅封面與總圖]
+  rules: [貼時間方向, 不遮站名, 可暫停, 尊重reduced-motion]
+
+responsive:
+  breakpoints_px: [1366, 820, 768, 390]
+  mobile: 總圖改逐線清單加迷你圖, 時刻表橫捲關鍵欄固定, 站卡單欄
+  note: 原模板僅900px斷點與print/reduced-motion，五尺寸為我方補強未截圖驗證
+
+pptx:
+  editable: 線名站名日期時刻表圖例全可編輯
+  only_background_image: true
+  font_fallback: 中文Microsoft JhengHei或Noto Sans TC，英文數字缺Manrope時降級同級無襯線並揭露
+  matrix_rule: 群組化可編輯文字框格加誠實降級宣稱，原生表格先驗接收者預覽
+
+forbidden:
+  - 只靠線色識別無徽章無線名
+  - 站名抽象無日期無判斷
+  - 跳過總圖直接逐線或換乘無依賴說明
+  - l3/l4/l6/mute作小字
+  - 施工公告無預案無負責方
+  - 站距冒充真比例未註明
+  - 燒字線網圖冒充可編輯
+  - 線數與逐線頁數不一致未說明合併理由
+
+checklist:
+  - 身份三特徵齊全
+  - 總圖逐線換乘時刻表順序完整
+  - 線色徽章線名三重編碼
+  - 站名判斷句加日期
+  - 對比小字≥4.5
+  - 圖例與圖上符號一致
+  - 五尺寸截圖與動畫實跑
+  - 自評≥8且三問題已修
+
+topic_binding: none

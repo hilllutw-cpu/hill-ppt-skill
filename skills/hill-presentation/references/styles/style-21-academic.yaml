@@ -1,0 +1,158 @@
+# 21 學術答辯 深度風格定義 v1 — 生成時依此執行，主題不寫死，平台無關
+# 來源: 上傳 21-academic.html 實讀量測 (1,786,703 bytes, 12 slide, SVG14, canvas3, table4)
+# 原圖出處: lanshu https://ppt.lanshuagent.com/ 與 https://github.com/cclank/lanshu-html-ppt-templates (assets/thumbs/21-academic.jpg)，僅內部對照，學皮不複製交付
+# 用法: 先拆主題(科學問題/方法/證據/不確定性/答辯者要說服誰)，再套本檔語言；主題元素不得寫入本檔
+id: 21-academic
+name: 21 學術答辯
+version: 1
+status: trial-uninspected
+source: lanshu-21-academic
+positioning: "證據鏈與方法學的答辯語言：問題—方法—實驗—結果—結論逐環可追問，不確定性明標，才經得起專家追問"
+fit: [thesis-defense, research-report, technical-validation, method-review, expert-qa]
+sacrifice: transmission-wow
+formats: [native-pptx, html-ppt-imitating, dynamic-html]
+density: high
+
+identity:  # 三特徵，缺一即不是21
+  - "方法-實驗-結論證據鏈：每頁標題是可驗證的判斷句，頁面歸屬章節導航，結論必回指方法與數據頁，不跳環"
+  - "米紙#F6F2E9＋學院深藍#1C2D4F階梯＋磚紅#9E2B35單點強調：藍階承載序列/對照，紅只標關鍵結果/缺口/被追問點"
+  - "圖表編號圖說與引用齊全：圖/表/公式編號、單位、樣本數、誤差/不確定性、來源逐圖標示，示意明標非實測"
+
+palette:
+  tokens:
+    paper:  {hex: "#F6F2E9", role: 米紙底}
+    paper2: {hex: "#EDE7D9", role: 次底/章節區}
+    card:   {hex: "#FBF9F4", role: 卡/圖表底}
+    navy:   {hex: "#1C2D4F", role: 主標題/封面/主序列, contrast_on_paper: 12.22}
+    navy2:  {hex: "#3A5280", role: 次序列/連結, contrast_on_paper: 6.97}
+    navy3:  {hex: "#7385A6", role: 輔助序列, contrast_on_paper: 3.34, note: 對比不足4.5，不作小字}
+    navy4:  {hex: "#B3BDD0", role: 淡序列/填充, note: 不作文字}
+    navy5:  {hex: "#DCE0E8", role: 表頭/選中底, note: 不作文字}
+    red:    {hex: "#9E2B35", role: 關鍵結果/缺口/強調, contrast_on_paper: 6.59}
+    coral:  {hex: "#E8897F", role: 圖表輔助色, contrast_on_paper: 2.26, note: 只作圖形填充不作文字}
+    ink:    {hex: "#1E2330", role: 主字, contrast_on_paper: 14.04}
+    body:   {hex: "#3B404D", role: 內文, contrast_on_paper: 9.28}
+    mute:   {hex: "#6C6A64", role: 圖說/註腳, contrast_on_paper: 4.84}
+    rule:   {hex: "#C6BDAA", role: 分隔線, note: 不作文字}
+    rule2:  {hex: "#DDD5C4", role: 細線/表框, note: 不作文字}
+  ratio: {paper_card: 72, navy_scale: 18, red_coral: 5, semantic: 5}
+  semantic:  # 雙重編碼: 色+標籤+符號
+    key_result: {fg: "#9E2B35", label: 關鍵結果}
+    gap_risk: {fg: "#9E2B35", label: 缺口/限制, note: 與關鍵結果同色靠標籤區分}
+    baseline: {fg: "#7385A6", label: 對照/基準, note: 圖形用，文字改navy2}
+
+typography:
+  roles:
+    serif_claim: {family: "Source Serif 4, Noto Serif TC, Songti TC, serif", use: 封面/主張標題/公式, note: 原模板SC交付換TC}
+    info_sans: {family: "Source Sans 3, Noto Sans TC, PingFang TC, Microsoft JhengHei", use: 內文/圖說/表格}
+    math: {family: "Source Serif 4, Noto Serif TC, serif", use: 公式/變數, rule: 變數斜體單位正體}
+  scale_px_1920: {cover: 62, page_title: 44, subtitle: 25, body: 20, table: 18, caption: 16, note_source: 15, kicker: 15}
+  weight: {title: 700, body: 400, emphasis: 700}
+  line_height: {title: 1.25, body: 1.6, caption: 1.5}
+  rules: [標題判斷句含對象與結論方向, 圖說必含編號與單位, 數字帶誤差或樣本數時不省略, 英文術語首次出現給中文]
+
+layout:
+  stage: {w: 1920, h: 1080, mode: scale-to-fit-letterbox, one_page_at_a_time: true}
+  margin_px: 80
+  grid: {columns: 12, card_gap_px: 24, radius_px: 6}
+  page_anatomy: [章節導航或kicker左上, 判斷句標題, 證據區圖表/公式/矩陣, 圖說編號與來源, 本頁結論條, 頁碼右下]
+  page_roles: [cover, outline, background-gap, literature-gap, research-questions, data-study-area, method-model, experiment-design, results, analysis-map, contribution-limit, closing-qa]
+  rhythm: "米紙證據頁連續推進，深藍只給封面/章節/結論頁；結果頁紅色錨點最強；每章末頁回指科學問題是否被回答"
+  cover: {layout: 米紙或深藍左題目右方法示意, content: 題目加答辯者/單位/日期佔位不寫死, visual: 主題方法向量示意標示意}
+  closing: {layout: 簡潔米紙, content: 結論三點加限制加敬請指正, note: 不誇大貢獻}
+
+components:
+  chapter_nav: {rule: 目前章節navy實心其餘navy3, test: 任一頁可知在證據鏈哪一環}
+  claim_title: {rule: 可驗證判斷句, test: 只讀標題序列能複述問題方法結果結論}
+  figure: {numbering: "圖N/表N/式N全份連續", caption: 編號加一句結論加單位樣本來源, rule: 無圖說不上頁}
+  equation: {rule: 編號右對齊, 變數逐一定義, 假設與適用條件同頁}
+  results_table: {header_bg: navy, header_fg: white, zebra: card/paper2, best: red標籤加粗, rule: 對照方法同條件同指標, 誤差必列}
+  uncertainty: {rule: 誤差棒/信賴區間/樣本數/限制至少一項明標, forbidden: 只報最佳值}
+  conclusion_bar: {bg: navy5, border_left: "4px navy", content: 本頁回答哪個問題一句}
+  source_note: {position: 圖說或左下, size: 15, color: mute, content: 來源加證據等級加日期}
+  chart:
+    rules: [真比例, 軸標單位與範圍, 誤差棒必附, 對照組藍階主方法navy關鍵red, 未知值不用長度面積編碼, 地圖/熱圖附色階與比例尺, 示意圖明標非實測]
+  badge_number: {rule: 字級約直徑一半, 粗體, 雙軸置中, 文字框與圓同尺寸同心}
+
+visual_assets:
+  icon:
+    style: "Lucide式 24x24 stroke1.8 round caps，單色 navy，不用彩色emoji式icon"
+    rule: 同概念同icon全份一致
+    per_page_max: 6
+    placement: [章節導航, 方法節點, 實驗條件列首, 限制列首]
+    forbidden: [icon代替圖說, 裝飾性無意義icon, 一頁混兩種icon風格]
+  logo:
+    rule: "校徽/單位logo只在封面與致謝頁小尺寸，無授權改文字字標不仿製"
+    size_px_1920: {cover_max_h: 56, page_corner_max_h: 28}
+    clear_space: logo高度一半
+  vector_illustration:
+    style: "細線向量：方法流程/模型架構/研究區示意，線寬1.5-2px，navy線加藍階面加red關鍵節點"
+    uses: [封面方法示意, 技術路線, 模型架構, 實驗設計]
+    rules: [標示意, 非等比明標, 節點有標籤, 主題拆解產出不慣性複用, 不用幾何形狀隨便兜]
+  imagery:
+    photo: 僅真實場景/設備照並標來源, 渲染圖不得稱實機照
+    data_map: 實測地圖附色階比例尺資料來源, 模擬圖明標模擬
+    ai_image: 標AI示意, 無字底圖, 文字另以文字框疊加
+    format: {menu_and_web: webp, pptx: png或svg轉png, note: webp體積小約25-35%但舊軟體相容差}
+
+html_implementation:
+  tokens_to_css_vars: "palette.tokens一對一映射:root變數，正文CSS不寫死hex"
+  stage: "1920x1080 scale-to-fit置中letterbox navy，鍵盤/點擊翻頁，全螢幕；手機直式單欄捲動fallback"
+  animation:
+    entry_system: "原模板keyframes: rise/drop/left/right/fade/zoom/blur/wipe/draw/grow-x/grow-y，--a/--ad/--d控制；簽名為證據逐列揭示與圖表grow/draw真比例"
+    rules: [揭示順序等於論證順序, 圖表終值等於真值, 不遮字, 可暫停, prefers-reduced-motion全關且內容全可見, 靜態感不合格]
+  interaction: [章節導航跳頁, 圖表hover顯示數值與誤差, 公式變數hover定義, 引用可點開出處]
+  accessibility: [focus-visible 2px red外框offset3px, 圖表role=img加aria-label含結論, 表格用真table加scope]
+  pptx_degrade: "動畫降級為編號分步揭示，資訊不丟；文字表格公式標籤原生可編輯，只有無字底圖插圖可為圖片；矩陣預設群組文字框格，原生表格須先在接收者預覽驗證可見"
+
+menu_expand:
+  one_liner: positioning
+  identity_three: identity
+  tags: {tone: 米紙學院藍磚紅, font: 襯線主張加無襯線資訊, layout: 章節導航加編號圖說, density: density, animation: 證據逐列揭示}
+  palette_strip: palette.tokens
+  fit_and_sacrifice: [fit, sacrifice]
+  components_preview: [chapter_nav, figure, equation, results_table, uncertainty]
+  visual_assets_summary: visual_assets
+  forbidden_summary: forbidden
+  checklist_summary: checklist
+  source_credit: source
+
+animation:
+  transition: {duration_s: 0.7, easing: "cubic-bezier(.4,0,.2,1)"}
+  entry: rise-fade
+  data: [條形grow-x真比例, 曲線draw, 結果列逐一reveal, 地圖色階漸入]
+  ambient: none
+  rules: [貼論證順序, 不遮字, 可暫停, 尊重reduced-motion]
+
+responsive:
+  breakpoints_px: [1366, 820, 768, 390]
+  mobile: 章節導航收合, 圖表單欄圖說緊跟, 表格可橫捲但關鍵列固定
+  note: 原模板僅900px斷點與print/reduced-motion，五尺寸為我方補強未截圖驗證
+
+pptx:
+  editable: 標題內文圖說表格文字全可編輯
+  only_background_image: true
+  font_fallback: 中文Microsoft JhengHei或Noto Sans TC，襯線標題缺字時降級粗黑並揭露
+  matrix_rule: 群組化可編輯文字框格加誠實降級宣稱，原生表格先驗接收者預覽
+
+forbidden:
+  - 無編號圖表或無圖說上頁
+  - 只報最佳結果不報誤差樣本與限制
+  - 紅色濫用標每一格
+  - navy3/coral小字
+  - 假比例圖表或色階無標示地圖
+  - 示意圖冒充實測
+  - 燒字底圖冒充可編輯
+  - 結論超出證據範圍
+
+checklist:
+  - 身份三特徵齊全
+  - 標題序列可複述證據鏈
+  - 圖表編號圖說單位來源齊
+  - 誤差樣本限制明標
+  - 對比小字≥4.5
+  - 真比例與色階標示
+  - 五尺寸截圖與動畫實跑
+  - 自評≥8且三問題已修
+
+topic_binding: none

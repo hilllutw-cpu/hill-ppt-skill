@@ -1,5 +1,6 @@
 id: e-green
 name: E綠
+version: 2
 source: house
 palette:
   bg: "#F7FAF3"
@@ -8,16 +9,44 @@ palette:
   main: "#557138"
   muted: "#465E58"
   line: "#CBE3BC"
+  chip_bg: "#EAF5DF"
 typography:
   title: sans-bold-judgment-sentence
   body: sans
+  scale:
+    cover: 72
+    title: 44
+    subtitle: 24
+    body: 20
+    note: 14
+spacing:
+  margin: 64
+  card_gap: 24
+  section_gap: 32
+radius: 22
+semantic:
+  conclusion: {fg: "#184038", bg: "#DFF0D2", border: "#12332C"}
+  key: {fg: "#557138", bg: "#EAF5DF", border: "#3E5E22"}
+  risk: {fg: "#9C4030", bg: "#F7E3DE", border: "#7E3225"}
+  tip: {fg: "#B45309", bg: "#FEFCE8", border: "#78350F"}
+  neutral: {fg: "#546A78", bg: "#E6EDF1", border: "#364B58"}
 structure:
   stage: "1920x1080"
   layout: title-top-left-chip-top-right-card-grid-action-bar
+cover:
+  layout: left-title-right-visual-kpi-cards
+closing:
+  layout: claim-plus-action-bar
+chart:
+  rules: [true-proportion, labeled-units, separate-axes, no-fake-bars]
+responsive:
+  breakpoints: [1366, 820, 768, 390]
+  mobile: single-column-scroll
 animation:
   entry: rise-fade
   ambient: subtle
 elements: [chip, tint-card, square-marker, source-note, page-number]
+forbidden: [gradient-text, fake-chart, burned-in-text-background]
 fit: [technical, decision, evidence]
 sacrifice: wow-factor
-topic_binding: none # 主題元素另拆組合，不寫死
+topic_binding: none

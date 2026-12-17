@@ -1,0 +1,186 @@
+# 20 地球儀敘事 深度風格定義 v1 — 生成時依此執行，主題不寫死，平台無關
+# 來源: 上傳 20-globe.html 實讀量測 (1,733,325 bytes, 12 slide, canvas1 全幅點陣地球, svg2, table1)
+# 原作手法: Natural Earth 50m 經 world-atlas 柵格化等緯點陣(1°/0.5°兩級LOD) + 正射投影 + 大圓弧 + 翻頁鏡頭飛行
+# 用法: 先拆主題(節點/走廊/區域/時序/覆蓋狀態)，再套本檔語言；原作品牌、城市、數字不得寫入本檔或慣性複用
+id: 20-globe
+name: 20 地球儀敘事
+version: 1
+status: trial-uninspected
+source: uploaded-20-globe-html
+positioning: "以一顆貫穿全份的點陣地球為敘事主角：翻頁即鏡頭飛行轉向，區域放大、弧線生長、著色切換承擔論證，文字欄只下判斷與給證據"
+fit: [global-network-report, regional-expansion, logistics-supply-chain, market-coverage, timezone-operations, geopolitics-briefing]
+sacrifice: dense-detail-per-page
+formats: [dynamic-html, html-ppt-imitating, native-pptx]
+density: low-medium
+
+identity:  # 三特徵，缺一即不是20
+  - "單一地球貫穿全份：同一 canvas 跨頁連續，翻頁是鏡頭飛行(經緯/半徑/圓心插值)而非換圖，觀眾始終知道自己在地球哪一面"
+  - "暖米紙#F2EFE7＋墨藍#15202E點陣陸地＋朱砂#C2410C弧線/焦點＋鈷藍#1D6FA8次狀態：地球是紙上印刷的圖版，不是深空科技球"
+  - "左(或右)文字欄＋地球佔據其餘畫面：襯線大標判斷句、等寬座標HUD、圖例與來源同頁，地球放大鋪滿時靠 scrim 漸層保文字可讀"
+
+palette:
+  tokens:
+    paper:     {hex: "#F2EFE7", role: 米紙底/球面高光側}
+    paper_hi:  {hex: "#FBFAF6", role: 球體徑向漸層亮部}
+    paper_mid: {hex: "#EEEAE0", role: 球體漸層中段}
+    paper_lo:  {hex: "#E2DCCF", role: 球體漸層邊緣/letterbox近色}
+    letterbox: {hex: "#E4E0D6", role: 舞台外框}
+    ink:       {hex: "#15202E", role: 主字/未著色陸地點陣, contrast_on_paper: 14.30}
+    ink2:      {hex: "#4E565E", role: 內文(原rgba(21,32,46,.74)合成), contrast_on_paper: 6.49}
+    ink3:      {hex: "#767B7F", role: 輔助(原rgba .56合成), contrast_on_paper: 3.72, note: 對比不足4.5，不作小字}
+    rule:      {hex: "#CFCEC9", role: 分隔線(原rgba(21,32,46,.16)於紙色合成), note: 不作文字}
+    acc:       {hex: "#C2410C", role: 朱砂弧線/焦點節點/主狀態著色, contrast_on_paper: 4.51, note: 僅勉強過4.5，小字加粗或改ink}
+    acc_soft:  {hex: "#CE7C58", role: 既有覆蓋淡朱著色, note: 只作點陣填充不作文字}
+    blue:      {hex: "#1D6FA8", role: 鈷藍次狀態著色/圖例, contrast_on_paper: 4.70}
+    night:     {hex: "#111A28", role: 夜半球遮罩(alpha最高約.59)}
+    night_dot: {hex: "#F7D69E", role: 夜側燈火點, note: 只作點陣不作文字}
+  ratio: {paper_sphere: 74, ink_dots_text: 16, acc_arcs_focus: 7, blue_semantic: 3}
+  semantic:  # 雙重編碼: 色+圖例標籤+線型/形狀
+    primary_state:   {fg: "#C2410C", label: 主狀態/焦點, shape: 實心點陣加實線弧}
+    secondary_state: {fg: "#1D6FA8", label: 次狀態/合作, shape: 實心點陣加圖例區分}
+    existing:        {fg: "#CE7C58", label: 既有覆蓋, shape: 淡朱點陣}
+    planned:         {fg: "#C2410C", label: 計畫/新增, shape: 虛線弧加閃爍點加圖例, note: 與主狀態同色靠線型與標籤區分}
+    inactive_land:   {fg: "#15202E", label: 未納入陸地, alpha: 0.74}
+
+typography:
+  roles:
+    serif_claim: {family: "Noto Serif TC, Songti TC, serif", use: 封面/頁標題/區域大字/引言, note: 原模板SC交付換TC}
+    display_num: {family: "Instrument Serif, Noto Serif TC, serif", use: 大數字/KPI/時鐘, note: 拉丁數字專用，中文單位另以襯線小字}
+    info_sans:   {family: "Noto Sans TC, PingFang TC, Microsoft JhengHei", use: 內文/圖例/節點標籤/表格}
+    mono_hud:    {family: "JetBrains Mono, ui-monospace, Menlo, Consolas", use: 座標/章節編號/單位/代碼, rule: tabular-nums}
+  scale_px_1920: {cover: 200, region_title: 96, page_title: 60, kpi: 88, stat: 104, subtitle: 30, lede: 22, body: 21, caption: 16, hud: 14, note_source: 14}
+  weight: {cover: 900, title: 600, body: 400, emphasis: 500}
+  line_height: {title: 1.22, lede: 1.75, body: 1.55, caption: 1.5}
+  rules: [標題是判斷句不是地名清單, 區域頁地名大字下必有副標判斷, 座標用度分格式加N/S/E/W, 數字單位與口徑同頁]
+
+layout:
+  stage: {w: 1920, h: 1080, mode: scale-to-fit-letterbox, one_page_at_a_time: true}
+  margin_px: 120
+  grid: {text_col_px: 740, text_col_wide_px: 920, text_col_right_px: 700, col_top_px: 176, region_top_px: 150}
+  page_anatomy: [HUD頁眉左品牌右視點座標, 章節編號mono加朱砂短線, 襯線判斷句標題, lede或KPI, 證據列/圖表, 圖例, 來源註腳]
+  page_roles: [cover, overview-stats, network-panorama, region-corridor, speed-or-scale-chart, timezone-relay, coverage-licenses, roadmap-next, closing]
+  rhythm: "全景小地球(R360-600)與區域放大(R860-1700鋪滿)交替呼吸；封面/結尾地球偏右或沉底，證據頁地球退為背景，覆蓋頁靠著色不靠弧線"
+  cover: {layout: 左大字題目右地球R約600, content: 題目加英文副題加一句主張加座標meta, visual: 全弧淡顯aa約.55}
+  closing: {layout: 上置中致謝下地球沉底只露上緣(R約960圓心y約1490), content: 一句收束加聯絡膠囊, note: 弧線淡顯不搶字}
+
+components:
+  globe_canvas: {rule: "全幅1920x1080單canvas跨頁連續，正射投影，只繪z>0半球，點半徑隨R與LOD步距clamp 1.05-4.4px，邊緣以深度分4級alpha/半徑衰減", test: 翻頁地球不閃斷不換圖}
+  camera: {rule: "每頁定義{lon,lat,R,x,y,spin,hl,arcs,lab,scrim}；飛行1.5s加距離/180上限.7s，cubic ease，半徑中途bump縮至.7倍營造拉遠再推近；經度wrap取短路徑", test: 任一頁停穩後視點座標與HUD一致}
+  hud: {rule: "左品牌標誌加名稱，右視點座標即時更新(0.1s節流)加投影名稱；頁腳左章節右翻頁提示；mono14px字距.16em，紙色text-shadow保可讀", test: 座標與鏡頭實際經緯相符}
+  scrim: {rule: "區域放大頁左或右漸層: 紙色0-37%、.86於45%、透明56%；上下fade保HUD區；1.2s淡入", test: 文字欄下無點陣干擾小字}
+  arcs: {rule: "大圓slerp弧，抬升H=.03+.16*min(1,ang/2.6)，sin剖面；線寬2.2px朱砂.85alpha；逐條延遲.75s起每條+.1s、1.5s生長；完成後彗星光點沿弧週期2.9s(快速頁1.05s)；計畫弧虛線[7,9]無彗星", test: 弧端點落在節點座標}
+  nodes: {rule: "樞紐點r5.6墨色加脈衝環(8到28px)，一般節點r4.6朱砂，白描邊圈r6.6-8；標籤18px sans加紙色描邊，方位逐點指定r/l/t/b；放大頁(R>900)附mono代碼", test: 標籤不重疊不壓弧}
+  graticule_ring: {rule: "經緯網15°間隔alpha.075；小地球(R<760)外加刻度環R+22、72刻度每5°一刻", test: 網格不搶陸地點陣}
+  choropleth: {rule: "國家點陣依ISO數字碼著色，狀態切換以隨機閾值1.1s逐點溶解而非整片跳色；圖例必同頁", test: 著色國家集合與圖例/表格/宣稱數字一致}
+  stat_block: {rule: "2x2大數字網格，上框線分隔，數字display字體，單位襯線小字，同比/口徑mono小字", test: 每個數字有單位與比較基準}
+  share_bars: {rule: "橫條以宣告軸上限正規化(原作/35)，百分比與金額雙欄mono右對齊，其他類灰化", test: 軸上限寫明，不假裝滿格等於100%}
+  log_chart: {rule: "跨數量級用對數軸，刻度與網格同標，note明寫對數刻度與統計口徑，hover顯示變化率", test: 條長與log值成比例}
+  relay_clock: {rule: "時區接力頁太陽子午線連續西移、晨昏線與夜燈、值守段高亮、時鐘與游標同步；速率須標示為演示加速", test: 時刻/值守/夜側三者一致}
+  legend: {rule: "圓點或虛線樣本加文字，16px，置於地球側或證據區下", test: 無圖例的著色/虛線不上頁}
+  source_note: {position: 圖例旁或頁腳, size: 14, color: ink2, content: 地理資料來源加版本加業務數據口徑加日期}
+
+geo_data_guardrails:  # 地理真實性/比例/來源護欄，本風格核心，違反即不合格
+  source:
+    - "陸地形狀須來自可查證資料集並標來源與版本(如Natural Earth 50m公有領域經world-atlas)，不得手繪大陸輪廓冒充真實地理"
+    - "節點座標用真實經緯度(城市中心或設施實際位置)，精度與來源同頁或附錄可查；座標HUD顯示的是鏡頭視點，不得冒充節點座標"
+    - "國家著色以ISO 3166數字碼對照表驅動，對照表可稽核；著色集合、圖例、表格、宣稱覆蓋數四者必須一致"
+    - "業務數據(量/占比/時效)與地理底圖分開標來源口徑日期；演示/範例數據明標示意，不得混入真實底圖借真實感"
+  boundaries:
+    - "不得靜默改碼合併或拆分地區(原作曾將某地區代碼併入另一國著色，交付版禁止沿用此類隱藏映射)；邊界與名稱依交付地規範與資料集版本揭露，有爭議地區的呈現方式須經委託方確認"
+    - "未著色不等於不存在：圖例或註腳說明未納入/無資料/不適用之區別，缺資料不得以零值著色"
+  projection_scale:
+    - "正射投影只見半球、邊緣強烈壓縮：不得以畫面面積/點數比較國家大小或數據量，跨半球關係須翻頁轉向或另附平面圖"
+    - "點陣密度是柵格步距(1°/0.5°)的函數，不是人口/業務密度；點大小隨縮放變，不得解讀為量值"
+    - "弧線抬升與彗星速度是視覺修辭，不代表距離/時效/流量；要表達量值改用線寬或圖表並附圖例刻度"
+    - "大圓弧為預設；若因敘事改道(如跨洋經控制點球面貝塞爾)，註明示意路徑非實際航線/線路"
+    - "距離宣稱以大圓距離計算並標起訖點；時區/晨昏演示標明日期、太陽赤緯假設與加速倍率，不得冒充即時天象"
+  labels:
+    - "地名用交付語言慣用譯名並可附代碼；同名城市加國別消歧；標籤方位人工校對，放大頁逐一檢查重疊與錯位"
+    - "鏡頭中心經緯與該頁主角區域相符；區域放大時主角不得被文字欄scrim遮住"
+
+visual_assets:
+  icon:
+    style: "細線地球儀標誌式：圓加經線橢圓加赤道線加朱砂節點，stroke1.2-1.5；功能icon用Lucide式24x24 stroke1.8單色ink"
+    rule: 同概念同icon全份一致，地球標誌只作品牌/HUD
+    per_page_max: 4
+    placement: [HUD左, 章節標記, 圖例樣本, 頁腳]
+    forbidden: [彩色emoji式icon, icon代替圖例, 裝飾性無意義icon]
+  logo:
+    rule: "品牌字標加地球儀線標只在HUD與封面/封底，無授權不仿製他人標誌，改文字字標"
+    size_px_1920: {hud_px: 26, cover_max_h: 56}
+    clear_space: logo高度一半
+  vector_illustration:
+    style: "地球本身即主插圖：點陣陸地加經緯網加弧線加節點，紙上圖版質感，噪點紋理multiply alpha.55"
+    uses: [全份背景敘事, 區域放大, 覆蓋著色, 時區晨昏]
+    rules: [真實地理資料驅動, 主題拆解產出節點與走廊不慣性複用原作城市, 不用幾何圓加隨意曲線冒充地球]
+  imagery:
+    photo: 原則不用照片搶地球主角；必要時小圖附來源
+    data_map: 即本風格地球，護欄見geo_data_guardrails
+    ai_image: 禁止AI生成地圖/地球冒充真實地理；AI底圖僅限無地理宣稱的紋理並標AI示意
+    format: {menu_and_web: webp, pptx: png, note: 地球快照png保點陣銳利}
+
+html_implementation:
+  tokens_to_css_vars: "palette.tokens一對一映射:root變數，正文CSS不寫死hex；canvas色盤PAL與CSS同源定義"
+  stage: "1920x1080 scale-to-fit置中letterbox，canvas解析度K=min(2,dpr*scale)，鍵盤/點擊/滾輪/觸控翻頁，O總覽F全螢幕，hash定位頁"
+  globe_engine: "點陣兩級LOD(R600-760交叉淡化)，游程編碼資料，深度分桶批次繪製；拖動地球旋轉(>6px判定，緯度clamp±70)，鬆手不誤觸翻頁；閒置自轉spin3-5°/s僅全景頁"
+  animation:
+    entry_system: "keyframes rise/left/fade/grow-x/wipe，--a/--d控制；簽名為鏡頭飛行加弧線生長加著色溶解，文字rise 48px"
+    rules: [揭示順序等於敘事順序, 弧線終點等於節點座標, 圖表終值等於真值, 可暫停, prefers-reduced-motion停自轉/彗星/飛行且內容全可見, 靜態感不合格]
+  interaction: [拖動旋轉地球, hover圖表顯示數值, 總覽縮圖跳頁, 節點hover顯示座標與量值]
+  accessibility: [canvas aria-hidden加文字替代敘述每頁地球狀態, focus-visible 2px acc外框offset3px, 表格用真table加scope, 圖例不只靠色]
+  snapshot_print: "每頁可生成靜態快照(鏡頭到位弧線畫完)供總覽與列印；列印隱藏HUD/scrim改快照底圖"
+  pptx_degrade: "每頁地球以快照png作無字底圖，標題內文圖例表格原生可編輯；鏡頭飛行降級為頁間位置連續的靜態序列並在備註標視點座標；不得把文字燒進快照"
+
+menu_expand:
+  one_liner: positioning
+  identity_three: identity
+  tags: {tone: 米紙圖版朱砂鈷藍, font: 襯線主張加等寬座標, layout: 文字欄加全幅地球, density: density, animation: 鏡頭飛行加弧線生長}
+  palette_strip: palette.tokens
+  fit_and_sacrifice: [fit, sacrifice]
+  components_preview: [globe_canvas, camera, arcs, choropleth, relay_clock]
+  visual_assets_summary: visual_assets
+  geo_guardrails_summary: geo_data_guardrails
+  forbidden_summary: forbidden
+  checklist_summary: checklist
+  source_credit: source
+
+animation:
+  transition: {duration_s: 0.7, easing: "cubic-bezier(.4,0,.2,1)", camera_flight_s: "1.5-2.2依角距離"}
+  entry: rise-fade
+  data: [弧線逐條生長, 著色逐點溶解, 條形grow-x真比例, 彗星光點沿弧, 晨昏線連續西移]
+  ambient: 全景頁緩慢自轉3-5°/s，樞紐脈衝環
+  rules: [貼敘事順序, 不遮字, 可暫停, 尊重reduced-motion]
+
+responsive:
+  breakpoints_px: [1366, 820, 768, 390]
+  mobile: 地球縮為上半部或背景淡化，文字單欄，HUD收合只留座標，拖動旋轉與滑動翻頁手勢不衝突
+  note: 原模板僅scale-to-fit與print/reduced-motion，五尺寸為我方補強未截圖驗證
+
+pptx:
+  editable: 標題內文圖例表格全可編輯
+  only_background_image: true
+  font_fallback: 中文Microsoft JhengHei或Noto Sans TC，襯線標題缺字時降級粗黑並揭露
+  globe_rule: 每頁快照png無字底圖加備註視點座標與資料來源，宣稱降級為靜態序列不冒充動態地球
+
+forbidden:
+  - 手繪或AI生成大陸輪廓冒充真實地理
+  - 靜默改碼合併地區或著色集合與宣稱數字不一致
+  - 以畫面面積點數弧高彗星速度暗示未標刻度的量值
+  - 改道弧線不標示意路徑
+  - 無圖例著色或虛線計畫弧
+  - 地球放大遮字或scrim不足致小字不可讀
+  - ink3小字或acc小字不加粗
+  - 燒字快照冒充可編輯或靜態冒充動態
+  - 沿用原作品牌城市數字
+
+checklist:
+  - 身份三特徵齊全
+  - 地理來源版本與座標可查
+  - 著色圖例表格宣稱四者一致
+  - 投影比例護欄逐項過
+  - 鏡頭飛行與HUD座標一致
+  - 對比小字≥4.5
+  - 五尺寸截圖與動畫實跑
+  - 自評≥8且三問題已修
+
+topic_binding: none

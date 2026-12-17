@@ -145,4 +145,8 @@ flowchart TD
 - 07 諮詢戰略：`references/styles/style-07-consulting.yaml`（id: 07-consulting, version 1）。
 - 22 便當格：`references/styles/style-22-bento.yaml`（id: 22-bento, version 1）。
 - 21 學術答辯：`references/styles/style-21-academic.yaml`（id: 21-academic, version 1）。
-- 菜單展開區由 YAML 欄位生成，不另寫文案；目前菜單 Ver29（E綠＋07＋22＋21 展開區讀 YAML），取代 Ver28。
+- 28 政企彙報：`references/styles/style-28-official.yaml`（id: 28-official, version 1）。
+- 05 黑金奢華：`references/styles/style-05-luxury.yaml`（id: 05-luxury, version 1；原 13 黑金樣本歸 05 待依判準重驗，13 須寬銀幕場景敘事）。
+- 23 黑板課堂：`references/styles/style-23-chalkboard.yaml`（id: 23-chalkboard, version 1）。
+- 20 地球儀敘事：`references/styles/style-20-globe.yaml`（id: 20-globe, version 1）。
+- 菜單展開區由 YAML 欄位生成，不另寫文案；目前菜單 Ver30（E綠＋07＋22＋21＋28＋05＋23＋20 共 8 卡展開區讀 YAML），取代 Ver29。

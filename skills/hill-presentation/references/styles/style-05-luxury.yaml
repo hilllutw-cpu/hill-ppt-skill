@@ -1,0 +1,177 @@
+# 05 黑金奢華 深度風格定義 v1 — 生成時依此執行，主題不寫死，平台無關
+# 來源: 上傳 05-luxury.html 實讀量測 (1,723,999 bytes, 11 slide, SVG19含corner/mono symbol, canvas0, table0以div排表, img1)
+# 判準: 黑＋象牙＋金為主強調，襯線全大寫寬字距為身份；原13我方黑金樣本歸05，待依本檔判準重驗，未重驗不得宣稱05通過
+# 邊界: 13為寬銀幕場景敘事、金色不得作主強調；凡金色主強調＋置中儀式對稱＋髮絲框者歸05，不歸13
+# 用法: 先拆主題(受眾身分/信任來源/稀缺或傳承主張/要對方做的決定)，再套本檔語言；主題元素不得寫入本檔
+id: 05-luxury
+name: 05 黑金奢華
+version: 1
+status: trial-uninspected
+source: uploaded-05-luxury
+positioning: "克制的儀式感與可信的稀缺：黑底留白、金線定序、象牙字承載內容，奢華來自比例與節制而非堆金"
+fit: [private-client-report, luxury-brand, premium-launch, heritage-story, award-ceremony, high-end-property-hospitality]
+sacrifice: information-density
+formats: [html-ppt-imitating, dynamic-html, native-pptx]
+density: low
+
+identity:  # 三特徵，缺一即不是05
+  - "黑#0A0A0B＋象牙#EDE6D6＋金#C9A96E主強調：金只給標籤/數字錨點/髮絲線/羅馬數字，正文象牙，黑面佔絕對多數"
+  - "襯線全大寫寬字距：Cinzel式caps標籤14px字距.42em、品牌名.62em，中文襯線標題字距.05-.08em，拉丁斜體襯線作副題"
+  - "置中儀式對稱＋髮絲框：inset44px金髮絲框與四角飾、菱形分隔飾、羅馬數字編章，頁面如邀請函而非儀表板"
+
+boundary_vs_13:
+  rule: "05金色是主強調且版式置中對稱、襯線全大寫；13是寬銀幕場景敘事、金色不得作主強調，靠場景畫面推進"
+  test: "抽掉金色後若身份崩塌屬05；抽掉場景畫面後若身份崩塌屬13"
+  pending: "原13我方黑金樣本歸05，須以本檔identity與checklist逐項重驗後才可標05樣張"
+
+palette:
+  tokens:
+    bg:       {hex: "#0A0A0B", role: 黑底}
+    bg_hi:    {hex: "#18171B", role: 中央徑向暈光起點}
+    bg_mid:   {hex: "#0E0E10", role: 暈光中段55%}
+    bg_lo:    {hex: "#08080A", role: 暈光邊緣}
+    letterbox: {hex: "#050506", role: 舞台外框}
+    gold:     {hex: "#C9A96E", role: 主強調/caps/髮絲線/錨點數字, contrast_on_bg: 8.84}
+    gold_hi:  {hex: "#EAD7A8", role: 金漸層亮端/高光, contrast_on_bg: 13.93}
+    gold_lo:  {hex: "#9E7A43", role: 金漸層暗端/次序列, contrast_on_bg: 5.01}
+    gold_grad: {value: "linear-gradient(180deg,#F4E8C8 0%,#D6B67C 48%,#A6834B 100%)", role: 僅大數字/關鍵詞金字, note: 小字禁用漸層字改實色gold}
+    ivory:    {hex: "#EDE6D6", role: 主字/標題, contrast_on_bg: 15.92}
+    mute:     {value: "rgba(237,230,214,.58)", role: 副題/說明, contrast_on_bg: 5.75}
+    faint:    {value: "rgba(237,230,214,.34)", role: 裝飾/頁腳氛圍, contrast_on_bg: 2.66, note: 對比不足4.5，不作必讀小字；必讀註腳升mute}
+    line:     {value: "rgba(201,169,110,.45)", role: 強髮絲線}
+    hair:     {value: "rgba(201,169,110,.20)", role: 框線/表線/分隔}
+    seq1:     {hex: "#EAD3A0", role: 圖表金階1}
+    seq2:     {hex: "#C9A96E", role: 圖表金階2}
+    seq3:     {hex: "#9C7B48", role: 圖表金階3}
+    seq4:     {hex: "#6B5534", role: 圖表金階4, contrast_on_bg: 2.80, note: 只作填充不作文字}
+    seq5:     {hex: "#8A857A", role: 圖表灰金尾階, contrast_on_bg: 5.39}
+  background: "radial-gradient(ellipse 78% 68% at 50% 44%,#18171B 0%,#0E0E10 55%,#08080A 100%)，暈光只托中心不搶字"
+  ratio: {black: 78, ivory_text: 14, gold: 6, seq_semantic: 2}
+  semantic:  # 雙重編碼: 色+標籤，不靠紅綠
+    key:      {fg: "#C9A96E", label: 關鍵/基準, note: 加caps標籤如BASE CASE}
+    positive: {fg: "#EAD7A8", label: 正向/超額, note: 以▲與文字標示，不引入亮綠}
+    negative: {fg: "#EDE6D6", label: 負向/回撤, note: 以▼與負號標示，不引入亮紅}
+    baseline: {fg: "#8A857A", label: 對照/基準線, note: 虛線或細線加標籤}
+
+typography:
+  roles:
+    caps:      {family: "Cinzel, Noto Serif TC, Songti TC, serif", use: 英文標籤/章節/品牌名, rule: 全大寫寬字距}
+    serif_zh:  {family: "Noto Serif TC, Songti TC, STSong, SimSun, serif", use: 中文標題與正文, note: 原模板SC交付換TC}
+    serif_it:  {family: "Cormorant Garamond, Noto Serif TC, serif", use: 拉丁斜體副題/大數字/羅馬數字, rule: 斜體只給拉丁與數字}
+    script:    {family: "Pinyon Script, cursive", use: 簽名一處, rule: 全份至多一處，不作標題}
+  scale_px_1920: {cover_title: 88, cover_brand: 34, toc_title: 112, closing: 92, quote: 66, page_title: 60, subtitle_it: 31, body: 20, body_small: 18, caption: 16, note_source: 15, kicker_caps: 14, stat_big: 76}
+  weight: {title: 500, body: 400, emphasis: 500, note: 不用700以上粗黑，靠字距與金色分階}
+  letter_spacing: {caps: 0.42em, brand: 0.62em, closing_zh: 0.32em, toc_zh: 0.22em, title_zh: 0.06em, body_zh: 0.04em, footer: 0.16em}
+  line_height: {title: 1.30, quote: 1.62, body: 1.90, caption: 1.60}
+  rules: [英文標籤全大寫, 字距補償padding-left等值防視覺偏左, 一頁一主張句, 數字lining-nums對齊, 正文每行不超過約28字]
+
+layout:
+  stage: {w: 1920, h: 1080, mode: scale-to-fit-letterbox, one_page_at_a_time: true}
+  margin_px: 120
+  frame: {inset_px: 44, border: "1px hair", corners: 四角SVG角飾僅封面引言結尾儀式頁}
+  grid: {columns: 12, card_gap_px: 32, radius_px: 0, note: 直角與髮絲線，不用圓角卡片陰影}
+  page_anatomy: [caps章節標籤, 襯線主張標題, 斜體拉丁副題, 金髮絲分隔, 證據或敘事區, 來源註腳mute, 頁腳品牌與年份]
+  page_roles: [cover, statement-quote, contents, chapter-claim, convictions-list, proportion, assumptions-table, record-chart, stress-matrix, legacy-services, closing]
+  rhythm: "儀式頁(封面/引言/結尾)全置中大留白，內容頁左題右證據但保持對稱軸；每3-4頁一儀式或大數字頁換氣，不連續堆表"
+  cover: {layout: 全置中, content: caps品牌名加中文名加金飾分隔加主標加斜體副題加日期密級佔位不寫死, visual: monogram或角飾框}
+  closing: {layout: 全置中大字距中文加斜體英文加聯絡欄髮絲分隔, note: 不放促銷式CTA}
+
+components:
+  cap_kicker: {rule: "14px Cinzel全大寫字距.42em金色", test: 縮圖下仍辨識為05標籤}
+  gold_text: {rule: 漸層金字只給88px級關鍵詞或大數字, fallback: 小字與PPTX用實色gold}
+  orn_divider: {rule: "120px漸層髮絲線加7px金菱形rotate45deg加鏡像線", use: 標題下或儀式頁}
+  roman_numeral: {rule: 章節與條目用I/II/III金色Cinzel或Cormorant斜體, test: 不與阿拉伯頁碼混用}
+  toc_leader: {rule: 羅馬數字加中文加斜體英文加点線leader加頁碼, note: 點線hair色}
+  header_footer: {header: "左右120px top62px三欄加hair底線加5px金菱形", footer: "bottom50px 14px字距.16em，必讀字用mute不用faint"}
+  proportion_ring: {rule: 金階seq1-seq5環圖真比例, labels: 環外百分比加圖例髮絲分隔, note: seq4只填充標籤用ivory}
+  hairline_table: {rule: 無底色斑馬，hair橫線分列，表頭caps金字，數字右對齊lining, semantic: HTML用真table加scope不仿原div排表}
+  line_chart: {rule: 主線gold2px對照線seq5細虛線，格線gold16%透明，端點金圈標值, axes: 單位與來源必標}
+  stat_trio: {rule: caps小標加金漸層大數字加mute對照小字，三欄髮絲分隔}
+  quote_signature: {rule: 大引號金字加66px引言加斜體譯文加script簽名加caps職銜}
+  chart:
+    rules: [真比例, 金階序列不跳色, 軸標單位與範圍, 對照組灰金虛線, 來源與假設註腳mute15px, 示意明標非實測, 不用紅綠燈色]
+  badge_number: {rule: 菱形或羅馬數字代替圓形badge, note: 不用彩色圓徽章}
+
+visual_assets:
+  icon:
+    style: "極細金線1-1.5px幾何線圖或菱形符號，單色gold，不用彩色或填充式icon"
+    rule: 能用羅馬數字或菱形就不加icon
+    per_page_max: 4
+    placement: [條目列首, 服務列首, 圖例]
+    forbidden: [emoji式icon, 彩色icon, icon代替標籤文字]
+  logo:
+    rule: "monogram線圖加caps品牌名置中，封面與結尾儀式頁為主，內容頁只頁腳小字；無授權不仿製他人標誌"
+    size_px_1920: {cover_monogram: 200, page_corner_max_h: 28}
+    clear_space: monogram高度一半
+  vector_illustration:
+    style: "髮絲金線：角飾/菱形飾/環圖/折線/象限軸，線寬1-2px，金階面不超過兩階"
+    uses: [封面框飾, 比例環, 趨勢線, 情景象限, 章節飾]
+    rules: [標示意, 節點有標籤, 主題拆解產出不慣性複用, 不用幾何形狀隨便兜, 不堆金箔紋理]
+  imagery:
+    photo: 低調暗部攝影或建築材質特寫，壓暗加金色調，標來源；不用明亮圖庫照
+    rendering: 渲染圖明標渲染不得稱實機或實景照
+    ai_image: 標AI示意，無字底圖，文字另以文字框疊加
+    format: {menu_and_web: webp, pptx: png或svg轉png, note: webp體積小約25-35%但舊軟體相容差}
+
+html_implementation:
+  tokens_to_css_vars: "palette.tokens一對一映射:root變數(--bg/--gold/--gold-hi/--gold-lo/--ivory/--mute/--faint/--line/--hair/--caps/--cg/--zh)，正文CSS不寫死hex"
+  stage: "1920x1080 scale-to-fit置中letterbox#050506，鍵盤/點擊翻頁，全螢幕；手機直式單欄捲動fallback"
+  animation:
+    entry_system: "原模板keyframes: lift/fade/zoom/wipe/grow-x/grow-y/draw/seg，--a/--ad/--d控制，--ad1.6-3.2s慢速，easing cubic-bezier(.22,.61,.36,1)，延遲步進約.12s；簽名為慢lift加髮絲線grow與金線draw"
+    rules: [揭示順序等於閱讀順序, 圖表終值等於真值, 不彈跳不旋轉, 可暫停, prefers-reduced-motion全關且內容全可見, 靜態感不合格但寧慢勿鬧]
+  interaction: [目錄跳頁, 圖表hover顯示數值與來源, 條目hover金線加深]
+  accessibility: [focus-visible 2px gold外框offset3px, 圖表role=img加aria-label含結論, 表格用真table加scope, faint不承載必讀資訊]
+  pptx_degrade: "漸層金字降實色gold，動畫降編號分步揭示，暈光底圖無字化；文字表格標籤原生可編輯，只有無字底圖與角飾可為圖片"
+
+menu_expand:
+  one_liner: positioning
+  identity_three: identity
+  tags: {tone: 黑象牙金, font: 襯線全大寫寬字距, layout: 置中儀式對稱加髮絲框, density: density, animation: 慢lift加金線draw}
+  palette_strip: palette.tokens
+  fit_and_sacrifice: [fit, sacrifice]
+  components_preview: [cap_kicker, orn_divider, roman_numeral, proportion_ring, hairline_table]
+  visual_assets_summary: visual_assets
+  forbidden_summary: forbidden
+  checklist_summary: checklist
+  source_credit: source
+
+animation:
+  transition: {duration_s: 1.1, easing: "cubic-bezier(.4,0,.2,1)", type: fade}
+  entry: slow-lift-fade
+  data: [髮絲線grow-x, 環圖seg真比例, 折線draw, 條目逐一lift]
+  ambient: none
+  rules: [慢而克制, 不遮字, 可暫停, 尊重reduced-motion]
+
+responsive:
+  breakpoints_px: [1366, 820, 768, 390]
+  mobile: 邊距收至24px，caps字距收至.28em防溢出，標題降級，表格可橫捲但首列固定，儀式頁保持置中
+  note: 原模板僅900px斷點與print/reduced-motion，五尺寸為我方補強未截圖驗證
+
+pptx:
+  editable: 標題內文圖說表格文字全可編輯
+  only_background_image: true
+  font_fallback: 中文Noto Serif TC或Microsoft JhengHei，Cinzel缺字時英文改Georgia全大寫寬字距並揭露
+  matrix_rule: 群組化可編輯文字框格加誠實降級宣稱，原生表格先驗接收者預覽
+
+forbidden:
+  - 金色鋪滿或金底大面積，黑面比例低於約七成
+  - 無襯線粗黑標題或英文標籤非全大寫窄字距
+  - 圓角卡片加投影的儀表板式版面
+  - 紅綠語意色或彩色icon
+  - faint或seq4作必讀小字
+  - 漸層金字用於小字或正文
+  - 假比例環圖折線或無來源數字
+  - 燒字底圖冒充可編輯
+  - 寬銀幕場景敘事冒充05（屬13）或金色非主強調仍標05
+  - 原13樣本未依本檔重驗即宣稱05通過
+
+checklist:
+  - 身份三特徵齊全且通過boundary_vs_13測試
+  - 黑象牙金比例約78/14/6金只作強調
+  - caps全大寫字距.42em與字距補償
+  - 必讀小字對比≥4.5（faint已排除）
+  - 圖表真比例單位來源齊
+  - 五尺寸截圖與動畫實跑
+  - 自評≥8且三問題已修
+
+topic_binding: none

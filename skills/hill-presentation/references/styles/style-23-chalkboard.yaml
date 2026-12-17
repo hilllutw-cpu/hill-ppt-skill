@@ -1,0 +1,176 @@
+# 23 黑板課堂 深度風格定義 v1 — 生成時依此執行，主題不寫死，平台無關
+# 來源: 上傳 23-chalkboard.html 實讀量測 (696,174 bytes, 11 slide, SVG28, canvas0, table2, img1)
+# 原圖出處: lanshu https://ppt.lanshuagent.com/ 與 https://github.com/cclank/lanshu-html-ppt-templates (assets/thumbs/23-chalkboard.jpg)，僅內部對照，學皮不複製交付
+# 用法: 先拆主題(要教會什麼/先備迷思/示範或練習/學員要帶走的判斷)，再套本檔語言；主題元素不得寫入本檔
+id: 23-chalkboard
+name: 23 黑板課堂
+version: 1
+status: trial-uninspected
+source: lanshu-23-chalkboard
+positioning: "老師在黑板前邊講邊畫的教學語言：提問—示範—歸納—練習—小結，粉筆逐筆寫出思考過程，親切但不犧牲正確與可讀"
+fit: [teaching-courseware, concept-explainer, workshop-training, onboarding, whiteboard-talk, quiz-review]
+sacrifice: formal-authority-and-dense-data
+formats: [dynamic-html, html-ppt-imitating, native-pptx]
+density: medium-low
+
+identity:  # 三特徵，缺一即不是23
+  - "整頁是一塊木框墨綠黑板：板面#243D31至#172A21漸層＋粉筆灰/擦痕紋理＋34px木框＋底部粉筆槽(粉筆與板擦)，不是深色背景加手寫字而已"
+  - "粉筆書寫系統：手寫標題wipe逐字寫出、SVG示意draw逐筆畫出、波浪粉筆底線與手繪不規則邊框，動畫即板書生成順序"
+  - "教學節奏而非資訊堆疊：目標/現象提問/示範/定義/規律/互動或練習/應用/小結作業，每頁只教一個概念並留提問或動手點"
+
+palette:
+  tokens:
+    board:    {hex: "#243D31", role: 板面亮部/主底}
+    board_d:  {hex: "#172A21", role: 板面暗部/漸層邊緣}
+    letterbox: {hex: "#111B16", role: 舞台外框}
+    wood:     {hex: "#6A4326", role: 木框/粉筆槽, note: 不作文字底}
+    chalk:    {hex: "#F3F1E7", role: 白粉筆主字, contrast_on_board: 10.38}
+    dim:      {hex: "rgba(243,241,231,.72)", role: 次要內文/圖說, contrast_on_board: 6.25, note: 以混色#B9BFB4計}
+    faint:    {hex: "rgba(243,241,231,.40)", role: 手繪框線/分隔/裝飾, contrast_on_board: 3.03, note: 對比不足，禁止作任何文字}
+    yellow:   {hex: "#F6D774", role: 黃粉筆/關鍵詞/結論/UI進度, contrast_on_board: 8.33}
+    pink:     {hex: "#F5A9BE", role: 粉粉筆/警示/提問/批改圈, contrast_on_board: 6.32}
+    blue:     {hex: "#9DD0F0", role: 藍粉筆/第二序列/標籤, contrast_on_board: 7.12}
+    green:    {hex: "#B9E0A0", role: 綠粉筆/正確/第三序列, contrast_on_board: 7.97}
+    tan:      {hex: "#E8C69A", role: 棕粉筆/物件/輔助線, contrast_on_board: 7.26}
+    tag_ink:  {hex: "#1C3027", role: 彩色粉筆標籤上的深字, note: 只用於yellow/pink/blue實心tag}
+  ratio: {board: 78, chalk_white: 12, color_chalk: 7, wood_tray: 3}
+  semantic:  # 雙重編碼: 色+標籤+符號，彩色粉筆一頁至多三色上場
+    key:      {fg: "#F6D774", label: 關鍵/結論, mark: 波浪底線或★}
+    warn_ask: {fg: "#F5A9BE", label: 警示/提問/批改, mark: "驚嘆號/問號/手繪圈"}
+    sequence2: {fg: "#9DD0F0", label: 對照/第二組, mark: 圖例標籤}
+    correct:  {fg: "#B9E0A0", label: 正確/完成, mark: ✓加文字}
+
+typography:
+  roles:
+    hand_zh: {family: "ZCOOL KuaiLe, Noto Sans TC, sans-serif", use: 標題/短標籤/提問, note: "原模板為簡體手寫體，繁體交付須先驗缺字；缺字多改用授權繁體手寫體或降級粗黑並揭露，不得逐字混排兩種手寫體"}
+    hand_en_num: {family: "Kalam, Noto Sans TC, sans-serif", use: 英文副標/數字/公式變數, weight: [400, 700]}
+    info_sans: {family: "Noto Sans TC, PingFang TC, Microsoft JhengHei, sans-serif", use: 長內文/步驟/表格說明/來源, note: 原模板SC交付換TC}
+  scale_px_1920: {cover: 212, page_title: 78, section_h3: 46, subtitle: 32, hand_label: 28, body: 26, body_min: 24, caption: 22, footer: 20, big_number: 92}
+  weight: {hand: 400, sans_body: 400, emphasis: 700, en_num: 700}
+  line_height: {cover: 1.08, title: 1.15, hand_label: 1.2, body: 1.6, caption: 1.5}
+  rules: [標題是教學問題或概念名加英文小副標, 手寫體只承載短句, 長句與數據回sans, 關鍵詞才上彩色粉筆, 數字用tabular-nums]
+
+readability_floor:  # 硬下限，低於此即不合格，親切感不得凌駕可讀性
+  min_size_px_1920: {hand_title: 36, hand_label_or_chip: 26, sans_body: 24, caption_or_source: 21, footer_pageno: 20}
+  hand_text_max_chars_per_line: 18  # 超過改sans或拆行；手寫體不寫段落
+  contrast_min: {body_and_caption: 4.5, large_hand_title: 4.5, decorative_line_only: 3.0}
+  banned_text_colors: [faint, "alpha<0.72的chalk", wood]
+  chalk_texture_limits:
+    mask: "粉筆顆粒mask只用於≥28px手寫標題/大圖形；<28px文字與所有sans內文不上mask，避免筆畫被侵蝕"
+    displacement: "feDisplacementMap scale≤2.5(原模板值)，只用於框線/大標；內文禁用rough/chalk濾鏡"
+    grain_opacity: "板面粉筆灰與擦痕不得降低文字區對比；文字下不放高對比擦痕，必要時加board_d半透明襯底並複測對比"
+  spacing: {body_line_height_min: 1.55, paragraph_gap_min_px: 16, board_safe_margin_px: 110, tray_clearance_px: 90}
+  projection_test: "1920舞台縮至1366寬與390手機寬各截圖：內文仍可逐字讀、關鍵詞不靠顏色也能由標籤/符號辨認；手機版內文實際渲染≥16px，達不到就單欄重排而非整頁縮小"
+  density_cap: {concepts_per_page: 1, body_lines_per_block_max: 4, color_chalks_per_page_max: 3, hand_elements_per_page_max: 8}
+
+layout:
+  stage: {w: 1920, h: 1080, mode: scale-to-fit-letterbox, one_page_at_a_time: true}
+  margin_px: 110
+  frame: {wood_px: 34, tray_top_px: 1028, content_bottom_max_px: 990, note: 內容不得壓木框與粉筆槽}
+  grid: {columns: 12, card_gap_px: 28, radius_px: "不規則手繪圓角如16px 10px 18px 9px，禁止統一科技感圓角"}
+  page_anatomy: [手寫標題左上加波浪底線與英文副標, 課程名右上dim小字, 板書示意或步驟區, 提問/結論粉筆條, 頁腳左下dim 20px與頁碼右下dim 24px，禁用faint]
+  page_roles: [cover-question, goals, phenomenon-hook, demo-steps, definition, rules, interactive-lab, extension, quiz, applications, summary-homework]
+  rhythm: "提問開場→目標→現象→動手→定義→規律→互動/練習→應用→小結；示意頁與文字頁交替，連續三頁純文字即不合格"
+  cover: {layout: 大手寫題目加英文副標微傾-2deg加meta列加粉筆提問, content: 課程/對象/課時佔位不寫死, visual: 主題粉筆示意逐筆畫出, title_rule: 212px僅限≤6字短題，7-10字降至150px，>10字降至110px並拆兩行，不得溢出木框}
+  closing: {layout: 中央樞紐加四向小結節點或清單, content: 帶走三點加練習/作業加一句鼓勵, note: 答案與來源不藏}
+
+components:
+  board_frame: {rule: 木框34px加粉筆槽加2-4支粉筆與板擦, test: 遮住文字仍一眼是黑板而非深色簡報}
+  chalk_title: {rule: 手寫78px加黃色波浪底線加英文副標32px, animation: wipe 1.1s如寫出}
+  hand_box: {rule: "2.5px faint手繪邊框加rough濾鏡加不規則圓角", forbidden: 實心卡片陰影與玻璃擬態}
+  chip_tag: {chip: 手寫28px描邊膠囊, tag: 彩色粉筆實心加tag_ink深字26px, rule: 一頁tag至多3個}
+  number_badge: {rule: "96px手繪圓圈加Kalam粗體54px黃字，小版62/34px；字級約直徑一半，雙軸置中"}
+  definition_bar: {rule: 左側5px黃粉筆豎線加35px定義句，關鍵詞黃/粉加波浪底線}
+  steps: {rule: 編號徽章加26px sans步驟，一步一動作，材料用chip列}
+  chalk_table: {rule: "2.5px rgba chalk .45框線，表頭手寫28px，數值Kalam粗體30-32px，未知格粉色?；真比例與單位必標"}
+  quiz_card: {rule: 題目加選項，點擊揭曉才畫粉色批改圈並顯示解析；列印版答案直接顯示, accessibility: 按鈕可鍵盤操作且揭曉狀態有aria}
+  interactive_lab: {rule: 滑桿或拖曳即時改示意與讀數，公式與結論同頁；無JS時給靜態三檔對照表降級}
+  source_note: {position: 左下頁腳或圖旁, size: 21, color: dim, content: 來源加證據等級加日期, note: faint禁用}
+
+visual_assets:
+  icon:
+    style: "粉筆線描icon：SVG stroke 3.5-5px round caps，chalk或單一彩色粉筆，無填色或pattern淡填"
+    rule: 同概念同icon全份一致；警示/提問/正確必加文字標籤
+    per_page_max: 6
+    placement: [步驟列首, 材料chip旁, 警示條, 小結節點]
+    forbidden: [彩色扁平icon, emoji代替icon, 細線Lucide式icon混入粉筆線, icon代替圖說]
+  logo:
+    rule: "校徽/單位logo不仿粉筆化；只在封面角落小尺寸原色或白版，無授權改手寫文字字標"
+    size_px_1920: {cover_max_h: 56, page_corner_max_h: 28}
+    clear_space: logo高度一半
+  vector_illustration:
+    style: "粉筆板書向量：stroke 3-6px為主(量測眾數4px)，round caps/joins，虛線表輔助/法線/隱藏線，pattern淡填表介質或區域，標籤手寫體"
+    uses: [概念示意, 流程/因果圖, 對照三聯圖, 小結樞紐圖, 應用場景小圖]
+    rules: [逐筆draw順序等於講解順序, 標示意與非等比, 每元素有標籤, 主題拆解產出不慣性複用, 不用幾何形狀隨便兜, 圖形不得壓文字]
+  imagery:
+    photo: "原則不用照片破壞板書世界；必要實物照以拍立得式白邊小圖釘在板上並標來源，渲染圖不得稱實機照"
+    texture: "板面grain 320px平鋪加三種擦痕紋理輪替，木紋與粉筆槽為無字底圖素材"
+    ai_image: 標AI示意, 無字底圖, 文字另以文字框疊加
+    format: {menu_and_web: webp, pptx: png或svg轉png, note: webp體積小約25-35%但舊軟體相容差}
+
+html_implementation:
+  tokens_to_css_vars: "palette.tokens一對一映射:root變數(--board/--chalk/--yel/--pink/--blue/--green/--tan)，正文CSS不寫死hex"
+  stage: "1920x1080 scale-to-fit置中letterbox #111B16，鍵盤/點擊翻頁，總覽與全螢幕；手機直式單欄捲動fallback且內文≥16px"
+  chalk_effects:
+    filters: "SVG filter chalk(顆粒+displacement2.5)/cl(線毛邊)/rough(框線抖動)；mask顆粒240px平鋪只上大標與大圖"
+    squiggle: 波浪底線以SVG data-uri背景100%寬，黃/粉兩版
+    performance: "濾鏡/mask只上標題框線大圖，內文不上；低階裝置可一鍵關紋理且內容全可見"
+  animation:
+    entry_system: "原模板keyframes: rise/drop/left/right/fade/zoom/blur/wipe/wipe-rev/wipe-up/wipe-down/draw/grow-x/grow-y，--a/--ad/--d控制；簽名為標題wipe寫出1.1s與SVG draw逐筆0.5-0.8s"
+    rules: [揭示順序等於講解順序, 先畫圖後下結論, 不遮字, 可暫停, prefers-reduced-motion全關且內容全可見, 靜態感不合格]
+  interaction: [練習卡點擊/鍵盤揭曉, 滑桿或拖曳改參數即時讀數, 參數值與公式同步, 列印顯示答案]
+  accessibility: [focus-visible 3px yellow外框offset3px, 示意svg role=img加aria-label含結論, 表格用真table加scope, 揭曉按鈕aria-expanded]
+  pptx_degrade: "wipe/draw降級為編號分步揭示，資訊不丟；標題內文表格標籤原生可編輯，只有無字板面/木框/粉筆槽底圖與插圖可為圖片；手寫字體缺失時降級粗黑並揭露；矩陣預設群組文字框格，原生表格須先在接收者預覽驗證可見"
+
+menu_expand:
+  one_liner: positioning
+  identity_three: identity
+  tags: {tone: 墨綠黑板木框粉筆, font: 手寫標題加無襯線內文, layout: 板書示意加教學節奏, density: density, animation: 粉筆wipe寫出與draw逐筆畫}
+  palette_strip: palette.tokens
+  fit_and_sacrifice: [fit, sacrifice]
+  components_preview: [board_frame, chalk_title, hand_box, quiz_card, interactive_lab]
+  visual_assets_summary: visual_assets
+  forbidden_summary: forbidden
+  checklist_summary: checklist
+  source_credit: source
+
+animation:
+  transition: {duration_s: 0.7, easing: "cubic-bezier(.4,0,.2,1)"}
+  entry: chalk-wipe
+  data: [示意draw逐筆, 條形grow-x真比例, 練習批改圈draw, 結論波浪底線wipe]
+  ambient: none
+  rules: [貼講解順序, 不遮字, 可暫停, 尊重reduced-motion]
+
+responsive:
+  breakpoints_px: [1366, 820, 768, 390]
+  mobile: 木框收窄至12px, 標題44px起, 內文單欄≥16px, 示意圖全寬圖說緊跟, 表格可橫捲但關鍵列固定, 粉筆槽裝飾可隱藏
+  note: 原模板僅900px斷點(講者模式)與print/reduced-motion，五尺寸為我方補強未截圖驗證
+
+pptx:
+  editable: 標題內文圖說表格文字全可編輯
+  only_background_image: true
+  font_fallback: 中文Microsoft JhengHei或Noto Sans TC，手寫標題缺字時降級粗黑並揭露
+  matrix_rule: 群組化可編輯文字框格加誠實降級宣稱，原生表格先驗接收者預覽
+
+forbidden:
+  - faint或alpha<0.72粉筆作文字
+  - 手寫體寫長段落或小於下限字級
+  - 粉筆mask/rough濾鏡上內文小字
+  - 一頁四種以上彩色粉筆或關鍵詞全彩虹
+  - 深色科技卡片/玻璃擬態/霓虹光暈冒充黑板
+  - 示意圖無標籤或冒充實測
+  - 假比例圖表或互動讀數與公式不一致
+  - 燒字底圖冒充可編輯
+  - 只可愛不教學：無提問/練習/小結
+
+checklist:
+  - 身份三特徵齊全
+  - 可讀性下限逐項達標且faint零文字
+  - 一頁一概念且有提問或動手點
+  - 彩色粉筆≤3色且雙重編碼
+  - 示意標籤/單位/來源齊
+  - 繁體手寫字缺字已驗
+  - 五尺寸截圖與動畫實跑
+  - 自評≥8且三問題已修
+
+topic_binding: none

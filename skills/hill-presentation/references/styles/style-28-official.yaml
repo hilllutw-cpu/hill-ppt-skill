@@ -1,0 +1,171 @@
+# 28 政企彙報 深度風格定義 v1 — 生成時依此執行，主題不寫死，平台無關
+# 來源: 上傳 28-official.html 實讀量測 (1,220,398 bytes, 12 slide, SVG20, canvas0, table4, img1)
+# 原圖出處: lanshu https://ppt.lanshuagent.com/ 與 https://github.com/cclank/lanshu-html-ppt-templates (assets/thumbs/28-official.jpg)，僅內部對照，學皮不複製交付
+# 用法: 先拆主題(彙報對象/決策層級/年度或階段/指標口徑/責任歸屬/下一步承諾)，再套本檔語言；主題元素不得寫入本檔
+id: 28-official
+name: 28 政企彙報
+version: 1
+status: trial-uninspected
+source: lanshu-28-official
+positioning: "公文編號與指標台帳的彙報語言：總體—重點—指標—風險—不足—下一步逐級交代，數字可核、責任可追、承諾可驗"
+fit: [annual-report, government-enterprise-briefing, work-summary, kpi-review, task-decomposition]
+sacrifice: transmission-wow
+formats: [native-pptx, html-ppt-imitating, dynamic-html]
+density: high
+
+identity:  # 三特徵，缺一即不是28
+  - "公文骨架：頁眉單位字標加欄目、紅色編號襯線標題（一、／（一））、左豎線要點句、頁腳單位加置中頁碼加保密標示，每頁可知歸屬與層級"
+  - "宣紙白#FBFAF7＋政務深藍#12325B＋公文紅#C8161D＋金線#B08D57：藍承載權威與主數據，紅只標編號/關鍵數字/印章式標示，金只作細線與封面禮儀"
+  - "指標台帳化：KPI卡含目標完成率與基準線、表格深藍表頭隔行底、進度以甘特/完成率呈現，口徑單位期間逐項標示"
+
+palette:
+  tokens:
+    paper:  {hex: "#FBFAF7", role: 宣紙白底}
+    card:   {hex: "#FFFFFF", role: 卡/表身底}
+    panel:  {hex: "#F3F1EC", role: 次底/結論條}
+    navy:   {hex: "#12325B", role: 主標題/表頭/主數據, contrast_on_paper: 12.32}
+    navy_d: {hex: "#0B2445", role: 深底/letterbox/tooltip, contrast_on_paper: 14.88}
+    blue:   {hex: "#3A6091", role: 次序列/連結, contrast_on_paper: 6.17}
+    steel:  {hex: "#B7C4D5", role: 輔助序列/未啟用單位格, contrast_on_paper: 1.69, note: 不作文字}
+    pale:   {hex: "#E7ECF3", role: 進度槽/目標底, note: 不作文字}
+    zebra:  {hex: "#F3F5F9", role: 表格隔行底, note: 不作文字}
+    hover:  {hex: "#E1E8F1", role: 表格hover底, note: 不作文字}
+    red:    {hex: "#C8161D", role: 編號/關鍵數字/印章標示, contrast_on_paper: 5.61}
+    gold:   {hex: "#B08D57", role: 金線/菱形節點/大字禮儀, contrast_on_paper: 2.96, note: 對比不足，不作小字}
+    gold_text: {hex: "#8C6C3B", role: 金色小字修正色, contrast_on_paper: 4.65, note: 我方補強，原模板英文小字用gold僅2.96不合格}
+    gold_l: {hex: "#D9C49C", role: 深藍底金字/細線, contrast_on_navy: 7.55, note: 淺底不作文字}
+    warn:   {hex: "#B4621B", role: 落後/警示圖形, contrast_on_paper: 4.28, note: 小字不足4.5}
+    warn_text: {hex: "#A85A18", role: 警示小字修正色, contrast_on_paper: 4.86, note: 我方補強}
+    ink:    {hex: "#1A2333", role: 主字, contrast_on_paper: 15.10}
+    body:   {hex: "#394355", role: 內文, contrast_on_paper: 9.54}
+    mute:   {hex: "#646B7B", role: 頁眉頁腳/註腳, contrast_on_paper: 5.12}
+    line:   {hex: "#D8D3C8", role: 分隔線, note: 不作文字}
+    line2:  {hex: "#E6E2D9", role: 細線/表框, note: 不作文字}
+  ratio: {paper_card: 74, navy_scale: 17, red: 4, gold_warn: 5}
+  semantic:  # 雙重編碼: 色+標籤+符號
+    achieved: {fg: "#12325B", label: 達標/完成, symbol: "▲或完成率%"}
+    key_number: {fg: "#C8161D", label: 關鍵數字}
+    lagging: {fg: "#A85A18", label: 落後/未達, note: 必附原因與整改，不只變色}
+    milestone: {fg: "#B08D57", label: 關鍵節點, symbol: 菱形}
+
+typography:
+  roles:
+    serif_claim: {family: "Noto Serif TC, Songti TC, PMingLiU, serif", use: 封面/編號標題/KPI大數字/目錄, note: 原模板Noto Serif SC 500/700交付換TC}
+    info_sans: {family: "Noto Sans TC, PingFang TC, Microsoft JhengHei", use: 內文/表格/圖說, note: 原模板Noto Sans SC 400/500}
+    numeric: {family: "Noto Serif TC, serif", use: KPI與表格數字, rule: tabular-nums對齊，單位用小字sans}
+  scale_px_1920: {cover: 128, toc: 100, page_title: 52, kpi_number: 86, key_sentence: 24, subtitle: 26, body: 19, table: 20, table_header: 18, caption: 16, note_source: 15, header: 16, footer: 14}
+  weight: {title: 700, body: 400, emphasis: 500}
+  line_height: {title: 1.25, body: 1.6, key: 1.5}
+  letter_spacing: {header: 0.06em, cover_en: 0.42em, org: 0.34em, rule: 寬字距只給禮儀性短字串，內文不用}
+  rules: [標題必帶公文編號, 要點句一句含結論與關鍵數字, 數字必帶單位期間口徑, 英文只作禮儀副標不承載資訊]
+
+layout:
+  stage: {w: 1920, h: 1080, mode: scale-to-fit-letterbox, one_page_at_a_time: true}
+  margin_px: 96
+  grid: {columns: 12, content_w_px: 1728, card_gap_px: 32, radius_px: 0, note: 直角公文感，圓角只給編號圓徽}
+  page_anatomy: [頁眉單位字標加欄目加紅短線, 紅編號襯線標題, 左豎線要點句, 台帳證據區, 註腳口徑來源, 頁腳單位加置中頁碼加保密標示]
+  page_roles: [cover, toc, overview-kpi, key-work-gantt-table, key-work-cards-case, architecture-timeline, metrics-completion, risk-three-lines, gaps-rectification, strategy, task-decomposition-table, closing]
+  rhythm: "宣紙白台帳頁連續推進，深藍只給封面底帶與結束頁；總體頁數字最密，風險/不足頁降密度留整改欄；末段由回顧轉承諾"
+  cover: {layout: 宣紙白左對齊加主題線稿加深藍底帶金線, content: 單位全稱加彙報題目加副題加彙報人/場合/日期佔位不寫死, visual: 主題相關細線向量場景標示意}
+  closing: {layout: 深藍滿版加線稿加置中襯線, content: 彙報完畢加單位加日期, note: 不新增未彙報承諾}
+
+components:
+  header_footer: {rule: 頁眉欄目等於目錄章節名，頁腳保密標示與實際密級一致, test: 任一頁可知單位章節頁碼}
+  numbered_title: {rule: 一級一、二級（一）編號紅色標題深藍, test: 只讀標題序列可複述彙報目錄}
+  key_sentence: {rule: 左4px深藍豎線一句結論，關鍵數字紅色襯線放大, test: 遮住證據區仍知本頁結論}
+  kpi_card: {layout: 白卡頂4px深藍線，名稱加大數字加同比加進度槽加目標完成率, rule: 進度槽紅基準線標100%目標，超額不截斷需標刻度上限}
+  official_table: {header_bg: navy, header_fg: white, header_h_px: 58, zebra: zebra, hover: hover, rule: 數字右對齊tabular，合計行加粗，單位期間在表題或註腳}
+  gantt_table: {rule: 表格內嵌甘特，已實施navy待實施pale藍框，關鍵節點金菱形，今日線紅虛線加標籤, test: 任一列可讀起訖完成率節點}
+  completion_bar: {rule: 目標與實際同槽對照，100%線明標，落後用warn_text加標籤}
+  risk_lines: {rule: 防線/層級逐列責任主體加機制加成效數字，不用口號代替機制}
+  gap_rectification: {rule: 不足必配原因分析與整改方向加責任與期限欄，缺一不上頁}
+  task_table: {rule: 任務分解到責任單位加量化目標加時間節點，可逐項驗收}
+  source_note: {position: 左下或表下, size: 15, color: mute, content: 統計口徑加截止日期加資料來源}
+  chart:
+    rules: [真比例, 軸標單位與期間, 目標線明標, 主數據navy對照steel關鍵red, 未知值不用長度面積編碼, 示意圖明標非實測]
+  badge_number: {rule: 紅圓白字直徑26px字級15px，雙軸置中，文字框與圓同尺寸同心}
+
+visual_assets:
+  icon:
+    style: "幾何單位標誌式或Lucide式 24x24 stroke1.8，單色 navy，不用彩色emoji式icon"
+    rule: 同概念同icon全份一致，政企場合寧少勿多
+    per_page_max: 6
+    placement: [頁眉單位標誌, 防線列首, 任務列首]
+    forbidden: [icon代替指標, 裝飾性無意義icon, 仿製官方徽章]
+  logo:
+    rule: "單位logo只用授權原檔，封面與頁眉小尺寸，無授權改文字字標不仿製"
+    size_px_1920: {cover_max_h: 54, page_corner_max_h: 28}
+    clear_space: logo高度一半
+  vector_illustration:
+    style: "細線向量場景：原模板天際線symbol線寬1-1.3px低透明度加金色節點，交付依主題重繪同等克制程度"
+    uses: [封面場景, 結束頁場景, 架構圖, 建設歷程時間線]
+    rules: [標示意, 節點有標籤, 主題拆解產出不慣性複用天際線, 不用幾何形狀隨便兜]
+  imagery:
+    photo: 僅真實場景/項目照並標來源日期, 渲染圖不得稱實景照
+    seal_mark: 內部資料等標示為文字框加紅框，不仿製公章
+    ai_image: 標AI示意, 無字底圖, 文字另以文字框疊加
+    format: {menu_and_web: webp, pptx: png或svg轉png, note: webp體積小約25-35%但舊軟體相容差}
+
+html_implementation:
+  tokens_to_css_vars: "palette.tokens一對一映射:root變數，正文CSS不寫死hex"
+  stage: "1920x1080 scale-to-fit置中letterbox navy_d，鍵盤/點擊翻頁，目錄可跳頁，全螢幕；手機直式單欄捲動fallback"
+  animation:
+    entry_system: "原模板keyframes: rise/drop/left/right/fade/zoom/blur/grow-x/grow-y/wipe/wipe-rev/wipe-up/wipe-down/draw/up，簽名up 22px .9s與進度grow-x真比例，--a/--ad/--d控制"
+    rules: [揭示順序等於彙報順序, 進度終值等於真值, 不遮字, 可暫停, prefers-reduced-motion全關且內容全可見, 靜態感不合格]
+  interaction: [目錄跳頁, 表格列hover高亮, 圖表hover tooltip顯示口徑與數值, 甘特hover顯示起訖與累計]
+  accessibility: [focus-visible 2px red外框offset3px, 圖表role=img加aria-label含結論, 表格用真table加scope]
+  pptx_degrade: "動畫降級為編號分步揭示，資訊不丟；文字表格標籤原生可編輯，只有無字底圖插圖可為圖片；矩陣預設群組文字框格，原生表格須先在接收者預覽驗證可見"
+
+menu_expand:
+  one_liner: positioning
+  identity_three: identity
+  tags: {tone: 宣紙白政務藍公文紅金線, font: 襯線編號標題加無襯線台帳, layout: 頁眉頁腳加要點句加台帳表, density: density, animation: up揭示加進度grow}
+  palette_strip: palette.tokens
+  fit_and_sacrifice: [fit, sacrifice]
+  components_preview: [numbered_title, key_sentence, kpi_card, official_table, gantt_table]
+  visual_assets_summary: visual_assets
+  forbidden_summary: forbidden
+  checklist_summary: checklist
+  source_credit: source
+
+animation:
+  transition: {duration_s: 0.7, easing: "cubic-bezier(.4,0,.2,1)"}
+  entry: up-fade
+  data: [進度grow-x真比例, 柱形grow-y, 表格列逐一reveal, 時間線draw]
+  ambient: none
+  rules: [貼彙報順序, 不遮字, 可暫停, 尊重reduced-motion]
+
+responsive:
+  breakpoints_px: [1366, 820, 768, 390]
+  mobile: 頁眉收合單位簡稱, KPI單欄, 表格可橫捲但首列與合計固定, 甘特改清單加完成率
+  note: 原模板僅900px斷點與print/reduced-motion，五尺寸為我方補強未截圖驗證
+
+pptx:
+  editable: 標題內文要點表格數字全可編輯
+  only_background_image: true
+  font_fallback: 中文Microsoft JhengHei或Noto Sans TC，襯線標題缺字時降級粗黑並揭露
+  matrix_rule: 群組化可編輯文字框格加誠實降級宣稱，原生表格先驗接收者預覽
+
+forbidden:
+  - 無編號標題或頁眉欄目與目錄不一致
+  - 要點句只有口號無關鍵數字
+  - 指標無單位期間口徑或目標基準
+  - 只報成績不報不足與整改
+  - 紅色濫用標每一格或仿製公章徽章
+  - gold/steel小字，warn小字不換修正色
+  - 假比例進度或超額截斷不標刻度
+  - 燒字底圖冒充可編輯
+  - 保密標示與實際密級不一致
+
+checklist:
+  - 身份三特徵齊全
+  - 標題序列可複述目錄
+  - 要點句含結論與關鍵數字
+  - 指標單位期間口徑目標齊
+  - 不足配原因整改責任期限
+  - 對比小字≥4.5
+  - 真比例與100%基準線
+  - 五尺寸截圖與動畫實跑
+  - 自評≥8且三問題已修
+
+topic_binding: none

@@ -1,0 +1,151 @@
+# 07 諮詢戰略 深度風格定義 v1 — 生成時依此執行，主題不寫死
+# 來源: 上傳 07-consulting.html 實讀量測 (CSS變數/標題序列/keyframes/SVG) + DOC_Style-Teardown-14_20261217_Ver1
+# 原圖出處: lanshu https://ppt.lanshuagent.com/ 與 https://github.com/cclank/lanshu-html-ppt-templates (assets/thumbs/07-consulting.jpg)，僅內部對照，學皮不複製交付
+# 用法: 先拆主題(主張/證據/決策者/要拍板的決定)，再套本檔語言；主題元素不得寫入本檔。平台無關: HTML/PPTX/其他AI平台皆依此重現
+id: 07-consulting
+name: 07 諮詢戰略
+version: 1
+status: trial-uninspected
+source: lanshu-07-consulting
+positioning: "主管拍板型：每頁標題是一句完整主張，證據圖表在下、來源在腳；看完要能下投資/選型/預算決定"
+fit: [investment-decision, market-entry, product-selection, budget-approval, strategy-proposal]
+sacrifice: narrative-warmth
+formats: [native-pptx, html-ppt-imitating, dynamic-html]
+density: high
+
+identity:  # 三特徵，缺一即不是07
+  - "主張句標題即結論：標題寫完整判斷（含數字與取捨），不是名詞短語；標題拿掉證據仍成立，證據只負責證明標題"
+  - "深海軍藍#0B1F3A＋諮詢藍#2251FF單一強調：白底證據頁為主，藍只標關鍵數字/選中項/結論，灰階承載其餘資訊"
+  - "圖表是論證不是裝飾：矩陣/瀑布/階段圖口徑先行，每圖有單位、基準、來源腳註；無口徑的圖不上頁"
+
+palette:
+  tokens:
+    navy:   {hex: "#0B1F3A", role: 封面/章節滿版與主標題, contrast_on_white: 16.52}
+    blue:   {hex: "#2251FF", role: 唯一強調/關鍵數字/選中項, contrast_on_white: 5.69}
+    sky:    {hex: "#8FA8FF", role: 深底次強調, contrast_on_navy: 7.25, note: 白底不作小字}
+    pale:   {hex: "#EEF2FF", role: 結論卡/選中列底}
+    grey:   {hex: "#F3F5F8", role: 證據區底/表頭底}
+    line:   {hex: "#D9DEE6", role: 分隔線/表框, note: 不作文字}
+    body:   {hex: "#3A4558", role: 內文, contrast_on_white: 9.67}
+    mute:   {hex: "#7A8496", role: 輔助標籤, contrast_on_white: 3.77, note: 對比不足4.5，只作大字/圖表軸標籤，註腳改用body}
+    on_navy: {hex: "#FFFFFF", role: 深底文字, contrast_on_navy: 16.52}
+  ratio: {white_grey: 75, navy: 15, blue: 5, semantic: 5}
+  semantic:  # 必雙重編碼: 色+文字標籤+邊框/符號
+    positive: {fg: "#1E7F55", contrast_on_white: 4.97, label: 正向/達標}
+    negative: {fg: "#C2473C", contrast_on_white: 4.93, label: 風險/未達}
+    neutral_series: {hex: "#C9D0DB", role: 對照組/未選中序列, note: 不作文字}
+
+typography:
+  roles:
+    info_sans: {family: "IBM Plex Sans, Noto Sans TC, PingFang TC, Microsoft JhengHei", use: 全部文字, note: 原模板Noto Sans SC交付換TC}
+    mono_label: {family: "IBM Plex Mono, JetBrains Mono", use: 英文小標/單位/來源標籤}
+  scale_px_1920: {cover_claim: 64, page_title_claim: 40, subtitle: 22, body: 20, table: 18, chart_label: 16, note_source: 14, kicker: 14}
+  weight: {title: 700, body: 400, emphasis: 700, kpi_number: 700}
+  letter_spacing: {title: "-0.01em", kicker_upper: "0.14em", body: "0"}
+  line_height: {title: 1.25, body: 1.55}
+  rules: [標題主張句不超過三行且含關鍵數字, 一頁一個巨型數字錨點, 數字右對齊單位緊貼]
+
+layout:
+  stage: {w: 1920, h: 1080, mode: scale-to-fit-letterbox, one_page_at_a_time: true}
+  margin_px: 72
+  grid: {columns: 12, card_gap_px: 20, section_gap_px: 28}
+  radius_px: 8
+  page_anatomy: [kicker左上含章節編號, 主張句標題, 證據區圖表或矩陣, 結論條或下一步, 來源腳註左下, 頁碼右下, 保密標記僅在需要時]
+  page_roles: [cover, executive-claim, market-evidence, matrix-selection, capability-gap, economics-waterfall, entry-mode, roadmap, financial-outcome, risk, decision-ask, closing]
+  rhythm: "白底證據頁連續推進，navy滿版只給封面/章節/決策請求頁；高潮在決策頁不在封面；每三頁至少一頁換證據形態(圖表/矩陣/階段)"
+  cover: {layout: navy滿版左主張右關鍵數字, kpi_cards: 3, visual: 向量世界/市場示意或主題主角向量, note: 無字標示意}
+  closing: {layout: navy滿版, content: 決策請求加首期行動加期限}
+
+components:
+  claim_title: {rule: 完整主張句, test: 只讀標題序列能複述整份結論}
+  conclusion_bar: {bg: pale, border_left: "4px blue", content: 本頁所以呢一句}
+  kpi_card: {bg: grey, number: blue或navy, label: body, source_tag: 必附}
+  matrix: {axes: 兩軸皆有單位與門檻線, selected: blue實心加標籤, others: neutral_series}
+  waterfall: {rule: 起訖值標示, 增減色加正負號雙編碼, 口徑註腳}
+  roadmap: {rule: 階段有年份門檻與退出條件, 不畫無日期箭頭}
+  table: {header_bg: navy, header_fg: white, zebra: grey, numeric_align: right, selected_row: pale加blue左邊框}
+  source_note: {position: 左下, size: 14, color: body, content: 來源名稱加證據等級加日期}
+  chart:
+    rules: [真比例, 單位與基準標示, 不同單位分軸, 未知值不用長度面積編碼, 定性用●◐○矩陣, 對照組一律neutral_series]
+  badge_number: {rule: 字級約直徑一半, 粗體, 水平垂直置中, 文字框與圓同尺寸同心}
+
+visual_assets:  # 2026-12-17 指示: icon/logo/向量插圖讓畫面豐富，全部記錄在此
+  icon:
+    style: "Lucide式 24x24 stroke1.8 round caps，單色 navy或blue，不用彩色emoji式icon"
+    rule: 同概念同icon全份一致
+    per_page_max: 6
+    placement: [kpi卡左上, 矩陣軸標籤旁, 階段圖節點, 風險列首]
+    forbidden: [icon代替文字標籤, 一頁混兩種icon風格, 裝飾性無意義icon]
+  logo:
+    rule: "客戶/產品logo只在封面與決策頁小尺寸出現，白底或navy底擇一保持對比；無授權logo改文字字標，不仿製"
+    size_px_1920: {cover_max_h: 48, page_corner_max_h: 28}
+    clear_space: logo高度一半
+  vector_illustration:
+    style: "細線向量示意：地圖輪廓/流程節點/市場地形，線寬1.5-2px，navy線加blue選中填色加pale面"
+    uses: [封面主視覺, 市場進入地圖, 階段路線, 能力缺口對照]
+    rules: [無字或僅標籤字, 標示意, 不用幾何形狀隨便兜, 主題拆解產出不慣性複用上一題, 比例不精確時明標非等比]
+  imagery:
+    photo: 僅真實產品/場景照並標實機照或官方圖, 渲染圖不得稱實機照
+    ai_image: 標AI示意, 無字底圖, 文字另以文字框疊加
+    format: {menu_and_web: webp, pptx: png或svg轉png, note: webp體積小約25-35%但舊軟體相容差}
+
+html_implementation:  # YAML如何cover HTML: 本檔定規格，HTML依此生成，下列為HTML專屬欄位
+  tokens_to_css_vars: "palette.tokens一對一映射:root變數，正文CSS不寫死hex"
+  stage: "1920x1080 scale-to-fit置中letterbox navy，鍵盤/點擊翻頁，全螢幕；手機直式單欄捲動fallback"
+  animation:
+    entry_system: "原模板keyframes: rise/drop/left/right/fade/zoom/blur/wipe/draw，--a/--ad/--d控制；專屬簽名grow-x/grow-y給圖表真比例展開"
+    rules: [圖表展開終值等於真比例, 不遮字, 可暫停, prefers-reduced-motion全關且內容全可見, 靜態感不合格]
+  interaction: [矩陣hover顯示口徑, 來源標籤可點開出處, 決策頁選項勾選僅前端示意不送出]
+  accessibility: [focus-visible 2px blue外框offset3px, 圖表role=img加aria-label含結論, 表格用真table加scope]
+  pptx_degrade: "動畫降級為編號分步揭示，資訊不丟；文字表格原生可編輯，只有無字底圖插圖可為圖片"
+
+menu_expand:  # 菜單展開區資訊來源: 展開不另寫文案，全部由本檔欄位生成 (參考design-diversity pack詳情頁結構)
+  one_liner: positioning
+  identity_three: identity
+  tags: {tone: 冷藍白, font: 無襯線資訊型, layout: 主張句加證據圖表, density: density, animation: 圖表展開加進場}
+  palette_strip: palette.tokens
+  fit_and_sacrifice: [fit, sacrifice]
+  components_preview: [claim_title, matrix, waterfall, roadmap, conclusion_bar]
+  visual_assets_summary: visual_assets
+  forbidden_summary: forbidden
+  checklist_summary: checklist
+  source_credit: source
+
+animation:
+  transition: {duration_s: 0.5, easing: "cubic-bezier(.4,0,.2,1)"}
+  entry: rise-fade
+  data: [數字跳動至真值, 條形grow-x真比例, 矩陣點位逐一reveal]
+  ambient: none
+  rules: [貼主題, 不遮字, 可暫停, 尊重reduced-motion]
+
+responsive:
+  breakpoints_px: [1366, 820, 768, 390]
+  mobile: 單欄捲動, 矩陣改清單加門檻標籤, 表格標籤堆疊
+  check_sizes: ["1920x1080", "1366x768", "820", "768", "390"]
+
+pptx:
+  editable: 標題內文表格皆可編輯文字框, 只有無字底圖插圖可為圖片
+  font_embed: 禁程式嵌入, 註明所需與替代字型, 跨平台附PDF
+
+forbidden:
+  - 標題只寫名詞短語沒有主張
+  - 假圖表/假比例/未知值量化編碼/無口徑矩陣
+  - blue以外第二強調色搶結論
+  - mute灰作註腳小字 (對比3.77不合格)
+  - 燒入文字底圖與整頁截圖冒充原生
+  - 彩色emoji式icon與無意義裝飾圖
+  - 主題專屬元素寫死進風格定義
+
+checklist:
+  - 身份三特徵逐頁可見
+  - 只讀標題序列能複述結論
+  - 色票僅用tokens, 正文對比≥4.5, mute不作小字
+  - 每圖單位基準來源齊全且真比例
+  - 語意色雙重編碼
+  - icon同概念同圖且≤6/頁, logo授權與尺寸合規, 向量插圖標示意
+  - HTML動畫實跑不遮字可暫停, reduced-motion內容全見
+  - 五尺寸截圖檢查
+  - PPTX可編輯抽查底圖無字
+  - 自評≥8且三問題已修才送檢
+
+topic_binding: none

@@ -140,5 +140,7 @@ flowchart TD
 ## 風格 YAML 引用
 
 - 每種風格以獨立深度 YAML 定義風格語言（身份三特徵、版式、色票對比、字級、組件、動畫、禁用、檢核），不寫死主題內容；主題元素另行拆解後與風格 YAML 組合。
-- E 綠：`references/styles/style-e-green.yaml`（id: e-green, version 3 深度版，後續風格照此欄位建）。
+- E 綠：`references/styles/style-e-green.yaml`（id: e-green, version 4，含 visual_assets/html_implementation/menu_expand）。
 - 選風格後先讀對應 YAML，再做主題拆解與樣張；新增風格時新增一份 YAML 並在此登記。
+- 07 諮詢戰略：`references/styles/style-07-consulting.yaml`（id: 07-consulting, version 1）。
+- 菜單展開區由 YAML 欄位生成，不另寫文案；目前菜單 Ver27（E綠＋07 展開區讀 YAML），取代 Ver26。

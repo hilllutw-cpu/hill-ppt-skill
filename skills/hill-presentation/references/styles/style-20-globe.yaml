@@ -26,9 +26,9 @@ palette:
     paper_lo:  {hex: "#E2DCCF", role: 球體漸層邊緣/letterbox近色}
     letterbox: {hex: "#E4E0D6", role: 舞台外框}
     ink:       {hex: "#15202E", role: 主字/未著色陸地點陣, contrast_on_paper: 14.30}
-    ink2:      {hex: "#4E565E", role: 內文(原rgba(21,32,46,.74)合成), contrast_on_paper: 6.49}
+    ink2:      {hex: "#4E565E", role: "內文(原rgba(21,32,46,.74)合成)", contrast_on_paper: 6.49}
     ink3:      {hex: "#767B7F", role: 輔助(原rgba .56合成), contrast_on_paper: 3.72, note: 對比不足4.5，不作小字}
-    rule:      {hex: "#CFCEC9", role: 分隔線(原rgba(21,32,46,.16)於紙色合成), note: 不作文字}
+    rule:      {hex: "#CFCEC9", role: "分隔線(原rgba(21,32,46,.16)於紙色合成)", note: 不作文字}
     acc:       {hex: "#C2410C", role: 朱砂弧線/焦點節點/主狀態著色, contrast_on_paper: 4.51, note: 僅勉強過4.5，小字加粗或改ink}
     acc_soft:  {hex: "#CE7C58", role: 既有覆蓋淡朱著色, note: 只作點陣填充不作文字}
     blue:      {hex: "#1D6FA8", role: 鈷藍次狀態著色/圖例, contrast_on_paper: 4.70}

@@ -66,3 +66,27 @@ pptx: {editable: 文字可編輯, only_background_image: true}
 forbidden: [格子等大變卡片牆, 一格多訊息, 假比例, 漸層濫用每格, 燒字底圖]
 checklist: [身份三特徵, 主格唯一, 對比≥4.5, 真比例, 五尺寸截圖, 自評≥8]
 topic_binding: none
+
+# --- Ver35 補齊（我方依卡面定義擴充，與其他套同等欄位深度；未送檢）---
+typography_extra:
+  line_height: {title: 1.15, body: 1.55}
+  rules: [大數字為視覺錨點單位口徑同格, 一格一主張標題不超過兩行, 小字不低於14px（1920寬）]
+layout_extra:
+  margin_px: 64
+  page_anatomy: [主格（漸層/深格）, 證據小格群, 引言格, 來源與頁碼]
+  cover: {layout: 主格大主張加小格預覽全貌, visual: 主題主體入主格不用幾何拼湊}
+  closing: {layout: 主格判定加下一步格, content: 結論與行動不重複總覽}
+components_extra:
+  main_cell: {rule: 每頁唯一主格漸層或深格承載主張, test: 遮住小格仍讀得懂主張}
+  evidence_cell: {rule: 一格一證據數字附單位口徑來源}
+  source_note: {position: 頁腳左下, size: 14, content: 來源加日期}
+html_implementation_extra:
+  stage: "1920x1080 scale-to-fit 置中 letterbox，鍵盤/點擊翻頁；手機單欄捲動 fallback"
+  interaction: [格子 hover 微浮不遮字, 主格點擊展開證據]
+  accessibility: [focus-visible 2px外框, 圖表 role=img 加 aria-label, 不只靠色區分格重要性]
+menu_expand_extra:
+  components_preview: [bento_card, kpi_cell, chart_cell, quote_cell, main_cell]
+  visual_assets_summary: visual_assets
+  forbidden_summary: forbidden
+  checklist_summary: checklist
+  source_credit: source

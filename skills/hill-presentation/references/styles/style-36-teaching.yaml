@@ -67,9 +67,9 @@ components:
   title_banner: {bg: "linear-gradient(90deg,#1E3A8A,#2563EB)", fg: "#FFFFFF", shape: 膠囊圓角橫幅, rule: 每頁標題入橫幅，不用裸標題}
   step_card_2x2: {layout: 2x2圓角步驟卡, rule: "三色編號圓(琥珀/青綠/深藍輪替；琥珀與青綠圓疊深墨字、深藍圓疊白字)＋步驟標題＋一句動作＋預設空框☐勾選框；四步一組，超過分頁不擠"}
   cover_illustration: {rule: 封面無字主題插畫，依主題拆解產出，文字另疊，標示意}
-  practice_unit: {rule: "實作單元必附課前準備(帳號/權限/檔案/環境)與動態內容接線提示(哪個欄位接哪個來源、範例值、失敗時看哪)", test: 學員不需猜前置與接線}
+  practice_unit: {rule: "實作單元必附課前準備(帳號/權限/檔案/環境)與操作接線提示(哪個欄位接哪個來源、範例值、失敗時看哪)；欄位與來源依課程主題填，不寫死", test: 學員不需猜前置與接線}
   quiz: {rule: "隨堂驗證固定3選項實務情境題：情境具體、三選項皆似真作法、禁用稻草人/明顯荒謬選項，附正解理由與錯選後果"}
-  governance: {rule: "治理頁拆清Maker與IT管理員權責：誰能建/改/發佈、誰核准連接器與資料存取、誰監控與停用，逐項對照不混寫"}
+  governance: {rule: "權責拆分頁（依課程主題填）：誰能建/改/發佈、誰核准外部資源與資料存取、誰監控與停用，逐項對照不混寫；主題專屬角色名不寫死進通用 YAML"}
   chart: {rules: [真比例, 軸標單位, 教學示意明標, 色配標籤]}
   badge_number: {rule: 字級約直徑一半, 粗體, 雙軸置中, 文字框與圓同尺寸同心}
   source_note: {position: 左下, size: 15, color: ink, content: 教材來源加版本日期}
@@ -152,8 +152,8 @@ forbidden:
   - 青綠底疊白字
   - 彩色Emoji作icon或裝飾
   - 隨堂驗證稻草人選項或非情境題
-  - 實作單元缺課前準備或動態接線提示
-  - Maker與IT管理員權責混寫
+  - 實作單元缺課前準備或操作接線提示
+  - 權責角色混寫（建/改/發佈/核准/監控未拆分）
 
 checklist:
   - 身份三特徵齊全
@@ -168,6 +168,6 @@ checklist:
   - 青綠底深墨字對比≥4.5實測
   - icon全24x24 stroke-2 SVG Symbol且Emoji grep為零
   - slide padding-bottom:68px、SVG箭頭分path、1024斷點與.table-wrap實測
-  - 課前準備/接線提示/3選項情境題/治理權責拆分齊
+  - 課前準備/接線提示/3選項情境題/權責拆分齊
 
 topic_binding: none

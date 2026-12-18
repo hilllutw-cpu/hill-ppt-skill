@@ -1,10 +1,11 @@
 {
-  "menu_version": "Ver34",
-  "note": "Own samples only. Original reference images are NOT copied; see source links in README.md. Images are SVG files embedding WebP data URIs so GitHub renders them inline (the push connector accepts UTF-8 files only, not binary WebP). Ver34: 12 styles (03/05/07/08/16/20/21/22/23/26/28/29) replaced with newly made illustrative sample pages (uninspected).",
+  "menu_version": "Ver35",
+  "note": "Own samples only. Original reference images are NOT copied; see source links in README.md. Images are SVG files embedding WebP data URIs so GitHub renders them inline (the push connector accepts UTF-8 files only, not binary WebP). Ver35: menu passed 3-expert inspection round 2 (content 84 / visual 81 / practical 81, conditional, conditions fixed); 36 teaching samples remade per YAML v2, 05 core and 31 cover remade; alt text and per-style decision lines synced from menu/YAML.",
   "own_sample_count": 66,
   "styles": [
     {
       "style": "E綠",
+      "yaml": "skills/hill-presentation/references/styles/style-e-green.yaml",
       "images": [
         {
           "file": "images/e-green-1.svg",
@@ -34,6 +35,7 @@
     },
     {
       "style": "E+",
+      "yaml": "skills/hill-presentation/references/styles/style-e-plus.yaml",
       "images": [
         {
           "file": "images/e-plus-1.svg",
@@ -63,6 +65,7 @@
     },
     {
       "style": "01 瑞士版",
+      "yaml": "skills/hill-presentation/references/styles/style-01-swiss.yaml",
       "images": [
         {
           "file": "images/01-1.svg",
@@ -92,10 +95,11 @@
     },
     {
       "style": "13 電影版",
+      "yaml": "skills/hill-presentation/references/styles/style-13-cinematic.yaml",
       "images": [
         {
           "file": "images/13-1.svg",
-          "alt": "封面",
+          "alt": "13 電影版 Thunderbolt 5 封面",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 38070,
           "embedded_sha256": "70ba225c8c9bbe9d0553c1f62c429b31f156150f807ab4ee6b630708b506391f",
@@ -103,7 +107,7 @@
         },
         {
           "file": "images/13-2.svg",
-          "alt": "核心",
+          "alt": "13 電影版 Thunderbolt 5 核心",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 50792,
           "embedded_sha256": "0604397154c3c38cb1f1eca961ed46990109c258e37df5b619e5df66616922e1",
@@ -111,7 +115,7 @@
         },
         {
           "file": "images/13-3.svg",
-          "alt": "收束",
+          "alt": "13 電影版 Thunderbolt 5 收束",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 47586,
           "embedded_sha256": "384cd765ecea07010689d0d6f545bab17ffb2d4a0ecf5485e81044038a887f72",
@@ -121,18 +125,19 @@
     },
     {
       "style": "31 手繪技術",
+      "yaml": "skills/hill-presentation/references/styles/style-31-handdrawn-tech.yaml",
       "images": [
         {
           "file": "images/31-1.svg",
-          "alt": "封面",
+          "alt": "31 手繪技術 Thunderbolt 5 封面（Ver35新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
-          "embedded_bytes": 47864,
-          "embedded_sha256": "16550e01cd6d186235f76046e6cb31e5946e041501a4d71fe72bcc9120950861",
-          "svg_bytes": 63981
+          "embedded_bytes": 62176,
+          "embedded_sha256": "09f9189e340a22c18f2255fe0cb2dc395fa3bcdf6a7c1753458abcbd1c6edaea",
+          "svg_bytes": 83064
         },
         {
           "file": "images/31-2.svg",
-          "alt": "核心",
+          "alt": "31 手繪技術 Thunderbolt 5 核心",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 86480,
           "embedded_sha256": "3261ce1b7ba6fcfe8340a1f770c6e1ce0660415b863a037be8b6b6f70517f50e",
@@ -140,7 +145,7 @@
         },
         {
           "file": "images/31-3.svg",
-          "alt": "收束",
+          "alt": "31 手繪技術 Thunderbolt 5 收束",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 91224,
           "embedded_sha256": "5fe7cf28f47ef46cac5edb03563c2892b8e12fd30e245502c442b8bf31425060",
@@ -150,10 +155,11 @@
     },
     {
       "style": "32 手繪白板",
+      "yaml": "skills/hill-presentation/references/styles/style-32-whiteboard.yaml",
       "images": [
         {
           "file": "images/32-1.svg",
-          "alt": "封面",
+          "alt": "32 手繪白板 Thunderbolt 5 封面",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 127700,
           "embedded_sha256": "fa691825269827827fd2d1a8fab22428854e587eaaf516a2eab155d5de0082a7",
@@ -161,7 +167,7 @@
         },
         {
           "file": "images/32-2.svg",
-          "alt": "核心",
+          "alt": "32 手繪白板 Thunderbolt 5 核心",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 85420,
           "embedded_sha256": "1d418c1c52d99d261522c3a65bd605179fcc290ea62dd53bc9bd37d4d0ab13f8",
@@ -169,7 +175,7 @@
         },
         {
           "file": "images/32-3.svg",
-          "alt": "收束",
+          "alt": "32 手繪白板 Thunderbolt 5 收束",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 58720,
           "embedded_sha256": "e96dc47f8fb908d36752695a103663eb606650968c7c650e3415b8c0c1370a7a",
@@ -179,10 +185,11 @@
     },
     {
       "style": "33 復古扁平",
+      "yaml": "skills/hill-presentation/references/styles/style-33-retro-flat.yaml",
       "images": [
         {
           "file": "images/33-1.svg",
-          "alt": "封面",
+          "alt": "33 復古扁平 Thunderbolt 5 封面",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 96032,
           "embedded_sha256": "d6ece145b2cfe55a05d8371758ea806e331d14228c72303b9cd92c1e287d9a87",
@@ -190,7 +197,7 @@
         },
         {
           "file": "images/33-2.svg",
-          "alt": "核心",
+          "alt": "33 復古扁平 Thunderbolt 5 核心",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 93548,
           "embedded_sha256": "84bf3878547af605d057300c698e198ccc458364e8404d47564fd16627ea6a6d",
@@ -198,7 +205,7 @@
         },
         {
           "file": "images/33-3.svg",
-          "alt": "收束",
+          "alt": "33 復古扁平 Thunderbolt 5 收束",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 72746,
           "embedded_sha256": "2ffe6fa2672d2aede287d1624ec2bdf88c71005d464d789ea3120918eb0bb3c6",
@@ -208,10 +215,11 @@
     },
     {
       "style": "34 麥肯錫",
+      "yaml": "skills/hill-presentation/references/styles/style-34-mckinsey.yaml",
       "images": [
         {
           "file": "images/34-1.svg",
-          "alt": "封面",
+          "alt": "34 麥肯錫 Thunderbolt 5 封面",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 78078,
           "embedded_sha256": "71b2c3804affd2f8c91c57c7c822af81739126154c7f241a23419cbb77096d39",
@@ -219,7 +227,7 @@
         },
         {
           "file": "images/34-2.svg",
-          "alt": "核心",
+          "alt": "34 麥肯錫 Thunderbolt 5 核心",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 28148,
           "embedded_sha256": "b5e87ef87ebdf153d0cf8c7127e288c3e5d2f138b080858b31985bcfc3b76344",
@@ -227,7 +235,7 @@
         },
         {
           "file": "images/34-3.svg",
-          "alt": "收束",
+          "alt": "34 麥肯錫 Thunderbolt 5 收束",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 108512,
           "embedded_sha256": "7683ddcfd7a5bb04a32d0f4d78e99359c556e98d79d9efe9d39b0765ae173276",
@@ -237,10 +245,11 @@
     },
     {
       "style": "35 科學答辯",
+      "yaml": "skills/hill-presentation/references/styles/style-35-scientific-defense.yaml",
       "images": [
         {
           "file": "images/35-1.svg",
-          "alt": "封面",
+          "alt": "35 科學答辯 SoundWire 封面",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 71226,
           "embedded_sha256": "b3a5dad42462239991437ccacb9255d9e98c0689c3866a991987d99987b480e0",
@@ -248,7 +257,7 @@
         },
         {
           "file": "images/35-2.svg",
-          "alt": "核心",
+          "alt": "35 科學答辯 SoundWire 核心",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 51064,
           "embedded_sha256": "a5253892f4ec6488cc1b85e29be28134b812639f4843d33f240af39c5dc9bf18",
@@ -256,7 +265,7 @@
         },
         {
           "file": "images/35-3.svg",
-          "alt": "收束",
+          "alt": "35 科學答辯 SoundWire 收束",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 79520,
           "embedded_sha256": "47463db5172693558c1f24201bdc5e7a1fc4ec010dec183acccc8af2503e33a6",
@@ -266,39 +275,41 @@
     },
     {
       "style": "36 教學課件",
+      "yaml": "skills/hill-presentation/references/styles/style-36-teaching.yaml",
       "images": [
         {
           "file": "images/36-1.svg",
-          "alt": "封面",
+          "alt": "36 教學課件 露營選址 封面（Ver35新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
-          "embedded_bytes": 82512,
-          "embedded_sha256": "8fc4b1c7cea96bf19f1057c5ade5dfc8daab60efe021be41fb2107f9f7984e1c",
-          "svg_bytes": 110177
+          "embedded_bytes": 62928,
+          "embedded_sha256": "fa50ece8747b56cce16b8958fd1a0d049e3af96d8a3d13738e0f425734960314",
+          "svg_bytes": 84064
         },
         {
           "file": "images/36-2.svg",
-          "alt": "核心",
+          "alt": "36 教學課件 露營選址 核心（Ver35新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
-          "embedded_bytes": 91206,
-          "embedded_sha256": "ea2be39395764aaf3e5bccad8170629ea47da8174a87dff005de0f5472b95316",
-          "svg_bytes": 121769
+          "embedded_bytes": 74962,
+          "embedded_sha256": "d5d01064508478ee4876243e75303c9f0163c8d1cc7da4d3f02f2f094e225edf",
+          "svg_bytes": 100112
         },
         {
           "file": "images/36-3.svg",
-          "alt": "收束",
+          "alt": "36 教學課件 露營選址 收束（Ver35新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
-          "embedded_bytes": 74206,
-          "embedded_sha256": "f068d2844a18e3f91772b5957ac91cbf97255111c5957f79dc0724b47d34d405",
-          "svg_bytes": 99105
+          "embedded_bytes": 72032,
+          "embedded_sha256": "45cff399fdc249cf56261a2a053c243f0f6659956ae830a23bba0e23b0d0f4c3",
+          "svg_bytes": 96204
         }
       ]
     },
     {
       "style": "03 暗夜極光",
+      "yaml": "skills/hill-presentation/references/styles/style-03-aurora.yaml",
       "images": [
         {
           "file": "images/03-1.svg",
-          "alt": "03 暗夜極光 Grok Bot 封面",
+          "alt": "03 暗夜極光 Grok Bot 封面（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 31748,
           "embedded_sha256": "a520990d9af095a5ecd107dd2ba24072c2a09becb9023ff39d487ff93f983bf6",
@@ -306,7 +317,7 @@
         },
         {
           "file": "images/03-2.svg",
-          "alt": "03 暗夜極光 Grok Bot 核心",
+          "alt": "03 暗夜極光 Grok Bot 核心（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 29246,
           "embedded_sha256": "98e2075582bc0fa7556af6a18bf08b477f806bfbf55b6a8472584345c04cd0c8",
@@ -314,7 +325,7 @@
         },
         {
           "file": "images/03-3.svg",
-          "alt": "03 暗夜極光 Grok Bot 收束",
+          "alt": "03 暗夜極光 Grok Bot 收束（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 26956,
           "embedded_sha256": "47c4f12cf949b69bbff89cfad74d47a4bc98389f2b43f1e1c1e480294b5c1a72",
@@ -324,10 +335,11 @@
     },
     {
       "style": "05 黑金奢華",
+      "yaml": "skills/hill-presentation/references/styles/style-05-luxury.yaml",
       "images": [
         {
           "file": "images/05-1.svg",
-          "alt": "05 黑金奢華 Windows 掌機 封面",
+          "alt": "05 黑金奢華 Windows 掌機 封面（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 21410,
           "embedded_sha256": "9ed10f227b8b51d93e14255ed1ee283692c078413f97fc9deb3e031189577776",
@@ -335,15 +347,15 @@
         },
         {
           "file": "images/05-2.svg",
-          "alt": "05 黑金奢華 Windows 掌機 核心",
+          "alt": "05 黑金奢華 Windows 掌機 核心（Ver35新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
-          "embedded_bytes": 21976,
-          "embedded_sha256": "ea73e3d0699729c50ea4a2693f1f660a8f0a21997620156783f8b348a223d19a",
-          "svg_bytes": 29462
+          "embedded_bytes": 54092,
+          "embedded_sha256": "2b4b05afc096173de2d11f7ca09fbace187042cb8fa212a2878e5c82a65c7ff3",
+          "svg_bytes": 72284
         },
         {
           "file": "images/05-3.svg",
-          "alt": "05 黑金奢華 Windows 掌機 收束",
+          "alt": "05 黑金奢華 Windows 掌機 收束（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 21032,
           "embedded_sha256": "673f4037cc45813fc48f6dc6c4452bfc5793c73bc5c7e2ebc42a47b77b9370dd",
@@ -353,10 +365,11 @@
     },
     {
       "style": "07 諮詢戰略",
+      "yaml": "skills/hill-presentation/references/styles/style-07-consulting.yaml",
       "images": [
         {
           "file": "images/07-1.svg",
-          "alt": "07 諮詢戰略 掌機選購戰略 封面",
+          "alt": "07 諮詢戰略 掌機選購戰略 封面（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 42870,
           "embedded_sha256": "e56f69c369ed6638c06e5fbdb763c02fe1cf6365b54124bc2f734629d459c83c",
@@ -364,7 +377,7 @@
         },
         {
           "file": "images/07-2.svg",
-          "alt": "07 諮詢戰略 掌機選購戰略 核心",
+          "alt": "07 諮詢戰略 掌機選購戰略 核心（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 45778,
           "embedded_sha256": "f10abfff5be8db4c8a8ece647fc515e901f6b55b5572e3d22cd0f2c7efcca880",
@@ -372,7 +385,7 @@
         },
         {
           "file": "images/07-3.svg",
-          "alt": "07 諮詢戰略 掌機選購戰略 收束",
+          "alt": "07 諮詢戰略 掌機選購戰略 收束（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 44304,
           "embedded_sha256": "23577d798617151944839c4be4635450e68a135b65bfddec776175f557681c4a",
@@ -382,10 +395,11 @@
     },
     {
       "style": "08 新中式",
+      "yaml": "skills/hill-presentation/references/styles/style-08-oriental.yaml",
       "images": [
         {
           "file": "images/08-1.svg",
-          "alt": "08 新中式 露營需知 封面",
+          "alt": "08 新中式 露營需知 封面（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 32352,
           "embedded_sha256": "06b93056fd23dc38f418aa5b92d222089a8ec1a616ee205fe27209cdf4a13f8d",
@@ -393,7 +407,7 @@
         },
         {
           "file": "images/08-2.svg",
-          "alt": "08 新中式 露營需知 核心",
+          "alt": "08 新中式 露營需知 核心（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 32410,
           "embedded_sha256": "e4913207a3468d40800f534167c47471b23dadc7e42e6d2415eb4fb427cb4916",
@@ -401,7 +415,7 @@
         },
         {
           "file": "images/08-3.svg",
-          "alt": "08 新中式 露營需知 收束",
+          "alt": "08 新中式 露營需知 收束（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 31872,
           "embedded_sha256": "02a625fb03512b41b2a9b62cd8810431d74ec5c1c6c68eeff4bc9b5bfbe7b6d5",
@@ -411,10 +425,11 @@
     },
     {
       "style": "16 空間介面",
+      "yaml": "skills/hill-presentation/references/styles/style-16-spatial.yaml",
       "images": [
         {
           "file": "images/16-1.svg",
-          "alt": "16 空間介面 Windows 掌機 封面",
+          "alt": "16 空間介面 Windows 掌機 封面（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 24528,
           "embedded_sha256": "bc990eb949203c4a8e7841de38c7e620a78a0221a6c7a475292787fde9794072",
@@ -422,7 +437,7 @@
         },
         {
           "file": "images/16-2.svg",
-          "alt": "16 空間介面 Windows 掌機 核心",
+          "alt": "16 空間介面 Windows 掌機 核心（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 26804,
           "embedded_sha256": "064be4d14d66dc5c26101b2af48f572ec81b62abcae936c29175bd2ff40163ec",
@@ -430,7 +445,7 @@
         },
         {
           "file": "images/16-3.svg",
-          "alt": "16 空間介面 Windows 掌機 收束",
+          "alt": "16 空間介面 Windows 掌機 收束（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 23532,
           "embedded_sha256": "5394b444fb86df14604e54d2632007200347c65b0999c1800984f04b16833648",
@@ -440,10 +455,11 @@
     },
     {
       "style": "20 地球儀敘事",
+      "yaml": "skills/hill-presentation/references/styles/style-20-globe.yaml",
       "images": [
         {
           "file": "images/20-1.svg",
-          "alt": "20 地球儀敘事 供應鏈環球旅程 封面",
+          "alt": "20 地球儀敘事 供應鏈環球旅程 封面（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 60738,
           "embedded_sha256": "f63db52795212a853e4305f5e066485dd4a930cfcb520e3e1d5de4f8434f4165",
@@ -451,7 +467,7 @@
         },
         {
           "file": "images/20-2.svg",
-          "alt": "20 地球儀敘事 供應鏈環球旅程 核心",
+          "alt": "20 地球儀敘事 供應鏈環球旅程 核心（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 91042,
           "embedded_sha256": "c1262f3e25f575e96a8ef7fe9809f497c9725b75b1ae5108995e1e07933ea0ec",
@@ -459,7 +475,7 @@
         },
         {
           "file": "images/20-3.svg",
-          "alt": "20 地球儀敘事 供應鏈環球旅程 收束",
+          "alt": "20 地球儀敘事 供應鏈環球旅程 收束（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 51532,
           "embedded_sha256": "d8c8f42c4f5393b82486d06521c29bfd500d5622af072828b22d708a6b95074c",
@@ -469,10 +485,11 @@
     },
     {
       "style": "21 學術答辯",
+      "yaml": "skills/hill-presentation/references/styles/style-21-academic.yaml",
       "images": [
         {
           "file": "images/21-1.svg",
-          "alt": "21 學術答辯 SoundWire 答辯 封面",
+          "alt": "21 學術答辯 SoundWire 答辯 封面（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 42184,
           "embedded_sha256": "ccff7203d9c603046eb494354770f7a9bf8af39c3d05fd5d58ee7623b8595017",
@@ -480,7 +497,7 @@
         },
         {
           "file": "images/21-2.svg",
-          "alt": "21 學術答辯 SoundWire 答辯 核心",
+          "alt": "21 學術答辯 SoundWire 答辯 核心（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 37018,
           "embedded_sha256": "eb162d2f54c8385bfb630b614d433a49a827ed053d741e1b0d6506d06e5427fb",
@@ -488,7 +505,7 @@
         },
         {
           "file": "images/21-3.svg",
-          "alt": "21 學術答辯 SoundWire 答辯 收束",
+          "alt": "21 學術答辯 SoundWire 答辯 收束（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 44904,
           "embedded_sha256": "2d9af143b5d30f6c37c1ee28d8659ebbca413172fd52c56e17bc9c69396bc06e",
@@ -498,10 +515,11 @@
     },
     {
       "style": "22 便當格",
+      "yaml": "skills/hill-presentation/references/styles/style-22-bento.yaml",
       "images": [
         {
           "file": "images/22-1.svg",
-          "alt": "22 便當格 Thunderbolt 5 封面",
+          "alt": "22 便當格 Thunderbolt 5 封面（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 35642,
           "embedded_sha256": "8a1911fa6fb4bfb9adfcda71c9dfb5d49c72523a4b21652f05deaeec6d052272",
@@ -509,7 +527,7 @@
         },
         {
           "file": "images/22-2.svg",
-          "alt": "22 便當格 Thunderbolt 5 核心",
+          "alt": "22 便當格 Thunderbolt 5 核心（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 35202,
           "embedded_sha256": "468dab56eb180eff8b52a2d5cd62d8cdcec4d6dd49bb5eb741adc2a2c6b2bfb1",
@@ -517,7 +535,7 @@
         },
         {
           "file": "images/22-3.svg",
-          "alt": "22 便當格 Thunderbolt 5 收束",
+          "alt": "22 便當格 Thunderbolt 5 收束（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 38386,
           "embedded_sha256": "76dc56cd6e80a1a22625d4401b5692cedfcf4a699ef12d1b280ed0d3707c5754",
@@ -527,10 +545,11 @@
     },
     {
       "style": "23 黑板課堂",
+      "yaml": "skills/hill-presentation/references/styles/style-23-chalkboard.yaml",
       "images": [
         {
           "file": "images/23-1.svg",
-          "alt": "23 黑板課堂 SoundWire 兩條線 封面",
+          "alt": "23 黑板課堂 SoundWire 兩條線 封面（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 34516,
           "embedded_sha256": "624c49c0cfe799536d9c9afd79aef6a553672d70a2a08c7bb473ca25d3cd9ef5",
@@ -538,7 +557,7 @@
         },
         {
           "file": "images/23-2.svg",
-          "alt": "23 黑板課堂 SoundWire 兩條線 核心",
+          "alt": "23 黑板課堂 SoundWire 兩條線 核心（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 37790,
           "embedded_sha256": "2af50acd5f9e0db1849dccaae68f1cc83ee0c901a1197415a07a2c933c698479",
@@ -546,7 +565,7 @@
         },
         {
           "file": "images/23-3.svg",
-          "alt": "23 黑板課堂 SoundWire 兩條線 收束",
+          "alt": "23 黑板課堂 SoundWire 兩條線 收束（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 37766,
           "embedded_sha256": "7bb187f2bf4931c1996e333f3afdec2de9942db5071c28e8919f1f77c1aa373d",
@@ -556,10 +575,11 @@
     },
     {
       "style": "26 報紙頭版",
+      "yaml": "skills/hill-presentation/references/styles/style-26-newspaper.yaml",
       "images": [
         {
           "file": "images/26-1.svg",
-          "alt": "26 報紙頭版 科技版式日報（示意） 封面",
+          "alt": "26 報紙頭版 科技版式日報（示意） 封面（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 54352,
           "embedded_sha256": "9896aa80ad665c679b0b1a2b2da35e57a8de0908dee73626151e81470b7f5054",
@@ -567,7 +587,7 @@
         },
         {
           "file": "images/26-2.svg",
-          "alt": "26 報紙頭版 科技版式日報（示意） 核心",
+          "alt": "26 報紙頭版 科技版式日報（示意） 核心（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 44530,
           "embedded_sha256": "c2cf816e36be69cd9c8e65196ae48bb3ce183561fecf29abe24f693e439e0d42",
@@ -575,7 +595,7 @@
         },
         {
           "file": "images/26-3.svg",
-          "alt": "26 報紙頭版 科技版式日報（示意） 收束",
+          "alt": "26 報紙頭版 科技版式日報（示意） 收束（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 54500,
           "embedded_sha256": "08dd101aff0d56bdaa82aa9ed8585dbabd6046e8ed8fb7ba30f7c4e269a2f7fb",
@@ -585,10 +605,11 @@
     },
     {
       "style": "28 政企彙報",
+      "yaml": "skills/hill-presentation/references/styles/style-28-official.yaml",
       "images": [
         {
           "file": "images/28-1.svg",
-          "alt": "28 政企彙報 風格系統專案彙報 封面",
+          "alt": "28 政企彙報 風格系統專案彙報 封面（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 37478,
           "embedded_sha256": "ee9201a201ca3c9b405cef6bef04253531d767285a7fb6d9425b7189da9888ea",
@@ -596,7 +617,7 @@
         },
         {
           "file": "images/28-2.svg",
-          "alt": "28 政企彙報 風格系統專案彙報 核心",
+          "alt": "28 政企彙報 風格系統專案彙報 核心（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 35610,
           "embedded_sha256": "6a6e55b461079df50666a4889857bec7ba12d4030e6650476713d3e5e6c0ac53",
@@ -604,7 +625,7 @@
         },
         {
           "file": "images/28-3.svg",
-          "alt": "28 政企彙報 風格系統專案彙報 收束",
+          "alt": "28 政企彙報 風格系統專案彙報 收束（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 41798,
           "embedded_sha256": "df55b1d7e6cfd99c05039d34dff3594ee5e417b000a1b5c7efd9cc0e968dd146",
@@ -614,10 +635,11 @@
     },
     {
       "style": "29 地鐵線路",
+      "yaml": "skills/hill-presentation/references/styles/style-29-metro.yaml",
       "images": [
         {
           "file": "images/29-1.svg",
-          "alt": "29 地鐵線路 風格系統建置線網 封面",
+          "alt": "29 地鐵線路 風格系統建置線網 封面（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 44848,
           "embedded_sha256": "ee71c8daffebc932934c6904936d5ed8eb086e8b120b5358751bb82d3855831d",
@@ -625,7 +647,7 @@
         },
         {
           "file": "images/29-2.svg",
-          "alt": "29 地鐵線路 風格系統建置線網 核心",
+          "alt": "29 地鐵線路 風格系統建置線網 核心（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 43758,
           "embedded_sha256": "e344c56e11af23ee4627d78702cc754fb70bddd1ddcff4850dc0ca5af78d59fb",
@@ -633,7 +655,7 @@
         },
         {
           "file": "images/29-3.svg",
-          "alt": "29 地鐵線路 風格系統建置線網 收束",
+          "alt": "29 地鐵線路 風格系統建置線網 收束（新製示意）",
           "embedded_format": "webp (base64 data URI inside SVG)",
           "embedded_bytes": 44738,
           "embedded_sha256": "351c08aa866ddd437fa4f8d634f9f21d9b58d07322d96bfb1a7c1ba71f95b93d",

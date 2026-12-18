@@ -1,25 +1,34 @@
 {
   "menu_version": "Ver32",
-  "note": "Own samples only. Original reference images are NOT copied; see source links in README.md.",
+  "note": "Own samples only. Original reference images are NOT copied; see source links in README.md. Images are SVG files embedding WebP data URIs so GitHub renders them inline (the push connector accepts UTF-8 files only, not binary WebP).",
   "own_sample_count": 66,
   "styles": [
     {
       "style": "E綠",
       "images": [
         {
-          "file": "E綠-1-dd797bdc7e.webp",
+          "file": "images/e-green-1.svg",
           "alt": "E綠 RPMC 封面",
-          "bytes": 65538
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 65538,
+          "embedded_sha256": "dd797bdc7efb9bbca2eb3c4371cfe8bceb597ab3bf78083340e879fe45b33f29",
+          "svg_bytes": 87545
         },
         {
-          "file": "E綠-2-ba3414e09b.webp",
+          "file": "images/e-green-2.svg",
           "alt": "E綠 RPMC 核心",
-          "bytes": 59756
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 59756,
+          "embedded_sha256": "ba3414e09b67026cb8dd56f035bf34980ea446ecc82685e613681ba44fcb2612",
+          "svg_bytes": 79837
         },
         {
-          "file": "E綠-3-a2959386e2.webp",
+          "file": "images/e-green-3.svg",
           "alt": "E綠 RPMC 收束",
-          "bytes": 51762
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 51762,
+          "embedded_sha256": "a2959386e2f3ec0271252b197e0aab943f5aeb33cbd0c7d50e6a93b442019921",
+          "svg_bytes": 69177
         }
       ]
     },
@@ -27,19 +36,28 @@
       "style": "E+",
       "images": [
         {
-          "file": "E+-1-dcba260ee8.webp",
+          "file": "images/e-plus-1.svg",
           "alt": "E+ Thunderbolt 5 封面",
-          "bytes": 38134
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 38134,
+          "embedded_sha256": "dcba260ee87a0f5fb8cd522845a925b091eb2f1d72614e215b8c22db911ad2a1",
+          "svg_bytes": 51009
         },
         {
-          "file": "E+-3-fcf2b0ae8d.webp",
+          "file": "images/e-plus-2.svg",
           "alt": "E+ Thunderbolt 5 核心",
-          "bytes": 48490
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 48490,
+          "embedded_sha256": "fcf2b0ae8d31ceddf0e9ff66236b81599386961e03fdbdaa7263f0371bdb802b",
+          "svg_bytes": 64817
         },
         {
-          "file": "E+-4-3c1dcfe983.webp",
+          "file": "images/e-plus-3.svg",
           "alt": "E+ Thunderbolt 5 收束",
-          "bytes": 41156
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 41156,
+          "embedded_sha256": "3c1dcfe9839ab4754cc36ff0794f7665dc8fa47d5d02e35b7ed548e9e5e08950",
+          "svg_bytes": 55037
         }
       ]
     },
@@ -47,19 +65,28 @@
       "style": "01 瑞士版",
       "images": [
         {
-          "file": "01-1-cd899fbb85.webp",
+          "file": "images/01-1.svg",
           "alt": "01 瑞士版 Thunderbolt 5 封面：頻寬翻倍、紅色滿版欄",
-          "bytes": 52358
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 52358,
+          "embedded_sha256": "cd899fbb854a1a908b8b8226f9e14d190a0371194c34f19cfdabff6d1c3459f6",
+          "svg_bytes": 69973
         },
         {
-          "file": "01-3-ce0c91e99a.webp",
+          "file": "images/01-2.svg",
           "alt": "01 瑞士版 Thunderbolt 5 核心：四個數字定邊界",
-          "bytes": 66308
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 66308,
+          "embedded_sha256": "ce0c91e99a519579ae264c7f8fbd7621ade3bdc98b87d11185524a54712dc61a",
+          "svg_bytes": 88573
         },
         {
-          "file": "01-4-d4c519f532.webp",
+          "file": "images/01-3.svg",
           "alt": "01 瑞士版 Thunderbolt 5 收束：四條件缺一不可",
-          "bytes": 73104
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 73104,
+          "embedded_sha256": "d4c519f532c09be6653aa1fb10aabd1001029919f6ff944726ad4999b11d0318",
+          "svg_bytes": 97633
         }
       ]
     },
@@ -67,19 +94,28 @@
       "style": "13 電影版",
       "images": [
         {
-          "file": "13-1-70ba225c8c.webp",
+          "file": "images/13-1.svg",
           "alt": "封面",
-          "bytes": 38070
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 38070,
+          "embedded_sha256": "70ba225c8c9bbe9d0553c1f62c429b31f156150f807ab4ee6b630708b506391f",
+          "svg_bytes": 50921
         },
         {
-          "file": "13-3-0604397154.webp",
+          "file": "images/13-2.svg",
           "alt": "核心",
-          "bytes": 50792
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 50792,
+          "embedded_sha256": "0604397154c3c38cb1f1eca961ed46990109c258e37df5b619e5df66616922e1",
+          "svg_bytes": 67885
         },
         {
-          "file": "13-4-384cd765ec.webp",
+          "file": "images/13-3.svg",
           "alt": "收束",
-          "bytes": 47586
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 47586,
+          "embedded_sha256": "384cd765ecea07010689d0d6f545bab17ffb2d4a0ecf5485e81044038a887f72",
+          "svg_bytes": 63609
         }
       ]
     },
@@ -87,19 +123,28 @@
       "style": "31 手繪技術",
       "images": [
         {
-          "file": "31-1-16550e01cd.webp",
+          "file": "images/31-1.svg",
           "alt": "封面",
-          "bytes": 47864
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 47864,
+          "embedded_sha256": "16550e01cd6d186235f76046e6cb31e5946e041501a4d71fe72bcc9120950861",
+          "svg_bytes": 63981
         },
         {
-          "file": "31-2-3261ce1b7b.webp",
+          "file": "images/31-2.svg",
           "alt": "核心",
-          "bytes": 86480
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 86480,
+          "embedded_sha256": "3261ce1b7ba6fcfe8340a1f770c6e1ce0660415b863a037be8b6b6f70517f50e",
+          "svg_bytes": 115469
         },
         {
-          "file": "31-3-5fe7cf28f4.webp",
+          "file": "images/31-3.svg",
           "alt": "收束",
-          "bytes": 91224
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 91224,
+          "embedded_sha256": "5fe7cf28f47ef46cac5edb03563c2892b8e12fd30e245502c442b8bf31425060",
+          "svg_bytes": 121793
         }
       ]
     },
@@ -107,19 +152,28 @@
       "style": "32 手繪白板",
       "images": [
         {
-          "file": "32-1-fa69182526.webp",
+          "file": "images/32-1.svg",
           "alt": "封面",
-          "bytes": 127700
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 127700,
+          "embedded_sha256": "fa691825269827827fd2d1a8fab22428854e587eaaf516a2eab155d5de0082a7",
+          "svg_bytes": 170429
         },
         {
-          "file": "32-2-1d418c1c52.webp",
+          "file": "images/32-2.svg",
           "alt": "核心",
-          "bytes": 85420
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 85420,
+          "embedded_sha256": "1d418c1c52d99d261522c3a65bd605179fcc290ea62dd53bc9bd37d4d0ab13f8",
+          "svg_bytes": 114057
         },
         {
-          "file": "32-3-e96dc47f8f.webp",
+          "file": "images/32-3.svg",
           "alt": "收束",
-          "bytes": 58720
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 58720,
+          "embedded_sha256": "e96dc47f8fb908d36752695a103663eb606650968c7c650e3415b8c0c1370a7a",
+          "svg_bytes": 78457
         }
       ]
     },
@@ -127,19 +181,28 @@
       "style": "33 復古扁平",
       "images": [
         {
-          "file": "33-1-d6ece145b2.webp",
+          "file": "images/33-1.svg",
           "alt": "封面",
-          "bytes": 96032
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 96032,
+          "embedded_sha256": "d6ece145b2cfe55a05d8371758ea806e331d14228c72303b9cd92c1e287d9a87",
+          "svg_bytes": 128205
         },
         {
-          "file": "33-3-84bf387854.webp",
+          "file": "images/33-2.svg",
           "alt": "核心",
-          "bytes": 93548
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 93548,
+          "embedded_sha256": "84bf3878547af605d057300c698e198ccc458364e8404d47564fd16627ea6a6d",
+          "svg_bytes": 124893
         },
         {
-          "file": "33-4-2ffe6fa267.webp",
+          "file": "images/33-3.svg",
           "alt": "收束",
-          "bytes": 72746
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 72746,
+          "embedded_sha256": "2ffe6fa2672d2aede287d1624ec2bdf88c71005d464d789ea3120918eb0bb3c6",
+          "svg_bytes": 97157
         }
       ]
     },
@@ -147,19 +210,28 @@
       "style": "34 麥肯錫",
       "images": [
         {
-          "file": "34-1-71b2c3804a.webp",
+          "file": "images/34-1.svg",
           "alt": "封面",
-          "bytes": 78078
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 78078,
+          "embedded_sha256": "71b2c3804affd2f8c91c57c7c822af81739126154c7f241a23419cbb77096d39",
+          "svg_bytes": 104265
         },
         {
-          "file": "34-3-b5e87ef87e.webp",
+          "file": "images/34-2.svg",
           "alt": "核心",
-          "bytes": 28148
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 28148,
+          "embedded_sha256": "b5e87ef87ebdf153d0cf8c7127e288c3e5d2f138b080858b31985bcfc3b76344",
+          "svg_bytes": 37693
         },
         {
-          "file": "34-4-7683ddcfd7.webp",
+          "file": "images/34-3.svg",
           "alt": "收束",
-          "bytes": 108512
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 108512,
+          "embedded_sha256": "7683ddcfd7a5bb04a32d0f4d78e99359c556e98d79d9efe9d39b0765ae173276",
+          "svg_bytes": 144845
         }
       ]
     },
@@ -167,19 +239,28 @@
       "style": "35 科學答辯",
       "images": [
         {
-          "file": "35-1-b3a5dad424.webp",
+          "file": "images/35-1.svg",
           "alt": "封面",
-          "bytes": 71226
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 71226,
+          "embedded_sha256": "b3a5dad42462239991437ccacb9255d9e98c0689c3866a991987d99987b480e0",
+          "svg_bytes": 95129
         },
         {
-          "file": "35-3-a5253892f4.webp",
+          "file": "images/35-2.svg",
           "alt": "核心",
-          "bytes": 51064
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 51064,
+          "embedded_sha256": "a5253892f4ec6488cc1b85e29be28134b812639f4843d33f240af39c5dc9bf18",
+          "svg_bytes": 68249
         },
         {
-          "file": "35-4-47463db517.webp",
+          "file": "images/35-3.svg",
           "alt": "收束",
-          "bytes": 79520
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 79520,
+          "embedded_sha256": "47463db5172693558c1f24201bdc5e7a1fc4ec010dec183acccc8af2503e33a6",
+          "svg_bytes": 106189
         }
       ]
     },
@@ -187,19 +268,28 @@
       "style": "36 教學課件",
       "images": [
         {
-          "file": "36-1-8fc4b1c7ce.webp",
+          "file": "images/36-1.svg",
           "alt": "封面",
-          "bytes": 82512
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 82512,
+          "embedded_sha256": "8fc4b1c7cea96bf19f1057c5ade5dfc8daab60efe021be41fb2107f9f7984e1c",
+          "svg_bytes": 110177
         },
         {
-          "file": "36-3-ea2be39395.webp",
+          "file": "images/36-2.svg",
           "alt": "核心",
-          "bytes": 91206
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 91206,
+          "embedded_sha256": "ea2be39395764aaf3e5bccad8170629ea47da8174a87dff005de0f5472b95316",
+          "svg_bytes": 121769
         },
         {
-          "file": "36-4-f068d2844a.webp",
+          "file": "images/36-3.svg",
           "alt": "收束",
-          "bytes": 74206
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 74206,
+          "embedded_sha256": "f068d2844a18e3f91772b5957ac91cbf97255111c5957f79dc0724b47d34d405",
+          "svg_bytes": 99105
         }
       ]
     },
@@ -207,19 +297,28 @@
       "style": "03 暗夜極光",
       "images": [
         {
-          "file": "03-aurora-1-233897e3a.webp",
+          "file": "images/03-1.svg",
           "alt": "03 暗夜極光 Grok Bot 封面",
-          "bytes": 11646
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 11646,
+          "embedded_sha256": "233897e3a791bf5cc801c01a708ba26c7fe65b9772f15c8d1394114a235ada56",
+          "svg_bytes": 15686
         },
         {
-          "file": "03-aurora-2-aacd6b2bd.webp",
+          "file": "images/03-2.svg",
           "alt": "03 暗夜極光 Grok Bot 核心",
-          "bytes": 18254
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 18254,
+          "embedded_sha256": "aacd6b2bd844d52c3ae3ccb07ccfbf2b999632184acc4ab4c7e963b7187b431e",
+          "svg_bytes": 24498
         },
         {
-          "file": "03-aurora-3-254a01c34.webp",
+          "file": "images/03-3.svg",
           "alt": "03 暗夜極光 Grok Bot 收束",
-          "bytes": 14200
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 14200,
+          "embedded_sha256": "254a01c34710d4578d2f260068c9aae6582d045b7ec3f7886527331d523cd292",
+          "svg_bytes": 19094
         }
       ]
     },
@@ -227,19 +326,28 @@
       "style": "05 黑金奢華",
       "images": [
         {
-          "file": "05-luxury-1-27d2d5a06.webp",
+          "file": "images/05-1.svg",
           "alt": "05 黑金奢華 旗艦發表 封面",
-          "bytes": 30594
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 30594,
+          "embedded_sha256": "27d2d5a06f0a4170757764c62d1dfc1e4cee3a2e5c2b5972322adec1c772d50f",
+          "svg_bytes": 40950
         },
         {
-          "file": "05-luxury-2-0f9b56446.webp",
+          "file": "images/05-2.svg",
           "alt": "05 黑金奢華 旗艦發表 核心",
-          "bytes": 33240
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 33240,
+          "embedded_sha256": "0f9b564461919feb1d6b6370e369b9ca4c21caa4c296252bfee13efda6c55ba6",
+          "svg_bytes": 44478
         },
         {
-          "file": "05-luxury-3-d7d4fc441.webp",
+          "file": "images/05-3.svg",
           "alt": "05 黑金奢華 旗艦發表 收束",
-          "bytes": 29346
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 29346,
+          "embedded_sha256": "d7d4fc441aaa9ba52a6f684ffca9729ed0a009ff1710a988b4ca9a0f8a0dc5cb",
+          "svg_bytes": 39286
         }
       ]
     },
@@ -247,19 +355,28 @@
       "style": "07 諮詢戰略",
       "images": [
         {
-          "file": "07-consulting-1-9223cab6a.webp",
+          "file": "images/07-1.svg",
           "alt": "07 諮詢戰略 策略報告 封面",
-          "bytes": 11456
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 11456,
+          "embedded_sha256": "9223cab6a3f05dc79d7820117a7004d51e02bae0a45c4b39da957578e180d77c",
+          "svg_bytes": 15434
         },
         {
-          "file": "07-consulting-2-a5ab61f59.webp",
+          "file": "images/07-2.svg",
           "alt": "07 諮詢戰略 策略報告 核心",
-          "bytes": 16878
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 16878,
+          "embedded_sha256": "a5ab61f59ab6eb32a38a9cc3573813b44141c8b834c3e4182f0c61594e060b6f",
+          "svg_bytes": 22662
         },
         {
-          "file": "07-consulting-3-eecd30178.webp",
+          "file": "images/07-3.svg",
           "alt": "07 諮詢戰略 策略報告 收束",
-          "bytes": 12070
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 12070,
+          "embedded_sha256": "eecd301782fb5d6f19d6ed35df3ad8599ad63011652a2f835e9edfb85abe1c1c",
+          "svg_bytes": 16254
         }
       ]
     },
@@ -267,19 +384,28 @@
       "style": "08 新中式",
       "images": [
         {
-          "file": "08-oriental-1-73948b3b6.webp",
+          "file": "images/08-1.svg",
           "alt": "08 新中式 露營需知 封面",
-          "bytes": 12868
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 12868,
+          "embedded_sha256": "73948b3b61eecf84fd265c132b217634fba70c5d17b338699ede15540ff262bc",
+          "svg_bytes": 17318
         },
         {
-          "file": "08-oriental-2-af3012e55.webp",
+          "file": "images/08-2.svg",
           "alt": "08 新中式 露營需知 核心",
-          "bytes": 14542
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 14542,
+          "embedded_sha256": "af3012e5535fb8215880ca38ba54a1a4c7e2ec7056b77674a10eef0a638cb44c",
+          "svg_bytes": 19550
         },
         {
-          "file": "08-oriental-3-6f81ae63d.webp",
+          "file": "images/08-3.svg",
           "alt": "08 新中式 露營需知 收束",
-          "bytes": 13406
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 13406,
+          "embedded_sha256": "6f81ae63d365ee8f64115dc9321c03c2a9d0a425694485a62fba448e595fbbb9",
+          "svg_bytes": 18034
         }
       ]
     },
@@ -287,19 +413,28 @@
       "style": "16 空間介面",
       "images": [
         {
-          "file": "16-spatial-1-4c59c4975.webp",
+          "file": "images/16-1.svg",
           "alt": "16 空間介面 Windows 掌機 封面",
-          "bytes": 14488
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 14488,
+          "embedded_sha256": "4c59c4975cfc469d6ba369bd18ca0e73a8efd9d69ac6f5a28b0f4d03d254bd6b",
+          "svg_bytes": 19478
         },
         {
-          "file": "16-spatial-2-a99e6ab17.webp",
+          "file": "images/16-2.svg",
           "alt": "16 空間介面 Windows 掌機 核心",
-          "bytes": 18700
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 18700,
+          "embedded_sha256": "a99e6ab1788b71fe4ef1ecae2a3ad364de533bbda573da277bf84a295b49f908",
+          "svg_bytes": 25094
         },
         {
-          "file": "16-spatial-3-dacc2d804.webp",
+          "file": "images/16-3.svg",
           "alt": "16 空間介面 Windows 掌機 收束",
-          "bytes": 14902
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 14902,
+          "embedded_sha256": "dacc2d80472dbf63ffdeac3a982294f1653d7db81ae9f25ba070684b7dc7fa71",
+          "svg_bytes": 20030
         }
       ]
     },
@@ -307,19 +442,28 @@
       "style": "20 地球儀敘事",
       "images": [
         {
-          "file": "20-globe-1-ca74f7a4b.webp",
+          "file": "images/20-1.svg",
           "alt": "20 地球儀敘事 市場布局 封面",
-          "bytes": 21646
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 21646,
+          "embedded_sha256": "ca74f7a4b46fe57a955f5ad1ad7cd218090bc2a7182649975b527995483ec144",
+          "svg_bytes": 29022
         },
         {
-          "file": "20-globe-2-42d9f68ce.webp",
+          "file": "images/20-2.svg",
           "alt": "20 地球儀敘事 市場布局 核心",
-          "bytes": 22528
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 22528,
+          "embedded_sha256": "42d9f68ce5643e3889cd6e2212171d0b079e9a858698d50a22cfe659a1cba179",
+          "svg_bytes": 30198
         },
         {
-          "file": "20-globe-3-10abc39ac.webp",
+          "file": "images/20-3.svg",
           "alt": "20 地球儀敘事 市場布局 收束",
-          "bytes": 21940
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 21940,
+          "embedded_sha256": "10abc39ac2ddaed0e0ff989854676613d36042d711461e45d584cc4e43c47dc0",
+          "svg_bytes": 29414
         }
       ]
     },
@@ -327,19 +471,28 @@
       "style": "21 學術答辯",
       "images": [
         {
-          "file": "21-academic-1-c5a0deb23.webp",
+          "file": "images/21-1.svg",
           "alt": "21 學術答辯 研究答辯 封面",
-          "bytes": 12328
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 12328,
+          "embedded_sha256": "c5a0deb238434fd0c5253a7375492ce2307f93b845ee11c8d176bc460d7d8dff",
+          "svg_bytes": 16598
         },
         {
-          "file": "21-academic-2-5c8b8dec2.webp",
+          "file": "images/21-2.svg",
           "alt": "21 學術答辯 研究答辯 核心",
-          "bytes": 14996
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 14996,
+          "embedded_sha256": "5c8b8dec27845926aca4b595f02359a6cc79d47cf8a8c30205ba741a7e37ed64",
+          "svg_bytes": 20154
         },
         {
-          "file": "21-academic-3-e8a08885e.webp",
+          "file": "images/21-3.svg",
           "alt": "21 學術答辯 研究答辯 收束",
-          "bytes": 10302
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 10302,
+          "embedded_sha256": "e8a08885e14b3ae0385db7c94ea116c52e82773b390a93e3d19271b7083b618f",
+          "svg_bytes": 13894
         }
       ]
     },
@@ -347,19 +500,28 @@
       "style": "22 便當格",
       "images": [
         {
-          "file": "22-bento-1-03fec8d21.webp",
+          "file": "images/22-1.svg",
           "alt": "22 便當格 Thunderbolt 5 封面",
-          "bytes": 10484
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 10484,
+          "embedded_sha256": "03fec8d21a99a7ef28f25f8573865001edb83b4d24dea076c1a92310f1406e70",
+          "svg_bytes": 14138
         },
         {
-          "file": "22-bento-2-a89681a1d.webp",
+          "file": "images/22-2.svg",
           "alt": "22 便當格 Thunderbolt 5 核心",
-          "bytes": 18602
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 18602,
+          "embedded_sha256": "a89681a1dfc75e524ad26fc28e7b9a0827040c63f5946b5f6e16783d7ca2711b",
+          "svg_bytes": 24962
         },
         {
-          "file": "22-bento-3-c65bff8f3.webp",
+          "file": "images/22-3.svg",
           "alt": "22 便當格 Thunderbolt 5 收束",
-          "bytes": 11178
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 11178,
+          "embedded_sha256": "c65bff8f3b2eb018d2379bc798d79b4d9c396ad88312b95a73fcd342d7e0c012",
+          "svg_bytes": 15062
         }
       ]
     },
@@ -367,19 +529,28 @@
       "style": "23 黑板課堂",
       "images": [
         {
-          "file": "23-chalkboard-1-0bde3fd88.webp",
+          "file": "images/23-1.svg",
           "alt": "23 黑板課堂 SoundWire 教學 封面",
-          "bytes": 12618
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 12618,
+          "embedded_sha256": "0bde3fd880f85bbdc500a8be1167abde0a4583d4c9c222f6bd36c49407741f55",
+          "svg_bytes": 16982
         },
         {
-          "file": "23-chalkboard-2-23237bcb1.webp",
+          "file": "images/23-2.svg",
           "alt": "23 黑板課堂 SoundWire 教學 核心",
-          "bytes": 11728
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 11728,
+          "embedded_sha256": "23237bcb165e4d0e208f4e5e306dca5ec6c862c6022230636cdbb4d70e40ea11",
+          "svg_bytes": 15798
         },
         {
-          "file": "23-chalkboard-3-d97230d7b.webp",
+          "file": "images/23-3.svg",
           "alt": "23 黑板課堂 SoundWire 教學 收束",
-          "bytes": 11192
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 11192,
+          "embedded_sha256": "d97230d7bcd6e6b8bddfb5f708894d25b12d47cd3e8adea3c051fc17079b0739",
+          "svg_bytes": 15082
         }
       ]
     },
@@ -387,19 +558,28 @@
       "style": "26 報紙頭版",
       "images": [
         {
-          "file": "26-newspaper-1-9e80c9a93.webp",
+          "file": "images/26-1.svg",
           "alt": "26 報紙頭版 新聞版式 封面",
-          "bytes": 11646
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 11646,
+          "embedded_sha256": "9e80c9a93b365e83ef8b8b71f51441cbf0aa2e57f5b22e876f5a7c0e05a35d39",
+          "svg_bytes": 15686
         },
         {
-          "file": "26-newspaper-2-23470343e.webp",
+          "file": "images/26-2.svg",
           "alt": "26 報紙頭版 新聞版式 核心",
-          "bytes": 13630
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 13630,
+          "embedded_sha256": "23470343ed32398075ff1a8fd7663034df410bca58bea3dc5dc9765f5cf13918",
+          "svg_bytes": 18334
         },
         {
-          "file": "26-newspaper-3-d2959b763.webp",
+          "file": "images/26-3.svg",
           "alt": "26 報紙頭版 新聞版式 收束",
-          "bytes": 11176
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 11176,
+          "embedded_sha256": "d2959b76323941c6405728ec72614bdb571194376c44ab4b599c11fb77e82b8a",
+          "svg_bytes": 15062
         }
       ]
     },
@@ -407,19 +587,28 @@
       "style": "28 政企彙報",
       "images": [
         {
-          "file": "28-official-1-16e08721e.webp",
+          "file": "images/28-1.svg",
           "alt": "28 政企彙報 政企彙報 封面",
-          "bytes": 13644
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 13644,
+          "embedded_sha256": "16e08721eaea16f4855c962e1a53deb65477f823983e4eba45c653cbaed2aa16",
+          "svg_bytes": 18350
         },
         {
-          "file": "28-official-2-0c98cce8a.webp",
+          "file": "images/28-2.svg",
           "alt": "28 政企彙報 政企彙報 核心",
-          "bytes": 15780
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 15780,
+          "embedded_sha256": "0c98cce8a36c46524dbf8f9d75ed58ebd889cfe0c999bb02845909cb90ba4581",
+          "svg_bytes": 21198
         },
         {
-          "file": "28-official-3-fed3eb7c6.webp",
+          "file": "images/28-3.svg",
           "alt": "28 政企彙報 政企彙報 收束",
-          "bytes": 10362
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 10362,
+          "embedded_sha256": "fed3eb7c655cc099591ef5197fd20a39bde25e54dbc0f0d8ecfb7b956094e72e",
+          "svg_bytes": 13974
         }
       ]
     },
@@ -427,45 +616,30 @@
       "style": "29 地鐵線路",
       "images": [
         {
-          "file": "29-metro-1-81ab1d0b3.webp",
+          "file": "images/29-1.svg",
           "alt": "29 地鐵線路 SCL SOP 封面",
-          "bytes": 16628
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 16628,
+          "embedded_sha256": "81ab1d0b3d666194a56d51959424f704aa8dc71e526421559fc36c9ee1b9392d",
+          "svg_bytes": 22330
         },
         {
-          "file": "29-metro-2-60d20572c.webp",
+          "file": "images/29-2.svg",
           "alt": "29 地鐵線路 SCL SOP 核心",
-          "bytes": 18626
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 18626,
+          "embedded_sha256": "60d20572cff62ad80025051ed681a4d8f7e94d464ddbb2e0fd2f0a2173c2aecd",
+          "svg_bytes": 24994
         },
         {
-          "file": "29-metro-3-56af48d73.webp",
+          "file": "images/29-3.svg",
           "alt": "29 地鐵線路 SCL SOP 收束",
-          "bytes": 17638
+          "embedded_format": "webp (base64 data URI inside SVG)",
+          "embedded_bytes": 17638,
+          "embedded_sha256": "56af48d732ba36ec19571a72905853fdf3df6311049cbe6a0046a2098e57bbae",
+          "svg_bytes": 23678
         }
       ]
     }
-  ],
-  "original_reference_not_copied": [
-    "E+",
-    "01 瑞士版",
-    "13 電影版",
-    "03 暗夜極光",
-    "05 黑金奢華",
-    "07 諮詢戰略",
-    "08 新中式",
-    "16 空間介面",
-    "20 地球儀敘事",
-    "21 學術答辯",
-    "22 便當格",
-    "23 黑板課堂",
-    "26 報紙頭版",
-    "28 政企彙報",
-    "29 地鐵線路"
-  ],
-  "own_samples_missing": [],
-  "sources": {
-    "lanshu_templates": "https://github.com/cclank/lanshu-html-ppt-templates",
-    "lanshu_demo": "https://ppt.lanshuagent.com/",
-    "codex_ppt": "https://github.com/ningzimu/codex-ppt-skill",
-    "codex_ppt_review": "https://huangchiyu.com/ChiYu-Blog/posts/codex-ppt-skill-review/"
-  }
+  ]
 }

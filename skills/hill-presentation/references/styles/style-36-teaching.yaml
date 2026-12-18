@@ -1,13 +1,13 @@
-# 36 教學課件 深度風格定義 v1 — 生成時依此執行，主題不寫死，平台無關
+# 36 教學課件 深度風格定義 v2 — 生成時依此執行，主題不寫死，平台無關
 # 誠實邊界: 原圖待補，依我方卡面/樣本定義，未宣稱仿效原作完成；補原圖後須重驗。codex-ppt 官方 preview 未取得核准來源，無上傳模板可量測，色票為我方樣本近似值
-# 來源: 菜單 Ver30 卡面定義＋既有實作紀錄；對照來源 codex-ppt https://github.com/ningzimu/codex-ppt-skill 僅內部對照，學皮不複製交付
+# 來源: 菜單 Ver30 卡面定義＋既有實作紀錄＋AGY 實測回饋（2026-12-18，Power Automate 10頁動態HTML，三專家R2內容94/視覺93/實用93 PASS；分數為AGY回報，我方未實看該課件）；對照來源 codex-ppt https://github.com/ningzimu/codex-ppt-skill 僅內部對照，學皮不複製交付
 # 交付改寫: codex-ppt 本身為整頁圖片式 PPT（文字不可編輯）；我方交付改原生可編輯，圖片式僅探索
 # 分工: 36目標步驟驗證提醒的課件流程；23黑板課堂講授氛圍，32白板未定案推演，不混用
 # 用法: 先拆主題(學習目標/先備知識/步驟/常見錯誤/驗證方式)，再套本檔語言；主題元素不得寫入本檔
 id: 36-teaching
 name: 36 教學課件
-version: 1
-status: trial-uninspected
+version: 2
+status: trial-field-tested-uninspected
 source: "codex-ppt-36-card-definition-original-pending"
 positioning: "讓學習者跟得上做得出的課件流程：目標先行、步驟點亮、驗證收尾、提醒防錯，每頁知道現在學到哪"
 fit: [courseware, training, tutorial, onboarding, workshop-handout]
@@ -17,21 +17,27 @@ density: medium
 
 identity:  # 三特徵，缺一即不是36
   - "目標→步驟→驗證→提醒骨架：每單元四段齊全，缺驗證或提醒即未完成"
-  - "暖白#FFFDF5＋墨黑#222222＋琥珀#F59E0B＋青綠#0EA5A4＋提醒紅#EF4444：琥珀標目標/重點，青綠標步驟完成，紅標提醒/易錯，色配標籤符號"
+  - "淺天藍雲朵漸層底#E0F2FE→#FFFDF5＋深藍膠囊標題橫幅#1E3A8A→#2563EB＋暖白卡面：琥珀標目標/重點，青綠標步驟完成，紅標提醒/易錯，色配標籤符號；只用暖白＋琥珀＋青綠不是36"
   - "步驟點亮進度：步驟編號逐一點亮，已完成/進行中/未開始三態可辨"
 
 palette:
   tokens:
-    warm: {hex: "#FFFDF5", role: 暖白底}
+    warm: {hex: "#FFFDF5", role: 暖白卡面/漸層終點}
+    sky: {hex: "#E0F2FE", role: 淺天藍雲朵漸層起點, gradient: "#E0F2FE→#FFFDF5", note: "頁面底必用此漸層加低對比雲朵層次（雲朵只作背景不承載文字），墨字對比13.87"}
+    navy_dark: {hex: "#1E3A8A", role: 深藍膠囊標題橫幅起點, gradient: "#1E3A8A→#2563EB", note: "白字對比10.36"}
+    navy: {hex: "#2563EB", role: 深藍膠囊標題橫幅終點, note: "白字對比5.17，標題大字可用"}
+    slate: {hex: "#1E293B", role: 深墨字/青綠底前景, note: "疊青綠#0EA5A4對比4.83"}
     ink: {hex: "#222222", role: 墨黑主字, contrast_on_bg: 15.62}
     amber: {hex: "#F59E0B", role: 琥珀目標/重點底, contrast_on_bg: 2.11, note: "不作暖白底文字；墨字疊其上7.41"}
-    teal: {hex: "#0EA5A4", role: 青綠步驟/完成, contrast_on_bg: 2.97, note: "不作小字；墨字疊其上5.26，白字疊其上3.03不合格"}
+    teal: {hex: "#0EA5A4", role: 青綠步驟/完成, contrast_on_bg: 2.97, note: "強制：青綠底一律疊深墨字#1E293B(4.83)或#222222(5.26)；白字僅3.03不合格，禁用；青綠本身不作暖白底小字"}
     red: {hex: "#EF4444", role: 提醒紅易錯/警告, contrast_on_bg: 3.70, note: "小字不足4.5，只作圖示/大字/標籤配墨字與⚠符號"}
-  ratio: {warm: 74, ink: 12, amber_teal: 10, red: 4}
+  ratio: {sky_warm_gradient: 58, card_warm: 22, navy_banner: 8, ink: 6, amber_teal: 4, red: 2}
   semantic:
     goal_key: {bg: "#F59E0B", fg: "#222222", label: 目標/重點}
     step_done: {bg: "#0EA5A4", fg: "#222222", label: "步驟/完成(配✓)"}
     warning: {fg: "#EF4444", label: "提醒/易錯(配⚠，文字用墨色)"}
+    title_banner: {bg: "linear-gradient(90deg,#1E3A8A,#2563EB)", fg: "#FFFFFF", label: 深藍膠囊標題橫幅}
+    page_bg: {bg: "linear-gradient(180deg,#E0F2FE,#FFFDF5)", fg: "#222222", label: 淺天藍雲朵漸層底}
 
 typography:
   roles:
@@ -46,10 +52,10 @@ layout:
   stage: {w: 1920, h: 1080, mode: scale-to-fit-letterbox, one_page_at_a_time: true}
   margin_px: 80
   grid: {columns: 12, card_gap_px: 24, radius_px: 12}
-  page_anatomy: [單元進度或目標標籤, 標題, 步驟/示範區, 驗證或提醒條, 頁碼右下]
+  page_anatomy: [淺天藍雲朵漸層底, 深藍膠囊標題橫幅, 單元進度或目標標籤, 2x2圓角步驟卡或示範區, 驗證或提醒條, 頁碼右下]
   page_roles: [cover, learning-goals, prerequisite, concept, demo-steps, practice, verification, common-mistakes, summary-next]
   rhythm: "目標頁琥珀錨定，步驟頁逐一點亮，驗證頁青綠收束，提醒紅只在易錯處出現"
-  cover: {layout: 暖白左課程題目右學習路徑示意, content: 課名加對象時長佔位不寫死, visual: 路徑向量標示意}
+  cover: {layout: 天藍漸層底加深藍膠囊標題加無字主題插畫, content: 課名加對象時長佔位不寫死, visual: 無字主題插畫為主角，文字另疊加，禁燒字}
   closing: {layout: 暖白簡潔, content: 達成目標回顧加下一步練習, note: 不宣稱未驗證的學習成效}
 
 components:
@@ -58,23 +64,29 @@ components:
   demo_block: {rule: 示範與說明並排，關鍵操作圈標, test: 跟做不需猜}
   verification: {rule: 檢查題/判準/預期結果齊，附自評方式, test: 學習者可自行判斷對錯}
   warning_bar: {rule: "⚠紅圖示加墨字提醒，寫錯法與正法對照", test: 提醒具體可避免}
+  title_banner: {bg: "linear-gradient(90deg,#1E3A8A,#2563EB)", fg: "#FFFFFF", shape: 膠囊圓角橫幅, rule: 每頁標題入橫幅，不用裸標題}
+  step_card_2x2: {layout: 2x2圓角步驟卡, rule: "三色編號圓(琥珀/青綠/深藍輪替；琥珀與青綠圓疊深墨字、深藍圓疊白字)＋步驟標題＋一句動作＋預設空框☐勾選框；四步一組，超過分頁不擠"}
+  cover_illustration: {rule: 封面無字主題插畫，依主題拆解產出，文字另疊，標示意}
+  practice_unit: {rule: "實作單元必附課前準備(帳號/權限/檔案/環境)與動態內容接線提示(哪個欄位接哪個來源、範例值、失敗時看哪)", test: 學員不需猜前置與接線}
+  quiz: {rule: "隨堂驗證固定3選項實務情境題：情境具體、三選項皆似真作法、禁用稻草人/明顯荒謬選項，附正解理由與錯選後果"}
+  governance: {rule: "治理頁拆清Maker與IT管理員權責：誰能建/改/發佈、誰核准連接器與資料存取、誰監控與停用，逐項對照不混寫"}
   chart: {rules: [真比例, 軸標單位, 教學示意明標, 色配標籤]}
   badge_number: {rule: 字級約直徑一半, 粗體, 雙軸置中, 文字框與圓同尺寸同心}
   source_note: {position: 左下, size: 15, color: ink, content: 教材來源加版本日期}
 
 visual_assets:
   icon:
-    style: "圓潤線條icon 24x24 stroke2，墨或青綠，目標/步驟/驗證/提醒四類固定icon"
+    style: "統一24x24 stroke-2線條SVG Symbol（<symbol>/<use>），墨或深藍，目標/步驟/驗證/提醒四類固定icon"
     rule: 同概念同icon全份一致
     per_page_max: 6
     placement: [目標卡, 步驟列首, 提醒條]
-    forbidden: [彩色emoji代替系統icon, 裝飾無意義icon]
+    forbidden: [彩色Emoji（全面禁止，含標題/卡片/提醒）, 裝飾無意義icon, 不同粗細混用]
   logo:
     rule: "單位logo只封面結尾小尺寸，無授權改文字字標不仿製"
     size_px_1920: {cover_max_h: 52, page_corner_max_h: 26}
     clear_space: logo高度一半
   vector_illustration:
-    style: "教學向量：路徑/步驟/操作示意，墨線琥珀青綠面，標籤齊"
+    style: "教學向量：封面無字主題插畫＋路徑/步驟/操作示意，天藍深藍琥珀青綠面，標籤齊；禁幾何形狀拼湊主體"
     uses: [學習路徑, 操作示意, 概念圖]
     rules: [標示意, 主題拆解產出不慣性複用, 不用幾何形狀隨便兜]
   imagery:
@@ -89,16 +101,21 @@ html_implementation:
     entry_system: "步驟點亮：編號逐一點亮，完成勾draw，驗證結果揭示，提醒條滑入"
     rules: [順序等於教學順序, 不遮字, 可暫停可回退, reduced-motion全關且內容全可見, 靜態感不合格]
   interaction: [步驟點擊推進/回退, 驗證題點擊看答案, 進度條跳單元]
+  guardrails:
+    - ".slide底部必留padding-bottom:68px，防HUD/翻頁列遮頁尾與來源"
+    - "SVG多段箭頭拆成獨立<path>逐段畫，禁單path多段造成箭頭方向/連接錯誤"
+    - "多欄表格外包.table-wrap{overflow-x:auto}，窄屏橫捲不擠壓破版"
+    - "青綠底文字深墨#1E293B/#222222，CSS變數層級鎖定，禁白字"
   accessibility: [focus-visible 2px ink外框offset3px, 圖表role=img加aria-label, 表格真table加scope, 三態不只靠色]
   pptx_degrade: "點亮降級為編號分步揭示；目標步驟驗證文字原生可編輯，只有無字插圖可為圖片；矩陣預設群組文字框格，原生表格先驗接收者預覽"
 
 menu_expand:
   one_liner: positioning
   identity_three: identity
-  tags: {tone: 暖白琥珀青綠提醒紅, font: 黑體步驟字, layout: 目標步驟驗證提醒, density: density, animation: 步驟點亮}
+  tags: {tone: 天藍漸層深藍膠囊暖白琥珀青綠, font: 黑體步驟字, layout: 目標步驟驗證提醒, density: density, animation: 步驟點亮}
   palette_strip: palette.tokens
   fit_and_sacrifice: [fit, sacrifice]
-  components_preview: [goal_card, step_list, demo_block, verification, warning_bar]
+  components_preview: [title_banner, step_card_2x2, cover_illustration, goal_card, practice_unit, quiz, governance, warning_bar]
   visual_assets_summary: visual_assets
   forbidden_summary: forbidden
   checklist_summary: checklist
@@ -112,8 +129,8 @@ animation:
   rules: [貼教學順序, 不遮字, 可回退, 尊重reduced-motion]
 
 responsive:
-  breakpoints_px: [1366, 820, 768, 390]
-  mobile: 步驟單欄，進度條置頂，驗證緊跟步驟
+  breakpoints_px: [1366, 1024, 820, 768, 390]
+  mobile: '@media (max-width:1024px)起2x2卡改單欄/雙欄重排，涵蓋820平板與390手機；步驟單欄，進度條置頂，驗證緊跟步驟，表格.table-wrap橫捲'
   note: 五尺寸為我方補強未截圖驗證
 
 pptx:
@@ -131,6 +148,12 @@ forbidden:
   - 與23黑板/32白板混用語彙
   - 宣稱未驗證學習成效
   - 宣稱已仿效原作完成（原圖待補）
+  - 只用暖白底無天藍漸層與深藍膠囊橫幅（範例主角缺席）
+  - 青綠底疊白字
+  - 彩色Emoji作icon或裝飾
+  - 隨堂驗證稻草人選項或非情境題
+  - 實作單元缺課前準備或動態接線提示
+  - Maker與IT管理員權責混寫
 
 checklist:
   - 身份三特徵齊全
@@ -141,5 +164,10 @@ checklist:
   - 五尺寸截圖與點亮動畫實跑
   - 自評≥8且三問題已修
   - 原圖補齊後重驗
+  - 天藍漸層底＋深藍膠囊橫幅＋2x2步驟卡＋封面無字插畫齊
+  - 青綠底深墨字對比≥4.5實測
+  - icon全24x24 stroke-2 SVG Symbol且Emoji grep為零
+  - slide padding-bottom:68px、SVG箭頭分path、1024斷點與.table-wrap實測
+  - 課前準備/接線提示/3選項情境題/治理權責拆分齊
 
 topic_binding: none

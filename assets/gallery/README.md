@@ -1,8 +1,8 @@
-# Style sample gallery (menu Ver32 sync)
+# Style sample gallery (menu Ver34 sync)
 
 Own samples only — 66 images across 22 styles (cover / core / closing per style), shown inline below so GitHub renders them directly. Each image is an SVG file embedding the WebP sample as a data URI (the push connector accepts UTF-8 files only, not binary WebP). `samples.html` remains as the offline single-file version.
 
-The 12 styles added in Ver32 are newly made sample pages per their style YAML (illustrative), not screenshots of earlier decks. Original template previews are **not** copied; source links are at the end.
+In Ver34, 12 styles (03/05/07/08/16/20/21/22/23/26/28/29) were replaced with newly made illustrative sample pages per their style YAML (16 pilot Ver2 + 11 redone sets, self-scored 8.2-8.3, not yet expert-inspected), not screenshots of earlier decks. Style 36 follows teaching YAML v2. `samples.html` is regenerated in sync. Original template previews are **not** copied; source links are at the end.
 
 Index: `manifest.json`.
 
@@ -86,16 +86,16 @@ E+ Thunderbolt 5 封面 · E+ Thunderbolt 5 核心 · E+ Thunderbolt 5 收束
 
 ## 05 黑金奢華
 
-<img src="images/05-1.svg" alt="05 黑金奢華 旗艦發表 封面" width="32%"> <img src="images/05-2.svg" alt="05 黑金奢華 旗艦發表 核心" width="32%"> <img src="images/05-3.svg" alt="05 黑金奢華 旗艦發表 收束" width="32%">
+<img src="images/05-1.svg" alt="05 黑金奢華 Windows 掌機 封面" width="32%"> <img src="images/05-2.svg" alt="05 黑金奢華 Windows 掌機 核心" width="32%"> <img src="images/05-3.svg" alt="05 黑金奢華 Windows 掌機 收束" width="32%">
 
-05 黑金奢華 旗艦發表 封面 · 05 黑金奢華 旗艦發表 核心 · 05 黑金奢華 旗艦發表 收束
+05 黑金奢華 Windows 掌機 封面 · 05 黑金奢華 Windows 掌機 核心 · 05 黑金奢華 Windows 掌機 收束
 
 
 ## 07 諮詢戰略
 
-<img src="images/07-1.svg" alt="07 諮詢戰略 策略報告 封面" width="32%"> <img src="images/07-2.svg" alt="07 諮詢戰略 策略報告 核心" width="32%"> <img src="images/07-3.svg" alt="07 諮詢戰略 策略報告 收束" width="32%">
+<img src="images/07-1.svg" alt="07 諮詢戰略 掌機選購戰略 封面" width="32%"> <img src="images/07-2.svg" alt="07 諮詢戰略 掌機選購戰略 核心" width="32%"> <img src="images/07-3.svg" alt="07 諮詢戰略 掌機選購戰略 收束" width="32%">
 
-07 諮詢戰略 策略報告 封面 · 07 諮詢戰略 策略報告 核心 · 07 諮詢戰略 策略報告 收束
+07 諮詢戰略 掌機選購戰略 封面 · 07 諮詢戰略 掌機選購戰略 核心 · 07 諮詢戰略 掌機選購戰略 收束
 
 
 ## 08 新中式
@@ -114,16 +114,16 @@ E+ Thunderbolt 5 封面 · E+ Thunderbolt 5 核心 · E+ Thunderbolt 5 收束
 
 ## 20 地球儀敘事
 
-<img src="images/20-1.svg" alt="20 地球儀敘事 市場布局 封面" width="32%"> <img src="images/20-2.svg" alt="20 地球儀敘事 市場布局 核心" width="32%"> <img src="images/20-3.svg" alt="20 地球儀敘事 市場布局 收束" width="32%">
+<img src="images/20-1.svg" alt="20 地球儀敘事 供應鏈環球旅程 封面" width="32%"> <img src="images/20-2.svg" alt="20 地球儀敘事 供應鏈環球旅程 核心" width="32%"> <img src="images/20-3.svg" alt="20 地球儀敘事 供應鏈環球旅程 收束" width="32%">
 
-20 地球儀敘事 市場布局 封面 · 20 地球儀敘事 市場布局 核心 · 20 地球儀敘事 市場布局 收束
+20 地球儀敘事 供應鏈環球旅程 封面 · 20 地球儀敘事 供應鏈環球旅程 核心 · 20 地球儀敘事 供應鏈環球旅程 收束
 
 
 ## 21 學術答辯
 
-<img src="images/21-1.svg" alt="21 學術答辯 研究答辯 封面" width="32%"> <img src="images/21-2.svg" alt="21 學術答辯 研究答辯 核心" width="32%"> <img src="images/21-3.svg" alt="21 學術答辯 研究答辯 收束" width="32%">
+<img src="images/21-1.svg" alt="21 學術答辯 SoundWire 答辯 封面" width="32%"> <img src="images/21-2.svg" alt="21 學術答辯 SoundWire 答辯 核心" width="32%"> <img src="images/21-3.svg" alt="21 學術答辯 SoundWire 答辯 收束" width="32%">
 
-21 學術答辯 研究答辯 封面 · 21 學術答辯 研究答辯 核心 · 21 學術答辯 研究答辯 收束
+21 學術答辯 SoundWire 答辯 封面 · 21 學術答辯 SoundWire 答辯 核心 · 21 學術答辯 SoundWire 答辯 收束
 
 
 ## 22 便當格
@@ -135,30 +135,30 @@ E+ Thunderbolt 5 封面 · E+ Thunderbolt 5 核心 · E+ Thunderbolt 5 收束
 
 ## 23 黑板課堂
 
-<img src="images/23-1.svg" alt="23 黑板課堂 SoundWire 教學 封面" width="32%"> <img src="images/23-2.svg" alt="23 黑板課堂 SoundWire 教學 核心" width="32%"> <img src="images/23-3.svg" alt="23 黑板課堂 SoundWire 教學 收束" width="32%">
+<img src="images/23-1.svg" alt="23 黑板課堂 SoundWire 兩條線 封面" width="32%"> <img src="images/23-2.svg" alt="23 黑板課堂 SoundWire 兩條線 核心" width="32%"> <img src="images/23-3.svg" alt="23 黑板課堂 SoundWire 兩條線 收束" width="32%">
 
-23 黑板課堂 SoundWire 教學 封面 · 23 黑板課堂 SoundWire 教學 核心 · 23 黑板課堂 SoundWire 教學 收束
+23 黑板課堂 SoundWire 兩條線 封面 · 23 黑板課堂 SoundWire 兩條線 核心 · 23 黑板課堂 SoundWire 兩條線 收束
 
 
 ## 26 報紙頭版
 
-<img src="images/26-1.svg" alt="26 報紙頭版 新聞版式 封面" width="32%"> <img src="images/26-2.svg" alt="26 報紙頭版 新聞版式 核心" width="32%"> <img src="images/26-3.svg" alt="26 報紙頭版 新聞版式 收束" width="32%">
+<img src="images/26-1.svg" alt="26 報紙頭版 科技版式日報（示意） 封面" width="32%"> <img src="images/26-2.svg" alt="26 報紙頭版 科技版式日報（示意） 核心" width="32%"> <img src="images/26-3.svg" alt="26 報紙頭版 科技版式日報（示意） 收束" width="32%">
 
-26 報紙頭版 新聞版式 封面 · 26 報紙頭版 新聞版式 核心 · 26 報紙頭版 新聞版式 收束
+26 報紙頭版 科技版式日報（示意） 封面 · 26 報紙頭版 科技版式日報（示意） 核心 · 26 報紙頭版 科技版式日報（示意） 收束
 
 
 ## 28 政企彙報
 
-<img src="images/28-1.svg" alt="28 政企彙報 政企彙報 封面" width="32%"> <img src="images/28-2.svg" alt="28 政企彙報 政企彙報 核心" width="32%"> <img src="images/28-3.svg" alt="28 政企彙報 政企彙報 收束" width="32%">
+<img src="images/28-1.svg" alt="28 政企彙報 風格系統專案彙報 封面" width="32%"> <img src="images/28-2.svg" alt="28 政企彙報 風格系統專案彙報 核心" width="32%"> <img src="images/28-3.svg" alt="28 政企彙報 風格系統專案彙報 收束" width="32%">
 
-28 政企彙報 政企彙報 封面 · 28 政企彙報 政企彙報 核心 · 28 政企彙報 政企彙報 收束
+28 政企彙報 風格系統專案彙報 封面 · 28 政企彙報 風格系統專案彙報 核心 · 28 政企彙報 風格系統專案彙報 收束
 
 
 ## 29 地鐵線路
 
-<img src="images/29-1.svg" alt="29 地鐵線路 SCL SOP 封面" width="32%"> <img src="images/29-2.svg" alt="29 地鐵線路 SCL SOP 核心" width="32%"> <img src="images/29-3.svg" alt="29 地鐵線路 SCL SOP 收束" width="32%">
+<img src="images/29-1.svg" alt="29 地鐵線路 風格系統建置線網 封面" width="32%"> <img src="images/29-2.svg" alt="29 地鐵線路 風格系統建置線網 核心" width="32%"> <img src="images/29-3.svg" alt="29 地鐵線路 風格系統建置線網 收束" width="32%">
 
-29 地鐵線路 SCL SOP 封面 · 29 地鐵線路 SCL SOP 核心 · 29 地鐵線路 SCL SOP 收束
+29 地鐵線路 風格系統建置線網 封面 · 29 地鐵線路 風格系統建置線網 核心 · 29 地鐵線路 風格系統建置線網 收束
 
 
 ## Original references (not copied, source links only)

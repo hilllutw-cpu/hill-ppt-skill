@@ -163,4 +163,4 @@ flowchart TD
 - 34 麥肯錫（原圖待補）：`references/styles/style-34-mckinsey.yaml`（id: 34-mckinsey, version 1）。
 - 35 科學答辯（原圖待補）：`references/styles/style-35-scientific-defense.yaml`（id: 35-scientific-defense, version 1）。
 - 36 教學課件（原圖待補）：`references/styles/style-36-teaching.yaml`（id: 36-teaching, version 1）。
-- 菜單展開區由 YAML 欄位生成，不另寫文案；目前菜單 Ver32（22 卡展開區全數讀 YAML，每套我方封面／核心／收束三頁共 66 張樣本，gallery 已同步），取代 Ver31。31–36 原圖來源見 `references/styles/original-sources-31-36.md`：真原圖待核准來源，YAML 依我方卡面定義，補原圖後重驗；原圖只放來源連結、不複製。
+- 菜單展開區由 YAML 欄位生成，不另寫文案；目前菜單 Ver34（22 卡展開區全數讀 YAML，每套我方封面／核心／收束三頁共 66 張樣本，gallery 已同步；12 套 03/05/07/08/16/20/21/22/23/26/28/29 為 Ver34 新製示意、未送檢，36 教學 YAML v2），取代 Ver33。31–36 原圖來源見 `references/styles/original-sources-31-36.md`：真原圖待核准來源，YAML 依我方卡面定義，補原圖後重驗；原圖只放來源連結、不複製。

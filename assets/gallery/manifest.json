@@ -1,6 +1,6 @@
 {
-  "menu_version": "Ver35",
-  "note": "Own samples only. Original reference images are NOT copied; see source links in README.md. Images are SVG files embedding WebP data URIs so GitHub renders them inline (the push connector accepts UTF-8 files only, not binary WebP). Ver35: menu passed 3-expert inspection round 2 (content 84 / visual 81 / practical 81, conditional, conditions fixed); 36 teaching samples remade per YAML v2, 05 core and 31 cover remade; alt text and per-style decision lines synced from menu/YAML.",
+  "menu_version": "Ver36",
+  "note": "Own samples only. Original reference images are NOT copied; see source links in README.md. Images are SVG files embedding WebP data URIs so GitHub renders them inline (the push connector accepts UTF-8 files only, not binary WebP). Ver36: style 31 corrected against codex-ppt original preview (internal comparison only); three samples remade Ver5 (visual recheck 81 conditional, conditions fixed), YAML v4; menu not full-round re-inspected.",
   "own_sample_count": 66,
   "styles": [
     {
@@ -129,27 +129,27 @@
       "images": [
         {
           "file": "images/31-1.svg",
-          "alt": "31 手繪技術 Thunderbolt 5 封面（Ver35新製示意）",
+          "alt": "31 手繪技術 Thunderbolt 5 封面（Ver5原作基準重做）",
           "embedded_format": "webp (base64 data URI inside SVG)",
-          "embedded_bytes": 62176,
-          "embedded_sha256": "09f9189e340a22c18f2255fe0cb2dc395fa3bcdf6a7c1753458abcbd1c6edaea",
-          "svg_bytes": 83064
+          "embedded_bytes": 34994,
+          "embedded_sha256": "7624eb8d459b4a36c2a2d53924d9f70742c0c539a66f1d175cbfae7f23748b90",
+          "svg_bytes": 46820
         },
         {
           "file": "images/31-2.svg",
-          "alt": "31 手繪技術 Thunderbolt 5 核心",
+          "alt": "31 手繪技術 Thunderbolt 5 核心（Ver5原作基準重做）",
           "embedded_format": "webp (base64 data URI inside SVG)",
-          "embedded_bytes": 86480,
-          "embedded_sha256": "3261ce1b7ba6fcfe8340a1f770c6e1ce0660415b863a037be8b6b6f70517f50e",
-          "svg_bytes": 115469
+          "embedded_bytes": 52472,
+          "embedded_sha256": "8a7b947b197fd96418050576c1d11a9356df80a03cc5951282f270c4e42f34d9",
+          "svg_bytes": 70124
         },
         {
           "file": "images/31-3.svg",
-          "alt": "31 手繪技術 Thunderbolt 5 收束",
+          "alt": "31 手繪技術 Thunderbolt 5 收束（Ver5原作基準重做）",
           "embedded_format": "webp (base64 data URI inside SVG)",
-          "embedded_bytes": 91224,
-          "embedded_sha256": "5fe7cf28f47ef46cac5edb03563c2892b8e12fd30e245502c442b8bf31425060",
-          "svg_bytes": 121793
+          "embedded_bytes": 44534,
+          "embedded_sha256": "80f9527883523dfe1eb2a66b9b9d2cad909fc67bfff063e5a5d04f51d3c10892",
+          "svg_bytes": 59540
         }
       ]
     },

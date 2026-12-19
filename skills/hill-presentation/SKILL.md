@@ -157,10 +157,10 @@ flowchart TD
 - 16 空間介面：`references/styles/style-16-spatial.yaml`（id: 16-spatial, version 1）。
 - 26 報紙頭版：`references/styles/style-26-newspaper.yaml`（id: 26-newspaper, version 1）。
 - 29 地鐵線路：`references/styles/style-29-metro.yaml`（id: 29-metro, version 1）。
-- 31 手繪技術（原圖待補）：`references/styles/style-31-handdrawn-tech.yaml`（id: 31-handdrawn-tech, version 1）。
+- 31 手繪技術（原作 preview 已對照、僅內部對照不複製）：`references/styles/style-31-handdrawn-tech.yaml`（id: 31-handdrawn-tech, version 4）。
 - 32 手繪白板（原圖待補）：`references/styles/style-32-whiteboard.yaml`（id: 32-whiteboard, version 1）。
 - 33 復古扁平（原圖待補）：`references/styles/style-33-retro-flat.yaml`（id: 33-retro-flat, version 1）。
 - 34 麥肯錫（原圖待補）：`references/styles/style-34-mckinsey.yaml`（id: 34-mckinsey, version 1）。
 - 35 科學答辯（原圖待補）：`references/styles/style-35-scientific-defense.yaml`（id: 35-scientific-defense, version 1）。
 - 36 教學課件（原圖待補）：`references/styles/style-36-teaching.yaml`（id: 36-teaching, version 1）。
-- 菜單展開區由 YAML 欄位生成，不另寫文案；目前菜單 Ver35（22 卡展開區全數讀 YAML、卡面由 YAML 單一來源生成，每套我方封面／核心／收束三頁共 66 張樣本，gallery 已同步；三專家檢驗第2輪內容84／視覺81／實用81 附條件通過，附條件項已修正；12 套 03/05/07/08/16/20/21/22/23/26/28/29 為新製示意，36 教學 YAML v2 且三頁依 v2 重製，05 核心與 31 封面 Ver35 重製），取代 Ver34。31–36 原圖來源見 `references/styles/original-sources-31-36.md`：真原圖待核准來源，YAML 依我方卡面定義，補原圖後重驗；原圖只放來源連結、不複製。
+- 菜單展開區由 YAML 欄位生成，不另寫文案；目前菜單 Ver36（22 卡展開區全數讀 YAML、卡面由 YAML 單一來源生成，每套我方封面／核心／收束三頁共 66 張樣本，gallery 已同步；Ver35 三專家檢驗第2輪內容84／視覺81／實用81 附條件通過，Ver36 未全輪重送檢；31 依 codex-ppt 原作基準重做三頁 Ver5（視覺複核81附條件通過、條件已修）且 YAML 升 v4，舊方格紙麥克筆詮釋已清除），取代 Ver35。31 原作 preview 已取得僅內部對照；32–36 原圖來源見 `references/styles/original-sources-31-36.md`：真原圖待核准來源，YAML 依我方卡面定義，補原圖後重驗；原圖只放來源連結、不複製。

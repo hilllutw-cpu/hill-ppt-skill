@@ -1,8 +1,8 @@
-# Style sample gallery (menu Ver35 sync)
+# Style sample gallery (menu Ver36 sync)
 
 Own samples only — 66 images across 22 styles (cover / core / closing per style), shown inline below so GitHub renders them directly. Each image is an SVG file embedding the WebP sample as a data URI (the push connector accepts UTF-8 files only, not binary WebP). `samples.html` remains as the offline single-file version.
 
-Menu Ver35 passed 3-expert inspection round 2 (content 84 / visual 81 / practical 81, conditional pass with conditions fixed). In Ver34, 12 styles (03/05/07/08/16/20/21/22/23/26/28/29) were replaced with newly made illustrative sample pages per their style YAML, not screenshots of earlier decks. In Ver35, style 36 samples were remade per teaching YAML v2 (sky-cloud gradient, navy capsule banner, 2x2 step cards), and the 05 core / 31 cover were remade. Original template previews are **not** copied; source links are at the end.
+Menu Ver35 passed 3-expert inspection round 2 (84/81/81, conditional, conditions fixed); Ver36 was not full-round re-inspected. In Ver36, style 31 was corrected against the codex-ppt original preview (obtained with approval, internal comparison only, not copied): the old grid-paper/marker/flat-fill interpretation was opposite to the original, so all three 31 samples were remade (Ver5, visual recheck 81 conditional pass, conditions fixed) and its YAML upgraded to v4 (warm-white plain paper, fine pencil jitter lines, local pastel hatch wash, full-page handwriting, pastel oval label clouds with dashed leaders). Original template previews are **not** copied; source links are at the end.
 
 Index: `manifest.json`. Per-style YAML definitions live in `skills/hill-presentation/references/styles/`.
 
@@ -41,11 +41,11 @@ E+ Thunderbolt 5 封面 · E+ Thunderbolt 5 核心 · E+ Thunderbolt 5 收束
 
 ## 31 手繪技術
 
-決策：工程師草稿紙上的技術推導：手寫標題定方向、草圖圈註推步驟、螢光標關鍵，讓複雜系統像在紙上一步步想通｜犧牲：formal-authority｜YAML：[style-31-handdrawn-tech.yaml](../../skills/hill-presentation/references/styles/style-31-handdrawn-tech.yaml)
+決策：暖白素紙上的彩色鉛筆技術草圖：細鉛筆描邊＋斜排線粉彩上色、手寫字貫穿全頁、粉彩橢圓標籤虛線引線、橫向流程物件圖、底部虛線結論條，像老師在紙上一步步畫給你看｜犧牲：formal-authority｜YAML：[style-31-handdrawn-tech.yaml](../../skills/hill-presentation/references/styles/style-31-handdrawn-tech.yaml)
 
-<img src="images/31-1.svg" alt="31 手繪技術 Thunderbolt 5 封面（Ver35新製示意）" width="32%"> <img src="images/31-2.svg" alt="31 手繪技術 Thunderbolt 5 核心" width="32%"> <img src="images/31-3.svg" alt="31 手繪技術 Thunderbolt 5 收束" width="32%">
+<img src="images/31-1.svg" alt="31 手繪技術 Thunderbolt 5 封面（Ver5原作基準重做）" width="32%"> <img src="images/31-2.svg" alt="31 手繪技術 Thunderbolt 5 核心（Ver5原作基準重做）" width="32%"> <img src="images/31-3.svg" alt="31 手繪技術 Thunderbolt 5 收束（Ver5原作基準重做）" width="32%">
 
-31 手繪技術 Thunderbolt 5 封面（Ver35新製示意） · 31 手繪技術 Thunderbolt 5 核心 · 31 手繪技術 Thunderbolt 5 收束
+31 手繪技術 Thunderbolt 5 封面（Ver5原作基準重做） · 31 手繪技術 Thunderbolt 5 核心（Ver5原作基準重做） · 31 手繪技術 Thunderbolt 5 收束（Ver5原作基準重做）
 
 ## 32 手繪白板
 

@@ -1,63 +1,72 @@
-# 31 手繪技術 深度風格定義 v1 — 生成時依此執行，主題不寫死，平台無關
-# 誠實邊界: 原圖待補，依我方卡面/樣本定義，未宣稱仿效原作完成；補原圖後須重驗。codex-ppt 官方 preview 未取得核准來源，無上傳模板可量測，色票為我方樣本近似值
-# 來源: 菜單 Ver30 卡面定義＋既有實作紀錄；對照來源 codex-ppt https://github.com/ningzimu/codex-ppt-skill 僅內部對照，學皮不複製交付
+# 31 手繪技術 深度風格定義 v4（2026-12-20 原始 preview＋案例 gallery 對照拆解，視覺專家定點複核76附條件未過後修P0；v2 對齊我方樣張非原作） — 生成時依此執行，主題不寫死，平台無關
+# 誠實邊界: 原始 preview 已取得並實看（Hill 2026-12-20 核准，僅內部對照、不複製不推 GitHub/公開）；色票為 preview 目視近似值。原作整頁圖片式，我方改可編輯，仿皮不複製圖面
+# 來源: codex-ppt 原始 preview＋評測案例 gallery 實看；對照來源 codex-ppt https://github.com/ningzimu/codex-ppt-skill 僅內部對照，學皮不複製交付
 # 交付改寫: codex-ppt 本身為整頁圖片式 PPT（文字不可編輯）；我方交付改原生可編輯，圖片式僅探索
 # 用法: 先拆主題(系統/流程/推導步驟/哪裡要圈註強調)，再套本檔語言；主題元素不得寫入本檔
 id: 31-handdrawn-tech
 name: 31 手繪技術
-version: 1
+version: 4
 status: trial-uninspected
-source: "codex-ppt-31-card-definition-original-pending"
-positioning: "工程師草稿紙上的技術推導：手寫標題定方向、草圖圈註推步驟、螢光標關鍵，讓複雜系統像在紙上一步步想通"
+source: "codex-ppt handdrawn-technical preview via review https://huangchiyu.com/ChiYu-Blog/posts/codex-ppt-skill-review/ + repo https://github.com/ningzimu/codex-ppt-skill (internal comparison only)"
+positioning: "暖白素紙上的彩色鉛筆技術草圖：細鉛筆描邊＋斜排線粉彩上色、手寫字貫穿全頁、粉彩橢圓標籤虛線引線、橫向流程物件圖、底部虛線結論條，像老師在紙上一步步畫給你看"
 fit: [technical-explainer, system-architecture, algorithm-walkthrough, engineering-review, prototype-story]
 sacrifice: formal-authority
 formats: [native-pptx, html-ppt-imitating, dynamic-html]
-density: medium-high
+density: low-medium  # 物件圖主導、文字極少，每頁文字量上限約120字
 
 identity:  # 三特徵，缺一即不是31
-  - "手寫標題＋黑體內文：標題像手寫註記有溫度，內文/數據回黑體保可讀，兩者不互換"
-  - "紙白#FDFBF5＋墨黑#222222＋紫註記#7C5CBF＋紅圈#D64545＋螢光黃#FFF3A3：紫=註記/推導，紅=圈出問題/關鍵，螢光=標重點，雙重編碼不只靠色"
-  - "草圖圈註推導：手繪感框線/箭頭/圈選/底線逐步揭示推導，描繪動畫呈現思考過程而非裝飾"
+  - "全頁手寫字：手寫標題＋藍色手繪底線＋放射短線（置中或左置依版式原型），副標/標籤/卡內/結論皆手寫暖灰墨；黑體僅密集表格/長數字/代碼"
+  - "暖白素紙底（#FBF7EE，無格線無點陣）＋鉛筆抖線（外框2.5-3.5px/內部1.5-2px@1920）＋低不透明淡洗加局部斜排線粉彩上色（粉藍/粉綠/薰衣草/蜜桃輪替）；禁方格紙、粗麥克筆描邊、飽和不透明平塗"
+  - "物件草圖圖解：粉彩橢圓標籤雲虛線引線＋細彩色箭頭；四版式原型 A置中流程頁(底部虛線燈泡結論條) B左題資訊膠囊右場景封面 C中央物件四周粉彩表頭卡弧形回路 D橫排夾板卡序列；物件有真結構細節"
 
 palette:
   tokens:
-    paper: {hex: "#FDFBF5", role: 紙白底}
-    ink: {hex: "#222222", role: 主字/草圖線, contrast_on_bg: 15.38}
-    purple: {hex: "#7C5CBF", role: 紫註記/推導箭頭, contrast_on_bg: 4.90}
-    red: {hex: "#D64545", role: 紅圈/問題標記, contrast_on_bg: 4.23, note: "小字不足4.5，只作圈線/大字/標籤底須配墨字或加粗大字"}
-    highlight: {hex: "#FFF3A3", role: 螢光標記底, note: 不作文字色，墨字疊其上對比14.09}
-    card: {hex: "#FFFFFF", role: "卡/圖表底(我方補，待原圖重驗)"}
-  ratio: {paper_card: 74, ink: 14, purple: 6, red_highlight: 6}
+    paper: {hex: "#FBF7EE", role: "暖白素紙底，無格線無點陣，微紙紋（preview近似）"}
+    pastel_mint: {hex: "#DCEBDC", role: "粉綠排線上色/標籤雲（preview近似）"}
+    pastel_lavender: {hex: "#E4DDF0", role: "薰衣草排線上色/標籤雲（preview近似）"}
+    pastel_blue: {hex: "#D7E7F3", role: "粉藍排線上色/標籤雲/標題底線"}
+    pastel_peach: {hex: "#F7DFCB", role: "蜜桃排線上色/標籤雲/輸出物件"}
+    sticky: {hex: "#F7EBC8", role: "淡黃紙片小註記次要元件，細鉛筆邊加圖釘"}
+    ink: {hex: "#45403A", role: 暖灰墨主字, note: "鉛筆線#6B6257；紫/蜜桃僅引線箭頭圖形不作文字"}
+    purple: {hex: "#8B7BC7", role: "薰衣草紫虛線引線/註記（原作低飽和，非粗紫箭頭）"}
+    red: {hex: "#D98C6A", role: "蜜桃橘流程箭頭/強調（原作無大紅圈；紅圈僅我方舊詮釋，降為慎用）", note: "不作小字"}
+    card: {hex: "#FFFCF4", role: "暖白卡面（gallery卡面近似）"}
+  ratio: {paper: 86, wash_hatch: 9, pencil_line: 3, accent: 2}
   semantic:
-    annotation: {fg: "#7C5CBF", label: 註記/推導}
-    problem_key: {fg: "#D64545", label: "圈出/關鍵(配○符號)"}
-    highlight_key: {bg: "#FFF3A3", fg: "#222222", label: 螢光重點}
+    annotation: {fg: "#8B7BC7", label: 虛線引線註記}
+    problem_key: {fg: "#D98C6A", label: 流程箭頭/輸出強調}
 
 typography:
   roles:
-    hand_title: {family: "LXGW WenKai TC, Noto Sans TC, Microsoft JhengHei", use: 標題/手寫註記, note: "手寫感字體缺字降級粗黑並揭露，不用圖片燒字冒充"}
+    hand_title: {family: "JasonHandwriting1（清松手寫體1）, LXGW WenKai TC, DFKai-SB（標楷體）, Noto Sans TC", use: 標題/手寫註記/紫註記標籤, note: "Hill 2026-12-16 定案清松手寫體1號為手繪技術主字型；HTML 交付子集化 woff2 base64 內嵌 @font-face，缺字以 LXGW WenKai TC、標楷體備援並揭露，降級粗黑呈現視為未完成，不用圖片燒字冒充"}
     info_sans: {family: "Noto Sans TC, PingFang TC, Microsoft JhengHei", use: 內文/數據/圖說}
     mono: {family: "JetBrains Mono, Consolas, monospace", use: 代碼/參數/編號}
-  scale_px_1920: {cover: 68, page_title: 46, subtitle: 26, body: 21, table: 19, caption: 16, note_source: 15, annotation: 20}
-  weight: {title: 700, body: 400, emphasis: 700}
+  scale_px_1920: {cover: 72, page_title_center: 80, page_title_left: 66, subtitle: 34, label_cloud: 30, conclusion: 36, body: 24, table: 19, caption: 16, note_source: 15, annotation: 24}
+  weight: {title: 400, body: 400, emphasis: 700}  # 標題靠字級不靠粗黑，700會變麥克筆感
   line_height: {title: 1.25, body: 1.6, caption: 1.5}
-  rules: [標題手寫感但不犧牲辨識, 數據永遠黑體或等寬, 註記短句不寫成長段, 英文術語首次給中文]
+  rules: [內文標籤註記預設手寫體, 黑體僅密集表格長數字代碼, 同一文字塊不混字體, 子集前查拉丁數字標點缺字, 註記短句]
 
 layout:
   stage: {w: 1920, h: 1080, mode: scale-to-fit-letterbox, one_page_at_a_time: true}
   margin_px: 84
   grid: {columns: 12, card_gap_px: 26, radius_px: 10}
-  page_anatomy: [手寫kicker或頁籤, 手寫標題, 草圖/證據區, 紫註記或紅圈, 螢光結論條, 頁碼右下]
+  page_anatomy: [置中手寫標題加藍底線放射短線, 手寫副標, 橫向流程物件圖加橢圓標籤虛線引線, 底部虛線結論條, 頁碼右下]
   page_roles: [cover, problem-sketch, system-map, derivation-steps, deep-dive, comparison, failure-case, conclusion]
-  rhythm: "紙面連續推導，每頁只推進一步；紅圈只在問題/轉折頁最強，螢光只標每頁一句結論"
-  cover: {layout: 紙白左手寫題目右草圖示意, content: 題目加場合佔位不寫死, visual: 主題草圖向量標示意}
-  closing: {layout: 紙白簡潔, content: 結論三點加下一步, note: 紅圈收束未解問題}
+  rhythm: "一頁一流程：標題置中、物件橫排、箭頭串連、結論條收尾；留白充足，密度中低而物件細節高"
+  cover: {layout: 暖白素紙左手寫題目加粉彩資訊膠囊列右主題物件草圖場景, content: 題目加場合佔位不寫死, visual: 彩鉛筆物件場景加虛線箭頭}
+  closing: {layout: 素紙簡潔, content: 結論三點加下一步, note: 虛線結論條收束}
 
 components:
-  sketch_box: {rule: "手繪感微抖框線2-3px墨或紫，圓角不規則但文字區平整", test: 框像手畫但字不歪}
-  annotation: {rule: 紫字加手繪箭頭指向對象, test: 箭頭落點明確不交叉遮字}
-  red_circle: {rule: 紅橢圓圈關鍵詞/數值加短標籤, test: 每頁至多2圈}
-  highlight_bar: {bg: "#FFF3A3", fg: "#222222", rule: 螢光刷痕底加墨字一句結論}
+  sketch_box: {rule: "細鉛筆描邊1-2px灰黑微抖、圓角，內部斜排線粉彩上色，文字區留白", test: 框像彩色鉛筆草圖而非麥克筆塗鴉}
+  label_cloud: {rule: "粉彩橢圓標籤雲：排線底、手寫標籤、虛線引線連到物件，粉藍/粉綠/薰衣草/蜜桃輪替", test: 每物件有標籤雲與虛線落點}
+  title_signature: {rule: "置中大手寫標題＋藍色手繪底線＋兩側放射短線＋手寫副標兩側小圓點", test: 遮內容仍認得出31}
+  conclusion_bar: {rule: "僅A流程/結論頁：底部藍灰虛線圓角長條＋左燈泡手繪圖示＋手寫結論一句（無底線）＋右放射短線", test: 收尾一句}
+  sticky_note: {rule: "淡黃紙片小註記：細鉛筆邊、圖釘、微傾斜，僅封面偶用非招牌", test: 次要不搶標籤雲}
+  info_capsule: {rule: "封面粉彩資訊膠囊列：淡洗底細鉛筆邊手繪小圖示加手寫字，粉藍/粉綠/蜜桃輪替"}
+  pastel_header_card: {rule: "粉彩表頭卡：表頭淡洗色帶加手寫標題，下方物件圖示與短列"}
+  clipboard_card: {rule: "夾板卡：頂部夾子、粉彩表頭、中央手繪圖示、短標籤，橫排序列用"}
+  object_anatomy: {rule: "物件解剖庫：文件(摺角/圖表/圓餅) 筆記本(螺旋圈/圓點/摺角) 資料夾(標籤/文件露出) 螢幕(內容圖/色票條) 工具盒(旋鈕/工具) 雲朵(標籤) 夾板(夾子/表頭)，各3-5結構細節加標籤落點"}
+  annotation: {rule: "細彩色箭頭（藍/綠/蜜桃輪替）串流程＋虛線引線連標籤雲，禁粗實心紫箭頭", test: 箭頭起訖明確不遮字}
   derivation_steps: {rule: 編號步驟加箭頭串連，每步一動作一結果, test: 遮住註記仍能跟推導}
   chart: {rules: [真比例, 軸標單位, 草圖感只在框線不在數據, 未知值不用長度編碼, 示意明標]}
   badge_number: {rule: 字級約直徑一半, 粗體, 雙軸置中, 文字框與圓同尺寸同心}
@@ -65,7 +74,7 @@ components:
 
 visual_assets:
   icon:
-    style: "手繪感線條icon 24x24 stroke2 round caps，墨或紫單色，不用彩色emoji"
+    style: "36-64px彩色手繪物件圖示：粉彩淡洗填充加鉛筆邊（燈泡/工具/靶心/盾牌類），禁單色幾何icon與彩色emoji"
     rule: 同概念同icon全份一致
     per_page_max: 6
     placement: [步驟列首, 系統節點, 註記旁]
@@ -75,9 +84,9 @@ visual_assets:
     size_px_1920: {cover_max_h: 52, page_corner_max_h: 26}
     clear_space: logo高度一半
   vector_illustration:
-    style: "草圖向量：微抖線寬2-3px，墨線加紫註記加紅圈，螢光只作底刷"
+    style: "彩色鉛筆技術草圖：外框2.5-3.5px/內部1.5-2px鉛筆抖線(@1920)圓頭收筆轉角輕過衝、低不透明淡洗加局部斜排線(角度-30至-45度逐物件微變/間距6-9px/不透明不均/邊緣漸淡，禁均勻repeating-linear-gradient)、暖白素紙、標籤雲虛線引線、細彩色箭頭"
     uses: [封面草圖, 系統圖, 推導流程, 故障示意]
-    rules: [標示意, 節點有標籤, 主題拆解產出不慣性複用, 不用幾何形狀隨便兜]
+    rules: [標示意, 節點有標籤雲, 主題拆解產出不慣性複用, 不用幾何形狀隨便兜, 必鉛筆抖線與淡洗加局部排線, 必暖白素紙無格底, 禁粗麥克筆描邊與飽和不透明平塗, 禁方格紙與點陣底]
   imagery:
     photo: 僅真實設備/場景照標來源，渲染圖不稱實機照
     ai_image: 標AI示意，無字底圖，文字另以文字框疊加
@@ -87,19 +96,19 @@ html_implementation:
   tokens_to_css_vars: "palette.tokens一對一映射:root變數，正文CSS不寫死hex"
   stage: "1920x1080 scale-to-fit置中letterbox，鍵盤/點擊翻頁，全螢幕；手機直式單欄捲動fallback"
   animation:
-    entry_system: "描繪動畫：框線/箭頭/紅圈以stroke-dashoffset描出，步驟逐一揭示，螢光刷痕wipe"
+    entry_system: "標題底線描出→物件輪廓描出加淡洗浮現→標籤雲與引線→箭頭draw→結論條虛線描出加燈泡；SVG feTurbulence/feDisplacementMap scale2-3僅形狀不施文字"
     rules: [揭示順序等於推導順序, 不遮字, 可暫停, prefers-reduced-motion全關且內容全可見, 靜態感不合格]
   interaction: [步驟點擊推進, 註記hover顯示說明, 圖表hover數值]
   accessibility: [focus-visible 2px purple外框offset3px, 圖表role=img加aria-label含結論, 表格真table加scope]
-  pptx_degrade: "描繪降級為編號分步揭示，資訊不丟；文字標籤原生可編輯，只有無字草圖底可為圖片；矩陣預設群組文字框格，原生表格須先在接收者預覽驗證可見"
+  pptx_degrade: "無字草圖物件以透明PNG/SVG資產承載（原生形狀做不出抖線排線，揭露分工不宣稱全原生），文字標籤原生可編輯；描繪降級分步揭示"
 
 menu_expand:
   one_liner: positioning
   identity_three: identity
-  tags: {tone: 紙白墨黑紫紅圈螢光, font: 手寫標題加黑體內文, layout: 草圖圈註推導, density: density, animation: 描繪圈註}
+  tags: {tone: 暖白素紙彩鉛筆排線粉彩標籤雲, font: 全頁手寫, layout: 置中標題橫向流程虛線結論條, density: density, animation: 鉛筆描繪揭示}
   palette_strip: palette.tokens
   fit_and_sacrifice: [fit, sacrifice]
-  components_preview: [sketch_box, annotation, red_circle, derivation_steps, highlight_bar]
+  components_preview: [title_signature, label_cloud, sketch_box, annotation, conclusion_bar]
   visual_assets_summary: visual_assets
   forbidden_summary: forbidden
   checklist_summary: checklist
@@ -108,7 +117,7 @@ menu_expand:
 animation:
   transition: {duration_s: 0.6, easing: "cubic-bezier(.4,0,.2,1)"}
   entry: draw-reveal
-  data: [箭頭draw, 紅圈描出, 步驟逐一reveal, 螢光wipe]
+  data: [底線描出, 物件輪廓draw, 標籤雲淡入, 箭頭draw, 結論條描出]
   ambient: none
   rules: [貼推導順序, 不遮字, 可暫停, 尊重reduced-motion]
 
@@ -120,26 +129,31 @@ responsive:
 pptx:
   editable: 標題內文註記標籤全可編輯
   only_background_image: true
-  font_fallback: 手寫字缺字降級Microsoft JhengHei粗體並揭露
+  font_fallback: 主字型子集內嵌強制（HTML woff2 base64 @font-face；PPTX 附字型檔或原生嵌入），截圖驗筆觸與缺字；個別缺字以備援手寫/標楷補並揭露，整體降級粗黑呈現視為未完成、不得呈 Hill
   matrix_rule: 群組化可編輯文字框格加誠實降級宣稱，原生表格先驗接收者預覽
   codex_ppt_note: 原作整頁圖片式不可編輯，我方改原生可編輯，圖片式僅探索
 
 forbidden:
   - 整頁圖片燒字冒充可編輯
-  - 紅圈螢光濫用每格都標
+  - 飽和色塊濫用每格都標
   - 手寫字體用於數據小字
   - 草圖感扭曲數據比例
   - 示意圖冒充實測
-  - 宣稱已仿效原作完成（原圖待補）
+  - 未經新樣張並排複核宣稱已還原原作（規格對齊不等於還原）
+  - 粗麥克筆描邊/粉彩平塗/方格紙/點陣底/粗紫箭頭/大紅圈詮釋31（那是我方舊樣張，非原作）
+  - 只讀YAML文字未實看原始preview與菜單樣張圖就開工
+  - 把我方菜單樣張當原作基準（v2錯誤，v3已更正）
 
 checklist:
-  - 身份三特徵齊全
+  - 身份三特徵齊全且與原始preview並排對照（素紙底/細鉛筆描邊/排線上色/流程物件/標籤雲虛線/虛線結論條逐項相符）
   - 推導步驟可跟隨
-  - 紅圈每頁至多2且有標籤
-  - 對比小字≥4.5（紅不作小字）
+  - 版式原型A/B/C/D與頁面角色對應正確，結論條僅A型
+  - 對比小字≥4.5（紫/蜜桃不作文字，標籤暖灰墨）
+  - 與原作同尺寸並排截圖逐項核對（底色/描邊/上色/標籤雲/箭頭/結論條）
+  - 舊詮釋關鍵字掃描零殘留（forbidden段禁令字串除外）
   - 真比例與示意標示
   - 五尺寸截圖與描繪動畫實跑
   - 自評≥8且三問題已修
-  - 原圖補齊後重驗色票與版式
+  - 色票為preview目視近似，生成後與preview並排複核
 
 topic_binding: none

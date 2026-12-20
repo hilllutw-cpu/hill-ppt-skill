@@ -1,41 +1,20 @@
-# 簡報風格系統 — 跨平台移轉說明
+# Hill 簡報風格系統
 
-適用：Muse 主帳 / Claude / AGY (Antigravity) / Copilot 等 AI 平台。
+跨平台簡報風格定義與樣本（Muse / Claude / AGY / Copilot 皆可依 YAML 生成）。
 
-## 風格示意
+## 包內容（與 repo 實際內容一致）
+- `skills/hill-presentation/SKILL.md`：簡報製作技能與把關流程
+- `skills/hill-presentation/references/styles/`：22 套風格 YAML（E綠、E+、01/03/05/07/08/13/16/20/21/22/23/26/28/29、31–36），每套主題不寫死
+- `assets/gallery/`：22 套我方封面／核心／收束共 66 張樣本（原作僅來源連結、不複製）
+- 菜單 HTML 本體未入 repo（內嵌原圖對照）；菜單現行 Ver37（22 卡，未全輪送檢），展開區由 YAML 生成
 
-| 麥肯錫 | 復古扁平插畫 |
-|---|---|
-| ![麥肯錫](assets/mckinsey.jpg) | ![復古扁平](assets/retro-flat.jpg) |
+## 誠實邊界
+- 31 手繪技術已對 codex-ppt 原作 preview 拆解（YAML v5.1，插圖預設 AI 生圖）；32–36 真原圖待補，YAML 依我方卡面定義，補原圖後重驗。
+- 樣本為我方作品，非原作；原作來源見各 YAML source 欄。
 
-| 手繪技術解釋 | 手繪白板 |
-|---|---|
-| ![手繪技術](assets/handdrawn-tech.jpg) | ![白板](assets/whiteboard.jpg) |
-
-| 科學答辯（草案） | 教學課件（草案） |
-|---|---|
-| ![科學答辯](assets/scientific-defense.jpg) | ![教學課件](assets/teaching.jpg) |
-
-## 包內容
-- custom-skills/presentation_delivery_gate：五關把關流程（11步/G1-G7）
-- custom-skills/dynamic-html-ppt：動態 HTML 範本
-- DOC_*_Menu-Preset：風格預設（手繪技術31/白板32/復古33/麥肯錫34/科學答辯/教學課件草案）
-- HTML_Style-Menu_Ver3：32 風格菜單（離線可開）
-- Handwritten-Fonts：清松手寫體1（手繪技術主字）、貓啃什錦黑（白板主字），皆 OFL
-
-## 核心規則（貼到新平台的系統提示/專案指示）
-1. 繁體中文、結論先行；使用者 決策，AI 先給判斷理由再給選項。
-2. 新主題：分析主題→建議風格→呈現菜單→示意建議→使用者 裁決格式（原生PPT/HTML仿PPT/純HTML捲動）。
-3. PPT 可編輯是要件：文字數字表格原生文字框，只有背景插圖可為圖片；圖片式生圖僅探索風格。
-4. 風格有疑問：先原始方式生圖看細節，再原生 PPT 仿效驗證皮骨分離。
-5. 封面耳目一新、節奏封面強中段克制結論最強，禁止中段先高潮。
-6. 無假圖表；比例編碼須精確或標示意；來源分級（官方/第三方待確認）；狀態圖示語意正確（空框不用綠勾）。
-7. 專家檢驗：三專家（內容/視覺/實用），報告附具體對策+驗證+防呆條文；第二次不過，第三次專家親手示範修改交卷；最多三次達80分。
-8. 動態 HTML：js-anim 防護（JS失效不空白）、數字預設正確值、零外部字型、換皮跑前風格語彙 grep。
-9. 溫暖手工風已拋棄，不推薦。
-10. 檔案命名：PPT_<Topic>_<Style-Formal/Sample>_YYYYMMDD_Ver<N>.pptx；HTML 同理；DOC_<Topic>_<Type>_YYYYMMDD_Ver<N>.md
-
-## 各平台放法
-- Muse：custom-skills 放 （本機路徑略） your_files/，規則貼 MEMORY/SOUL。
-- Claude：專案知識庫上傳預設 MD+菜單 HTML，規則貼專案指示。
-- AGY/Copilot：repo 內建 docs/ 放預設 MD，規則貼 AGENTS.md / muse-instructions。
+## 核心規則
+1. 繁體中文、結論先行；先給判斷理由再給選項。
+2. 新主題：分析→建議風格→呈現菜單→示意→裁決格式（原生PPT／HTML仿PPT／純HTML）。
+3. PPT 文字數字表格原生可編輯，僅背景插圖可為圖片。
+4. 無假圖表；未知值不以長度編碼；來源分級標示。
+5. 專家檢驗三段式（把關／專業評審／敵對評審），最多三輪達 80。

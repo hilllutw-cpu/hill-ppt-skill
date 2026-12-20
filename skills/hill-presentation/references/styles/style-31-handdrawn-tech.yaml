@@ -1,11 +1,11 @@
-# 31 手繪技術 深度風格定義 v4（2026-12-20 原始 preview＋案例 gallery 對照拆解，視覺專家定點複核76附條件未過後修P0；v2 對齊我方樣張非原作） — 生成時依此執行，主題不寫死，平台無關
+# 31 手繪技術 深度風格定義 v5.1（2026-12-20 AGY試跑教訓修訂圖片閘門；v5 插圖改AI生圖預設，Hill裁定；v4 2026-12-20 原始 preview＋案例 gallery 對照拆解，視覺專家定點複核76附條件未過後修P0；v2 對齊我方樣張非原作） — 生成時依此執行，主題不寫死，平台無關
 # 誠實邊界: 原始 preview 已取得並實看（Hill 2026-12-20 核准，僅內部對照、不複製不推 GitHub/公開）；色票為 preview 目視近似值。原作整頁圖片式，我方改可編輯，仿皮不複製圖面
 # 來源: codex-ppt 原始 preview＋評測案例 gallery 實看；對照來源 codex-ppt https://github.com/ningzimu/codex-ppt-skill 僅內部對照，學皮不複製交付
 # 交付改寫: codex-ppt 本身為整頁圖片式 PPT（文字不可編輯）；我方交付改原生可編輯，圖片式僅探索
 # 用法: 先拆主題(系統/流程/推導步驟/哪裡要圈註強調)，再套本檔語言；主題元素不得寫入本檔
 id: 31-handdrawn-tech
 name: 31 手繪技術
-version: 4
+version: 5.1
 status: trial-uninspected
 source: "codex-ppt handdrawn-technical preview via review https://huangchiyu.com/ChiYu-Blog/posts/codex-ppt-skill-review/ + repo https://github.com/ningzimu/codex-ppt-skill (internal comparison only)"
 positioning: "暖白素紙上的彩色鉛筆技術草圖：細鉛筆描邊＋斜排線粉彩上色、手寫字貫穿全頁、粉彩橢圓標籤虛線引線、橫向流程物件圖、底部虛線結論條，像老師在紙上一步步畫給你看"
@@ -83,13 +83,23 @@ visual_assets:
     rule: "單位logo只封面/結尾小尺寸，無授權改文字字標不仿製"
     size_px_1920: {cover_max_h: 52, page_corner_max_h: 26}
     clear_space: logo高度一半
-  vector_illustration:
+  illustration_method:  # Hill 2026-12-20 裁定，主題無關通用，無需每次校正
+    default: "AI生圖（image generation）為預設且唯一合格的主體插圖產出方式：SVG/向量程式繪圖產出的圖無法符合手繪技術風格（抖線/排線/淡洗質感與物件真結構細節不足，易淪幾何拼湊），不得以SVG插圖交付或宣稱符合31身份"
+    workflow: "生圖只產無字主體/場景（prompt明定：暖白素紙#FBF7EE無格線、細鉛筆抖線、局部斜排線粉彩淡洗、物件真結構細節、畫面內零文字零數字零標籤）；標題/標籤雲/引線/箭頭/結論條一律原生HTML/PPT文字與元件疊加，可編輯"
+    prompt_template: "colored-pencil technical sketch on warm off-white plain paper (#FBF7EE, no grid), thin wobbly pencil outlines, light low-saturation pastel hatching wash (pale blue/mint/lavender/peach), detailed real structure of {主題物件}, generous white space, absolutely no text, no numbers, no labels, no watermark; FORBIDDEN: dark/black background, neon, high-saturation blue or orange, glowing effects, saturated flat color blocks（每張生圖prompt必須逐字明文素紙粉彩與禁黑底高飽和，不得只寫手繪風概括——AGY工單002教訓）"
+    verify: "逐張實看＋量測閘門（見measure_gate）：無燒字、構造正確、素紙底融合、排線淡洗成立；不合格重生，不以SVG修補冒充"
+    measure_gate: "每張生圖交付前機器量測並留紀錄：四角取樣中位數底色須近#FBF7EE（ΔE或RGB各通道差≤12）、全圖平均HSV飽和度S≤0.25、高飽和像素(S>0.6)佔比≤2%、暗像素(V<0.25)佔比≤2%；任一超標即不合格重生。量測須逐張執行並附數值，不得只量封面或抽樣（AGY工單003只修封面、P2/P3仍黑底教訓）"
+    all_pages_rule: "修正/重生須全頁全圖同步：任一頁插圖不合格，全部頁面插圖逐張複檢；只修封面或單頁、其餘沿用舊圖視為未完成，不得交付"
+    acceptance_screenshots: "驗收逐頁截圖實看（1920全頁＋390），逐頁核對底色/飽和/燒字/構造並附量測表；只看封面或只讀產出者自我檢查報告不算驗收"
+    svg_allowed_only: "標籤雲橢圓、虛線引線、細箭頭、底線放射短線、結論條框等註記/版式元件可用SVG/CSS原生繪製；主體物件/場景插圖禁用SVG"
+    fallback: "生圖工具不可用時明標降級未完成並呈Hill裁決，不得默默改回SVG交付"
+  vector_illustration:  # 已廢止為主體產出方式，保留風格描述供生圖prompt與驗收對照
     style: "彩色鉛筆技術草圖：外框2.5-3.5px/內部1.5-2px鉛筆抖線(@1920)圓頭收筆轉角輕過衝、低不透明淡洗加局部斜排線(角度-30至-45度逐物件微變/間距6-9px/不透明不均/邊緣漸淡，禁均勻repeating-linear-gradient)、暖白素紙、標籤雲虛線引線、細彩色箭頭"
     uses: [封面草圖, 系統圖, 推導流程, 故障示意]
     rules: [標示意, 節點有標籤雲, 主題拆解產出不慣性複用, 不用幾何形狀隨便兜, 必鉛筆抖線與淡洗加局部排線, 必暖白素紙無格底, 禁粗麥克筆描邊與飽和不透明平塗, 禁方格紙與點陣底]
   imagery:
     photo: 僅真實設備/場景照標來源，渲染圖不稱實機照
-    ai_image: 標AI示意，無字底圖，文字另以文字框疊加
+    ai_image: "預設主體插圖方式（見illustration_method）：標AI示意，無字主體，標籤文字原生疊加"
     format: {menu_and_web: webp, pptx: png或svg轉png, note: webp體積小約25-35%但舊軟體相容差}
 
 html_implementation:
@@ -100,7 +110,7 @@ html_implementation:
     rules: [揭示順序等於推導順序, 不遮字, 可暫停, prefers-reduced-motion全關且內容全可見, 靜態感不合格]
   interaction: [步驟點擊推進, 註記hover顯示說明, 圖表hover數值]
   accessibility: [focus-visible 2px purple外框offset3px, 圖表role=img加aria-label含結論, 表格真table加scope]
-  pptx_degrade: "無字草圖物件以透明PNG/SVG資產承載（原生形狀做不出抖線排線，揭露分工不宣稱全原生），文字標籤原生可編輯；描繪降級分步揭示"
+  pptx_degrade: "無字生圖主體以PNG/WebP資產承載（SVG僅註記元件；（原生形狀做不出抖線排線，揭露分工不宣稱全原生），文字標籤原生可編輯；描繪降級分步揭示"
 
 menu_expand:
   one_liner: positioning
@@ -143,6 +153,11 @@ forbidden:
   - 粗麥克筆描邊/粉彩平塗/方格紙/點陣底/粗紫箭頭/大紅圈詮釋31（那是我方舊樣張，非原作）
   - 只讀YAML文字未實看原始preview與菜單樣張圖就開工
   - 把我方菜單樣張當原作基準（v2錯誤，v3已更正）
+  - 以SVG/向量程式繪圖產出主體插圖交付或宣稱符合31（2026-12-20 Hill裁定：SVG圖無法符合手繪技術風格，主體一律AI生圖無字＋原生標籤疊加）
+  - 生圖燒入文字/數字/標籤（標籤一律原生疊加）
+  - 生圖黑底/深色底/霓虹/高飽和藍橘（prompt未明文禁止素紙粉彩即違規，AGY工單002）
+  - 只修封面或單頁插圖、其餘頁沿用不合格舊圖交付（AGY工單003）
+  - 未逐張量測底色飽和就宣稱生圖合格（抽樣/只量封面不算）
 
 checklist:
   - 身份三特徵齊全且與原始preview並排對照（素紙底/細鉛筆描邊/排線上色/流程物件/標籤雲虛線/虛線結論條逐項相符）
@@ -155,5 +170,8 @@ checklist:
   - 五尺寸截圖與描繪動畫實跑
   - 自評≥8且三問題已修
   - 色票為preview目視近似，生成後與preview並排複核
+  - 主體插圖為AI生圖無字主體＋原生標籤疊加，逐張驗無燒字與構造（SVG僅註記元件）
+  - 每張生圖量測閘門通過並附數值表（底色近#FBF7EE、平均S≤0.25、高飽和≤2%、暗像素≤2%），全頁全圖無一遺漏
+  - 驗收逐頁截圖實看（1920＋390），非只看封面、非只讀自我檢查報告
 
 topic_binding: none

@@ -36,7 +36,7 @@ palette:
 
 typography:
   roles:
-    marker_title: {family: "LXGW WenKai TC, Noto Sans TC, Microsoft JhengHei", use: 白板標題/框內短句, note: 手寫感缺字降級粗黑揭露}
+    marker_title: {family: "MaokenAssortedSans-TC（貓啃什錦黑繁體版）, LXGW WenKai TC, DFKai-SB（標楷體）, Noto Sans TC", use: 白板標題/框內短句, note: "Hill 2026-12-16 定案貓啃什錦黑繁體版為手繪白板主字型；HTML 交付子集化 woff2 base64 內嵌 @font-face，缺字以 LXGW WenKai TC、標楷體備援並揭露，降級粗黑呈現視為未完成"}
     info_sans: {family: "Noto Sans TC, PingFang TC, Microsoft JhengHei", use: 說明/數據/圖說}
   scale_px_1920: {cover: 66, page_title: 46, subtitle: 26, body: 21, sticky: 20, caption: 16, note_source: 15}
   weight: {title: 700, body: 400, emphasis: 700}
@@ -120,7 +120,7 @@ responsive:
 pptx:
   editable: 標題便利貼框內字標籤全可編輯
   only_background_image: true
-  font_fallback: 手寫字缺字降級Microsoft JhengHei粗體並揭露
+  font_fallback: 主字型子集內嵌強制（HTML woff2 base64 @font-face；PPTX 附字型檔或原生嵌入），截圖驗筆觸與缺字；個別缺字以備援手寫/標楷補並揭露，整體降級粗黑呈現視為未完成、不得呈 Hill
   matrix_rule: 群組化可編輯文字框格加誠實降級宣稱，原生表格先驗接收者預覽
   codex_ppt_note: 原作整頁圖片式不可編輯，我方改原生可編輯，圖片式僅探索
 
